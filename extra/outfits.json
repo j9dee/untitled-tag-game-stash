@@ -1,0 +1,4615 @@
+{
+  "Data": {
+    "1x1x1x1": {
+      "Description": "d��������������ng.........you got owned...",
+      "DisplayName": "1x1x1x1",
+      "Image": "rbxassetid://17580061485",
+      "Order": 11,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.133333, 1, 0 - (Color3)",
+        "ShirtColor": "0.133333, 1, 0 - (Color3)",
+        "SkinColor": "0.133333, 1, 0 - (Color3)",
+        "TextColor": "1, 1, 1 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "3DScannedHumanBeing": {
+      "AdminOnly": true,
+      "Description": "he can't hurt you any more",
+      "DisplayName": "3D Scanned Human Being",
+      "Image": "rbxassetid://18294681448",
+      "Order": 155,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.423529, 0.619608 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.917647, 0.745098, 0.635294 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "AnActualCar": {
+      "AdminOnly": true,
+      "Description": "literally just a car",
+      "DisplayName": "a car",
+      "Image": "rbxassetid://17599471688",
+      "Order": 159,
+      "PreviewColors": {
+        "PantsColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "RoleColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "ShirtColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "SkinColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "TextColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "TextOuterColor": "0.388235, 0.372549, 0.384314 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "AngelDuster": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "look at my luscious locks",
+      "DisplayName": "angel duster",
+      "Image": "rbxassetid://136301637456460",
+      "Order": 97,
+      "PreviewColors": {
+        "PantsColor": "0.768627, 0.768627, 0.784314 - (Color3)",
+        "RoleColor": "0.972549, 0.85098, 0.427451 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "AngelGoddessStaffless": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "goddess of light",
+      "DisplayName": "angel goddess",
+      "Image": "rbxassetid://103577096636383",
+      "Order": 270,
+      "PreviewColors": {
+        "PantsColor": "0.92549, 0.627451, 0.0352941 - (Color3)",
+        "RoleColor": "1, 0.819608, 0 - (Color3)",
+        "ShirtColor": "1, 0.819608, 0 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Outrageous",
+      "Variants": {
+        "AngelGoddess": {
+          "Description": "goddess of light",
+          "DisplayName": "angel goddess (staff)",
+          "Image": "rbxassetid://103577096636383",
+          "PreviewColors": {
+            "PantsColor": "0.92549, 0.627451, 0.0352941 - (Color3)",
+            "RoleColor": "1, 0.819608, 0 - (Color3)",
+            "ShirtColor": "1, 0.819608, 0 - (Color3)",
+            "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+          },
+          "Rarity": "Outrageous"
+        }
+      }
+    },
+    "AngelUTG": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "yeah it hurt when i fell from heaven",
+      "DisplayName": "angel",
+      "Image": "rbxassetid://131345188254118",
+      "Order": 141,
+      "PreviewColors": {
+        "PantsColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "AprilFools_Bacon": {
+      "Description": "formerly known as BloxMan. sorta",
+      "DisplayName": "bacon",
+      "Image": "rbxassetid://109671191588684",
+      "Order": 227,
+      "PreviewColors": {
+        "PantsColor": "0.109804, 0.12549, 0.117647 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.164706, 0.180392, 0.172549 - (Color3)",
+        "SkinColor": "0.780392, 0.780392, 0.780392 - (Color3)"
+      },
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_Blockhead": {
+      "Description": "I... am It.",
+      "DisplayName": "blockhead",
+      "Image": "rbxassetid://116237959113814",
+      "Order": 226,
+      "OverwriteRoleOutfits": {
+        "BBomb": "AprilFools_Blockhead_Bomb",
+        "Bomb": "AprilFools_Blockhead_Bomb"
+      },
+      "PreviewColors": {
+        "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0392157, 0.45098, 0.686275 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_Bob": {
+      "Author": "geocolada",
+      "AuthorsNew": "1448365173",
+      "Description": "failed clone of bill",
+      "DisplayName": "bob",
+      "Image": "rbxassetid://140537729183176",
+      "Order": 223,
+      "PreviewColors": {
+        "PantsColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+        "RoleColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "ShirtColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_CakeOutfit": {
+      "Description": "those who know",
+      "DisplayName": "cake",
+      "Image": "rbxassetid://121305884638732",
+      "Order": 221,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "ShirtColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "SkinColor": "0.0352941, 0.537255, 0.811765 - (Color3)"
+      },
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_Candi": {
+      "Description": "sweet like candy!",
+      "DisplayName": "candi",
+      "Image": "rbxassetid://112167723948888",
+      "Order": 273,
+      "PreviewColors": {
+        "PantsColor": "0.823529, 0.282353, 0.737255 - (Color3)",
+        "RoleColor": "0.980392, 0.439216, 0.886275 - (Color3)",
+        "ShirtColor": "0.980392, 0.439216, 0.886275 - (Color3)",
+        "SkinColor": "0.980392, 0.439216, 0.886275 - (Color3)"
+      },
+      "Price": 1000,
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_Dynamic": {
+      "Description": "NOW we're classic",
+      "DisplayName": "dynamic",
+      "Image": "rbxassetid://105868675164722",
+      "Order": 222,
+      "PreviewColors": {
+        "PantsColor": "0.580392, 0.580392, 0.596078 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_FriendBall": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "It's the Friend Man!",
+      "DisplayName": "friend man",
+      "Image": "rbxassetid://118644409666821",
+      "Order": 225,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.243137, 0.356863 - (Color3)",
+        "RoleColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "ShirtColor": "0.141176, 0.243137, 0.356863 - (Color3)",
+        "SkinColor": "0.2, 0.345098, 0.509804 - (Color3)"
+      },
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_Opaque": {
+      "Description": "comp players loathe him",
+      "DisplayName": "opaque",
+      "Image": "rbxassetid://75480459075581",
+      "Order": 224,
+      "PreviewColors": {
+        "PantsColor": "0, 0.345098, 0.764706 - (Color3)",
+        "RoleColor": "0, 0.431373, 0.890196 - (Color3)",
+        "ShirtColor": "0, 0.431373, 0.890196 - (Color3)",
+        "SkinColor": "0, 0.431373, 0.890196 - (Color3)"
+      },
+      "Rarity": "Transcendental",
+      "Variants": {
+        "sharp": {
+          "Description": "comp players sharp",
+          "DisplayName": "sharp",
+          "Image": "rbxassetid://75480459075581",
+          "PreviewColors": {
+            "PantsColor": "0, 0.345098, 0.764706 - (Color3)",
+            "RoleColor": "0, 0.431373, 0.890196 - (Color3)",
+            "ShirtColor": "0, 0.431373, 0.890196 - (Color3)",
+            "SkinColor": "0, 0.431373, 0.890196 - (Color3)"
+          },
+          "Rarity": "Transcendental"
+        }
+      }
+    },
+    "AprilFools_Rock": {
+      "Description": "🗿",
+      "DisplayName": "rock",
+      "Image": "rbxassetid://97215158809159",
+      "Order": 274,
+      "PreviewColors": {
+        "PantsColor": "0.407843, 0.407843, 0.423529 - (Color3)",
+        "RoleColor": "0.54902, 0.545098, 0.556863 - (Color3)",
+        "ShirtColor": "0.54902, 0.545098, 0.556863 - (Color3)",
+        "SkinColor": "0.54902, 0.545098, 0.556863 - (Color3)"
+      },
+      "Price": 1000,
+      "Rarity": "Transcendental"
+    },
+    "Astronaut": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "there's a starman",
+      "DisplayName": "astronaut",
+      "Exclude": true,
+      "Image": "rbxassetid://18868881503",
+      "Order": 62,
+      "PreviewColors": {
+        "PantsColor": "0.862745, 0.862745, 0.878431 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Outrageous",
+      "Variants": {
+        "AstronautHalf": {
+          "Description": "OHHHH HE DEAD",
+          "DisplayName": "astronaut (open helmet)",
+          "Image": "rbxassetid://18868882900",
+          "PreviewColors": {
+            "PantsColor": "0.862745, 0.862745, 0.878431 - (Color3)",
+            "RoleColor": "1, 0, 0 - (Color3)",
+            "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+          }
+        }
+      }
+    },
+    "BILL": {
+      "Author": "maplazalea and shaddinaround",
+      "AuthorsNew": [
+        "195818320",
+        "179214622"
+      ],
+      "Description": "im beautiful and i know it",
+      "DisplayName": "bill",
+      "Image": "rbxassetid://129279366688453",
+      "Order": 124,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
+      "Rarity": "Legendary",
+      "Variants": {
+        "bill": {
+          "Description": "i dont like this",
+          "DisplayName": "bill",
+          "Image": "rbxassetid://129279366688453",
+          "PreviewColors": {
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0, 0.34902, 1 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+          }
+        },
+        "bill_handsome": {
+          "Description": "i dont like this",
+          "DisplayName": "bill but handsome",
+          "Image": "rbxassetid://103970387916595",
+          "PreviewColors": {
+            "HeadColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0, 0.34902, 1 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+          }
+        }
+      }
+    },
+    "Banana": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "where he at where he at where he at where he at",
+      "DisplayName": "banana",
+      "Image": "rbxassetid://18763563184",
+      "Order": 59,
+      "PreviewColors": {
+        "PantsColor": "0.647059, 0.470588, 0.156863 - (Color3)",
+        "RoleColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "ShirtColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Bean": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "i need a shower",
+      "DisplayName": "ms. bean",
+      "Image": "rbxassetid://122856836607258",
+      "Order": 100,
+      "PreviewColors": {
+        "PantsColor": "0.223529, 0.207843, 0.207843 - (Color3)",
+        "RoleColor": "0.345098, 0.266667, 0.227451 - (Color3)",
+        "ShirtColor": "0.345098, 0.266667, 0.227451 - (Color3)",
+        "SkinColor": "0.345098, 0.266667, 0.227451 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "BigShot": {
+      "Author": "yasailovesyou",
+      "AuthorsNew": "669855155",
+      "Description": "BIG, BIG, [[BIGGER AND BETTER THAN EVER]]",
+      "DisplayName": "BIG SHOT",
+      "Image": "rbxassetid://79182167213614",
+      "Order": 123,
+      "PreviewColors": {
+        "PantsColor": "0.239216, 0.0823529, 0.521569 - (Color3)",
+        "RoleColor": "0.898039, 0.258824, 0.568627 - (Color3)",
+        "ShirtColor": "0.898039, 0.258824, 0.568627 - (Color3)",
+        "SkinColor": "0.803922, 0.803922, 0.803922 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Blazing": {
+      "AdminOnly": true,
+      "Description": "le aura",
+      "DisplayName": "blazing",
+      "Image": "rbxassetid://17590581201",
+      "Order": 171,
+      "PreviewColors": {
+        "PantsColor": "0.211765, 0.12549, 0.12549 - (Color3)",
+        "RoleColor": "0.0705882, 0.0705882, 0.0784314 - (Color3)",
+        "ShirtColor": "0.596078, 0.0784314, 0.0862745 - (Color3)",
+        "SkinColor": "0.0705882, 0.0705882, 0.0784314 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "BlockyKnight": {
+      "Description": "...",
+      "DisplayName": "blocky knight",
+      "Image": "rbxassetid://117779777470108",
+      "Order": 287,
+      "PreviewColors": {
+        "PantsColor": "0, 0.372549, 0.745098 - (Color3)",
+        "RoleColor": "0, 0.372549, 0.745098 - (Color3)",
+        "ShirtColor": "0, 0.372549, 0.745098 - (Color3)",
+        "SkinColor": "1, 1, 1 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Bloxxer": {
+      "Author": "TO0N3D",
+      "AuthorsNew": "759807422",
+      "Description": "WE TAKE THESEEE WE SWEEEEEEP",
+      "DisplayName": "bloxxer",
+      "Image": "rbxassetid://18760981131",
+      "Order": 58,
+      "PreviewColors": {
+        "PantsColor": "0.92549, 0.92549, 0.941176 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "BlueWizard": {
+      "Author": "BlueGuyDev11231",
+      "AuthorsNew": "932753232",
+      "Description": "strength will only take you so far",
+      "DisplayName": "battle mage",
+      "Image": "rbxassetid://104538443056211",
+      "Order": 204,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.14902, 0.211765 - (Color3)",
+        "RoleColor": "0.568627, 0.462745, 0.843137 - (Color3)",
+        "ShirtColor": "0.219608, 0.203922, 0.270588 - (Color3)",
+        "SkinColor": "0.568627, 0.462745, 0.843137 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Bomb Plush": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "untitled bomb merch game",
+      "DisplayName": "bomb plush",
+      "Image": "rbxassetid://81629519124063",
+      "Order": 258,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.243137, 0.133333 - (Color3)",
+        "RoleColor": "1, 0.552941, 0.00392157 - (Color3)",
+        "ShirtColor": "1, 0.552941, 0.00392157 - (Color3)",
+        "SkinColor": "1, 0.552941, 0.00392157 - (Color3)"
+      },
+      "Rarity": "Holiday2025"
+    },
+    "Bounder": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "from playgrounds to the battlefield",
+      "DisplayName": "bounder",
+      "Image": "rbxassetid://94259860935344",
+      "Order": 243,
+      "PreviewColors": {
+        "PantsColor": "0.541176, 0.109804, 0.0784314 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.894118, 0.698039, 0.556863 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Brick": {
+      "Description": "bricks brah",
+      "DisplayName": "brick man",
+      "Image": "rbxassetid://17598826609",
+      "Order": 52,
+      "PreviewColors": {
+        "PantsColor": "0.745098, 0.407843, 0.384314 - (Color3)",
+        "RoleColor": "0.745098, 0.407843, 0.384314 - (Color3)",
+        "ShirtColor": "0.745098, 0.407843, 0.384314 - (Color3)",
+        "SkinColor": "0.745098, 0.407843, 0.384314 - (Color3)"
+      },
+      "Rarity": "Uncommon"
+    },
+    "BrickBuilder": {
+      "Author": "snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "plong plong plong boom plong plong click",
+      "DisplayName": "brick builder",
+      "Image": "rbxassetid://17859344695",
+      "Order": 6,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.219608, 0.266667 - (Color3)",
+        "RoleColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "ShirtColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Bulk": {
+      "AdminOnly": true,
+      "Author": "wip",
+      "AuthorsNew": "1207900452",
+      "Description": "bulk",
+      "DisplayName": "bulk",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 278,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Bunny": {
+      "Author": "NicolaiXeno",
+      "Description": "wanted in 7 states",
+      "DisplayName": "bunny",
+      "Image": "rbxassetid://112347184275839",
+      "Order": 137,
+      "PreviewColors": {
+        "PantsColor": "0.541176, 0.298039, 0.501961 - (Color3)",
+        "RoleColor": "0.654902, 0.368627, 0.607843 - (Color3)",
+        "ShirtColor": "0.654902, 0.368627, 0.607843 - (Color3)",
+        "SkinColor": "0.654902, 0.368627, 0.607843 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "BunnyJammies": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "my eyesight has never been better",
+      "DisplayName": "bunny jammies",
+      "Image": "rbxassetid://139052653609828",
+      "Order": 209,
+      "PreviewColors": {
+        "HeadColor": "0.960784, 0.933333, 0.776471 - (Color3)",
+        "PantsColor": "0.921569, 0.921569, 0.933333 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Buzzer": {
+      "Author": "Eef_X3",
+      "AuthorsNew": "177714903",
+      "Description": "bzzz!!!",
+      "DisplayName": "buzzer",
+      "Image": "rbxassetid://18771314471",
+      "LikeAndGroup": true,
+      "Order": 19,
+      "PreviewColors": {
+        "PantsColor": "0.721569, 0.556863, 0.0784314 - (Color3)",
+        "RoleColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "ShirtColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Outrageous"
+    },
+    "CHEF": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i cooka da pizza",
+      "DisplayName": "chef",
+      "Image": "rbxassetid://85649573380893",
+      "Order": 94,
+      "PreviewColors": {
+        "PantsColor": "0.305882, 0.305882, 0.321569 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "Candy Pranker": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "dude this outfit is so sticky",
+      "DisplayName": "the beast",
+      "Image": "rbxassetid://89266439363827",
+      "Order": 95,
+      "PreviewColors": {
+        "PantsColor": "0.462745, 0.25098, 0.12549 - (Color3)",
+        "RoleColor": "0.721569, 0.407843, 0.188235 - (Color3)",
+        "ShirtColor": "0.721569, 0.407843, 0.188235 - (Color3)",
+        "SkinColor": "0.721569, 0.407843, 0.188235 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "CandyCadet": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "sometimes i use the candy cane as a back scratcher",
+      "DisplayName": "candy cadet",
+      "Image": "rbxassetid://133506514652066",
+      "Order": 115,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.305882, 0.305882 - (Color3)",
+        "RoleColor": "0.909804, 0.266667, 0.266667 - (Color3)",
+        "ShirtColor": "0.831373, 0.219608, 0.219608 - (Color3)",
+        "SkinColor": "0.992157, 0.878431, 0.501961 - (Color3)"
+      },
+      "Rarity": "Holiday2024"
+    },
+    "CanyonConstable": {
+      "Author": "snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "hawyee",
+      "DisplayName": "canyon constable",
+      "Image": "rbxassetid://17859344476",
+      "Order": 5,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.294118, 0.258824 - (Color3)",
+        "RoleColor": "0.45098, 0.439216, 0.407843 - (Color3)",
+        "ShirtColor": "0.415686, 0.313726, 0.227451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Cardiobunny": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "murderous tendencies out the wazoo",
+      "DisplayName": "cardiobunny",
+      "Image": "rbxassetid://18312589833",
+      "Order": 17,
+      "PreviewColors": {
+        "PantsColor": "0.894118, 0.894118, 0.909804 - (Color3)",
+        "RoleColor": "0, 0, 1 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.768627, 0.768627, 0.784314 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "CasualFit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "i'm just a casual guy",
+      "DisplayName": "casual fit",
+      "Image": "rbxassetid://87223537770551",
+      "Order": 119,
+      "PreviewColors": {
+        "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Chance Taker": {
+      "AdminOnly": true,
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "test",
+      "DisplayName": "chance taker",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 256,
+      "PreviewColors": {
+        "PantsColor": "0.501961, 0.101961, 0.0705882 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Chicken": {
+      "Description": "please dont tell me this thing makes the noise",
+      "DisplayName": "chicken",
+      "Image": "rbxassetid://17636885833",
+      "Order": 12,
+      "PreviewColors": {
+        "PantsColor": "0.866667, 0.662745, 0.427451 - (Color3)",
+        "RoleColor": "1, 0, 0.0156863 - (Color3)",
+        "ShirtColor": "1, 1, 0 - (Color3)",
+        "SkinColor": "0.972549, 0.921569, 0.0980392 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "ChickenBucket": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "a bucket of chicken",
+      "DisplayName": "chicken bucket",
+      "Image": "rbxassetid://117455586699385",
+      "Order": 103,
+      "PreviewColors": {
+        "PantsColor": "0.823529, 0.823529, 0.839216 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Chocolate Vanguard": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "sweet first. bite after",
+      "DisplayName": "chocolate vanguard",
+      "Image": "rbxassetid://82319077158540",
+      "Order": 232,
+      "PreviewColors": {
+        "PantsColor": "0.266667, 0.188235, 0.141176 - (Color3)",
+        "RoleColor": "0.415686, 0.290196, 0.219608 - (Color3)",
+        "ShirtColor": "0.360784, 0.25098, 0.188235 - (Color3)",
+        "SkinColor": "0.360784, 0.25098, 0.188235 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "ChristmasTree": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "hopefully they don't see me",
+      "DisplayName": "christmas tree",
+      "Exclude": true,
+      "Image": "rbxassetid://107252781918288",
+      "Order": 283,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.470588, 1, 0.27451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "ChristmasBundle"
+    },
+    "Chroma": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "can you feel the light?",
+      "DisplayName": "chroma",
+      "Image": "rbxassetid://103168522114753",
+      "Order": 142,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.486275, 0.266667 - (Color3)",
+        "RoleColor": "0.733333, 0.811765, 0.443137 - (Color3)",
+        "ShirtColor": "0.572549, 0.709804, 0.380392 - (Color3)",
+        "SkinColor": "0.733333, 0.811765, 0.443137 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Clockwise": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "tick-tock",
+      "DisplayName": "clockwise",
+      "Image": "rbxassetid://140387725569242",
+      "Order": 109,
+      "PreviewColors": {
+        "PantsColor": "0.360784, 0.12549, 0.12549 - (Color3)",
+        "RoleColor": "0.501961, 0.172549, 0.172549 - (Color3)",
+        "ShirtColor": "0.501961, 0.172549, 0.172549 - (Color3)",
+        "SkinColor": "0.501961, 0.172549, 0.172549 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "ClownUTG": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "honk honk",
+      "DisplayName": "clown",
+      "Image": "rbxassetid://76894470385324",
+      "Order": 140,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.321569, 0.67451 - (Color3)",
+        "RoleColor": "0.298039, 0.423529, 0.854902 - (Color3)",
+        "ShirtColor": "0.298039, 0.423529, 0.854902 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Crossroader": {
+      "Author": "TO0N3D",
+      "AuthorsNew": "759807422",
+      "Description": "upon the crossroad of pursuit and prey, the hunter's path is forged. seek ye those who do you wrong, for in the chase lies the truth",
+      "DisplayName": "crossroader",
+      "Image": "rbxassetid://18321825694",
+      "Order": 30,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.411765, 0.262745 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.156863, 0.498039, 0.278431 - (Color3)",
+        "SkinColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Crossroads": {
+      "AdminOnly": true,
+      "Description": "i really wanted to try this",
+      "DisplayName": "crossroads",
+      "Image": "rbxassetid://17599808283",
+      "Order": 162,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.439216, 0.188235 - (Color3)",
+        "RoleColor": "0.568627, 0.65098, 0.262745 - (Color3)",
+        "ShirtColor": "0.568627, 0.65098, 0.262745 - (Color3)",
+        "SkinColor": "0.568627, 0.65098, 0.262745 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "CrownGlitcher": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i win solo-crown 100% of the time",
+      "DisplayName": "crown glitcher",
+      "Image": "rbxassetid://79370064763956",
+      "Order": 259,
+      "PreviewColors": {
+        "PantsColor": "0.92549, 0.627451, 0.0352941 - (Color3)",
+        "RoleColor": "1, 0.819608, 0 - (Color3)",
+        "ShirtColor": "1, 0.819608, 0 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Crusader": {
+      "Author": "BlueGuyDev11231",
+      "AuthorsNew": "932753232",
+      "Description": "IS THIS WHO I LOST TO!",
+      "DisplayName": "crusader",
+      "Image": "rbxassetid://97861056287300",
+      "Order": 205,
+      "PreviewColors": {
+        "PantsColor": "0.572549, 0.454902, 0.25098 - (Color3)",
+        "RoleColor": "0.854902, 0.690196, 0.384314 - (Color3)",
+        "ShirtColor": "0.854902, 0.690196, 0.384314 - (Color3)",
+        "SkinColor": "0.854902, 0.690196, 0.384314 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "CuteWitch": {
+      "Author": "Stevonthy",
+      "AuthorsNew": "254059916",
+      "Description": "APPRENTICE WIIIIIITCH",
+      "DisplayName": "apprentice witch",
+      "Image": "rbxassetid://94978306211660",
+      "Order": 101,
+      "PreviewColors": {
+        "PantsColor": "0.215686, 0.133333, 0.266667 - (Color3)",
+        "RoleColor": "0.654902, 0.368627, 0.607843 - (Color3)",
+        "ShirtColor": "0.12549, 0.0784314, 0.156863 - (Color3)",
+        "SkinColor": "0.360784, 0.690196, 0.305882 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "CyberArms": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "quadruple the tagging",
+      "DisplayName": "cyber arms",
+      "Image": "rbxassetid://75226939821141",
+      "Order": 116,
+      "PreviewColors": {
+        "PantsColor": "0.454902, 0.0941176, 0.0941176 - (Color3)",
+        "RoleColor": "0.580392, 0.12549, 0.12549 - (Color3)",
+        "ShirtColor": "0.580392, 0.12549, 0.12549 - (Color3)",
+        "SkinColor": "0.913725, 0.729412, 0.54902 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "DarkSlayer": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "omae wa mou shindeiru",
+      "DisplayName": "dark slayer",
+      "Image": "rbxassetid://114384621422941",
+      "Order": 113,
+      "PreviewColors": {
+        "PantsColor": "0.388235, 0.372549, 0.384314 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.109804, 0.329412, 0.611765 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Delinquent": {
+      "Author": "Squistic",
+      "AuthorsNew": "229590000",
+      "Description": "what ya looking at punk",
+      "DisplayName": "delinquent",
+      "Image": "rbxassetid://94397170995471",
+      "Order": 260,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.180392, 0.203922 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.878431, 0.776471, 0.682353 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Demo": {
+      "Author": "Squistic",
+      "AuthorsNew": "465782547",
+      "Description": "one twitch of potassium chloride",
+      "DisplayName": "demo",
+      "Image": "rbxassetid://18869465779",
+      "Order": 3,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Demolitionist": {
+      "Author": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Description": "my main goal is to blow up",
+      "DisplayName": "demolitionist",
+      "Image": "rbxassetid://18336010791",
+      "Order": 31,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.729412, 0.729412, 0.745098 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Detective": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "You are: Detective",
+      "DisplayName": "detective",
+      "Image": "rbxassetid://18309980307",
+      "Order": 14,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "DevilHunter": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "this party's getting crazy, let's rock!",
+      "DisplayName": "devil hunter",
+      "Exclude": true,
+      "Image": "rbxassetid://17859345636",
+      "Order": 2,
+      "PreviewColors": {
+        "PantsColor": "0.172549, 0.156863, 0.164706 - (Color3)",
+        "RoleColor": "0.768627, 0.12549, 0.12549 - (Color3)",
+        "ShirtColor": "0.721569, 0.109804, 0.109804 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Doll": {
+      "Author": "sillybilly",
+      "AuthorsNew": "196578139",
+      "Description": "uncanny",
+      "DisplayName": "doll",
+      "Image": "rbxassetid://108319725726962",
+      "Order": 267,
+      "PreviewColors": {
+        "PantsColor": "0.572549, 0.423529, 0.305882 - (Color3)",
+        "RoleColor": "0.658824, 0.501961, 0.368627 - (Color3)",
+        "ShirtColor": "0.658824, 0.501961, 0.368627 - (Color3)",
+        "SkinColor": "0.658824, 0.501961, 0.368627 - (Color3)"
+      },
+      "Rarity": "Rare"
+    },
+    "Doors_EGOnesieOutfit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "i am suddenly fluent in spanish",
+      "DisplayName": "goblino onesie",
+      "Image": "rbxassetid://71217492475174",
+      "Order": 174,
+      "PreviewColors": {
+        "PantsColor": "0.364706, 0.313726, 0.298039 - (Color3)",
+        "RoleColor": "0.560784, 0.188235, 0.188235 - (Color3)",
+        "ShirtColor": "0.560784, 0.188235, 0.188235 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "DoorsCollab"
+    },
+    "Doors_FigureOutfit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "dude my sense of hearing is amazing",
+      "DisplayName": "figure",
+      "Image": "rbxassetid://133498353798339",
+      "Order": 175,
+      "PreviewColors": {
+        "PantsColor": "0.470588, 0.380392, 0.337255 - (Color3)",
+        "RoleColor": "0.454902, 0.156863, 0.172549 - (Color3)",
+        "ShirtColor": "0.454902, 0.156863, 0.172549 - (Color3)",
+        "SkinColor": "0.454902, 0.156863, 0.172549 - (Color3)"
+      },
+      "Rarity": "DoorsCollab"
+    },
+    "Doors_SeekOutfit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "all encompassing",
+      "DisplayName": "seeked",
+      "Image": "rbxassetid://98155438682223",
+      "Order": 176,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.0941176, 0.101961 - (Color3)",
+        "RoleColor": "0.12549, 0.12549, 0.133333 - (Color3)",
+        "ShirtColor": "0.12549, 0.12549, 0.133333 - (Color3)",
+        "SkinColor": "0.0941176, 0.0941176, 0.109804 - (Color3)"
+      },
+      "Rarity": "DoorsCollab"
+    },
+    "Doors_SeekuChanOutfit": {
+      "Author": "verticoz & nicolaixeno",
+      "Description": "what is this bro",
+      "DisplayName": "seek-u-chan",
+      "Image": "rbxassetid://71908824143353",
+      "Order": 177,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
+      "Rarity": "DoorsCollab"
+    },
+    "Dragonborn": {
+      "Author": "arcadeant & 8_Xewu27",
+      "AuthorsNew": "135133548",
+      "Description": "must have been the wind",
+      "DisplayName": "dragonborn",
+      "Image": "rbxassetid://106553278879680",
+      "Order": 215,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.101961, 0.180392 - (Color3)",
+        "RoleColor": "0.580392, 0.133333, 0.227451 - (Color3)",
+        "ShirtColor": "0.580392, 0.133333, 0.227451 - (Color3)",
+        "SkinColor": "0.607843, 0.243137, 0.321569 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Drakobloxxer": {
+      "Author": "ChandelureBoi and Eef_X3 ",
+      "AuthorsNew": [
+        "1632374261",
+        "177714903"
+      ],
+      "Description": "YOU MUST DIEEEE",
+      "DisplayName": "DRAKOBLOXXER",
+      "Image": "rbxassetid://129697909721570",
+      "Order": 121,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0, 0.34902, 1 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Duck": {
+      "Author": "NicolaiXeno & BaskingBlaze",
+      "Description": "lets tag!",
+      "DisplayName": "duck",
+      "Image": "rbxassetid://118889516540139",
+      "Order": 136,
+      "PreviewColors": {
+        "PantsColor": "0.823529, 0.658824, 0.141176 - (Color3)",
+        "RoleColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "ShirtColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "DustDevil": {
+      "Author": "shinon",
+      "AuthorsNew": "704409337",
+      "Description": "do you feel lucky... bloxxer?",
+      "DisplayName": "dust devil",
+      "Image": "rbxassetid://17859344884",
+      "Order": 22,
+      "PreviewColors": {
+        "PantsColor": "0.211765, 0.196078, 0.188235 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.54902, 0.533333, 0.517647 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Elf": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i like maple syrup with my spaghetti",
+      "DisplayName": "elf",
+      "Image": "rbxassetid://106083769192851",
+      "Order": 114,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.196078, 0.164706 - (Color3)",
+        "RoleColor": "0.266667, 0.423529, 0.203922 - (Color3)",
+        "ShirtColor": "0.266667, 0.423529, 0.203922 - (Color3)",
+        "SkinColor": "0.913725, 0.8, 0.596078 - (Color3)"
+      },
+      "Rarity": "Holiday2024"
+    },
+    "Elf Warrior": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "the hero of every timeline",
+      "DisplayName": "elf warrior",
+      "Image": "rbxassetid://100626466467072",
+      "Order": 244,
+      "PreviewColors": {
+        "PantsColor": "0.305882, 0.235294, 0.180392 - (Color3)",
+        "RoleColor": "0.266667, 0.541176, 0.219608 - (Color3)",
+        "ShirtColor": "0.266667, 0.541176, 0.219608 - (Color3)",
+        "SkinColor": "0.913725, 0.760784, 0.647059 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Emperor Sinister": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "trick? no. just terror.",
+      "DisplayName": "emperor sinister",
+      "Image": "rbxassetid://71927210047232",
+      "Order": 235,
+      "PreviewColors": {
+        "PantsColor": "0.686275, 0.360784, 0 - (Color3)",
+        "RoleColor": "1, 0.580392, 0 - (Color3)",
+        "ShirtColor": "1, 0.580392, 0 - (Color3)",
+        "SkinColor": "1, 0.580392, 0 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Engineer": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i built that",
+      "DisplayName": "engie",
+      "Image": "rbxassetid://18627236956",
+      "Order": 56,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.313726, 0.25098 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.960784, 0.831373, 0.517647 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "FallenAngel": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "half angel / half demon / cool / rich / raised by wolves / has powers / anxious / depressed",
+      "DisplayName": "fallen angel",
+      "Image": "rbxassetid://131634678146634",
+      "Order": 269,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.211765, 0.219608 - (Color3)",
+        "RoleColor": "0.690196, 0.0470588, 0.14902 - (Color3)",
+        "ShirtColor": "0.501961, 0.0941176, 0.164706 - (Color3)",
+        "SkinColor": "0.690196, 0.0470588, 0.14902 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "FemGuest": {
+      "Author": "BimmyTheChimney",
+      "AuthorsNew": "7964571057",
+      "Description": "make a free account to change how you look!",
+      "DisplayName": "femguest",
+      "Image": "rbxassetid://72673117307860",
+      "Order": 229,
+      "PreviewColors": {
+        "PantsColor": "0, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0, 0, 0 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "FishSkin": {
+      "Author": "The_Basket",
+      "AuthorsNew": "50918109",
+      "Description": "YOU KNOW WHAT THAT MEANS!",
+      "DisplayName": "fish",
+      "Image": "rbxassetid://129143482122700",
+      "Order": 266,
+      "PreviewColors": {
+        "PantsColor": "0.435294, 0.541176, 0.737255 - (Color3)",
+        "RoleColor": "0.556863, 0.662745, 0.858824 - (Color3)",
+        "ShirtColor": "0.556863, 0.662745, 0.858824 - (Color3)",
+        "SkinColor": "0.556863, 0.662745, 0.858824 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Fishermen": {
+      "Author": "Squistic",
+      "AuthorsNew": "465782547",
+      "Description": "dude i got this amazing idea for a game",
+      "DisplayName": "fisherman",
+      "Image": "rbxassetid://95185992451072",
+      "Order": 131,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Rare"
+    },
+    "Fortress Crasher": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "braver than you know",
+      "DisplayName": "fortress crasher",
+      "Image": "rbxassetid://94070469844969",
+      "Order": 242,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.305882, 0.305882 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.768627, 0.156863, 0.109804 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Fox": {
+      "Author": "NicolaiXeno",
+      "Description": "a good swashbuckler never steals!",
+      "DisplayName": "wolf",
+      "Image": "rbxassetid://138619706004272",
+      "Order": 138,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.196078, 0.196078 - (Color3)",
+        "RoleColor": "0.639216, 0.294118, 0.294118 - (Color3)",
+        "ShirtColor": "0.639216, 0.294118, 0.294118 - (Color3)",
+        "SkinColor": "0.639216, 0.294118, 0.294118 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Foxie": {
+      "Author": "BlueGuy",
+      "AuthorsNew": "932753232",
+      "Description": "silly fox",
+      "DisplayName": "foxie",
+      "Image": "rbxassetid://90636858267104",
+      "Order": 245,
+      "PreviewColors": {
+        "PantsColor": "0.25098, 0.235294, 0.235294 - (Color3)",
+        "RoleColor": "0.768627, 0.203922, 0.188235 - (Color3)",
+        "ShirtColor": "0.768627, 0.203922, 0.188235 - (Color3)",
+        "SkinColor": "0.933333, 0.815686, 0.745098 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "FrankMonster": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "FRANKENSTEIN IS THE GUY NOT THE MONSTER",
+      "DisplayName": "frank's monster",
+      "Exclude": true,
+      "Image": "rbxassetid://107371458089882",
+      "Order": 106,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.423529, 0.619608, 0.360784 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "GHOUL": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "why high vault when i can just fly",
+      "DisplayName": "ghoul",
+      "Image": "rbxassetid://125244052961414",
+      "Order": 93,
+      "PreviewColors": {
+        "PantsColor": "0.85098, 0.32549, 0.32549 - (Color3)",
+        "RoleColor": "0.647059, 0.168627, 0.239216 - (Color3)",
+        "ShirtColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "SkinColor": "0.647059, 0.168627, 0.239216 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "Gameblox": {
+      "Author": "TO0N3D",
+      "AuthorsNew": "759807422",
+      "Description": "pls dont sue us",
+      "DisplayName": "gameblox",
+      "Image": "rbxassetid://18627053960",
+      "Order": 55,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.423529, 0.843137 - (Color3)",
+        "RoleColor": "0.0941176, 0.517647, 0.960784 - (Color3)",
+        "ShirtColor": "0.0941176, 0.517647, 0.960784 - (Color3)",
+        "SkinColor": "0.0941176, 0.517647, 0.960784 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "GhostMod": {
+      "AdminOnly": true,
+      "Description": "moderator",
+      "DisplayName": "ghost mod",
+      "Image": "rbxassetid://17601053684",
+      "Order": 161,
+      "PreviewColors": {
+        "PantsColor": "0.482353, 0.792157, 1 - (Color3)",
+        "RoleColor": "0.482353, 0.792157, 1 - (Color3)",
+        "ShirtColor": "0.482353, 0.792157, 1 - (Color3)",
+        "SkinColor": "0.482353, 0.792157, 1 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "Ghoulface": {
+      "Author": "8_Xewu27",
+      "AuthorsNew": "2471826222",
+      "Description": "you hang up on me again, i'll tag you like a fish",
+      "DisplayName": "ghoulface",
+      "Exclude": true,
+      "Image": "rbxassetid://123178738448051",
+      "Order": 279,
+      "PreviewColors": {
+        "PantsColor": "0.129412, 0.129412, 0.129412 - (Color3)",
+        "RoleColor": "0.423529, 0.423529, 0.423529 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.172549 - (Color3)",
+        "SkinColor": "0.12549, 0.12549, 0.141176 - (Color3)"
+      },
+      "Rarity": "HalloweenBundle"
+    },
+    "Gifted": {
+      "Author": "yasailovesyou",
+      "AuthorsNew": "669855155",
+      "Description": "all i want for christmas is u",
+      "DisplayName": "gifted",
+      "Exclude": true,
+      "Image": "rbxassetid://73651602481442",
+      "Order": 125,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Guy": {
+      "Description": "see you soon",
+      "DisplayName": "guy",
+      "Exclude": true,
+      "Image": "rbxassetid://131052407030404",
+      "Order": 202,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.101961, 0.117647 - (Color3)",
+        "RoleColor": "0.384314, 0.439216, 0.541176 - (Color3)",
+        "ShirtColor": "0.12549, 0.133333, 0.14902 - (Color3)",
+        "SkinColor": "0.690196, 0.721569, 0.768627 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Hallows2024_Crown": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows crown",
+      "Image": "rbxassetid://18307772546",
+      "Order": 180,
+      "PreviewColors": {
+        "PantsColor": "0.109804, 0.109804, 0.12549 - (Color3)",
+        "RoleColor": "1, 0.819608, 0 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "SkinColor": "1, 0.819608, 0 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Hallows2024_EyelessJack": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows eyeless jack",
+      "Image": "rbxassetid://18307772546",
+      "Order": 184,
+      "PreviewColors": {
+        "PantsColor": "0.109804, 0.117647, 0.141176 - (Color3)",
+        "RoleColor": "0.164706, 0.180392, 0.219608 - (Color3)",
+        "ShirtColor": "0.164706, 0.180392, 0.219608 - (Color3)",
+        "SkinColor": "0.164706, 0.180392, 0.219608 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Hallows2024_Headless": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows headless",
+      "Image": "rbxassetid://18307772546",
+      "Order": 182,
+      "PreviewColors": {
+        "PantsColor": "0.12549, 0.117647, 0.14902 - (Color3)",
+        "RoleColor": "0.188235, 0.172549, 0.211765 - (Color3)",
+        "ShirtColor": "0.188235, 0.172549, 0.211765 - (Color3)",
+        "SkinColor": "0.188235, 0.172549, 0.211765 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Hallows2024_Jason": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows jason",
+      "Image": "rbxassetid://18307772546",
+      "Order": 186,
+      "PreviewColors": {
+        "PantsColor": "0.14902, 0.156863, 0.141176 - (Color3)",
+        "RoleColor": "0.211765, 0.227451, 0.203922 - (Color3)",
+        "ShirtColor": "0.211765, 0.227451, 0.203922 - (Color3)",
+        "SkinColor": "0.211765, 0.227451, 0.203922 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Hallows2024_JeffTheKiller": {
+      "Description": "YOU GUYS! WE FOUND THE ORIGINAL!",
+      "DisplayName": "jeff",
+      "Image": "rbxassetid://128300680212360",
+      "LikeAndGroup": true,
+      "Order": 183,
+      "PreviewColors": {
+        "PantsColor": "1, 1, 1 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Legendary"
+    },
+    "Hallows2024_Saint": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows saint",
+      "Image": "rbxassetid://18307772546",
+      "Order": 189,
+      "PreviewColors": {
+        "PantsColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+        "RoleColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+        "ShirtColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+        "SkinColor": "0.490196, 0.490196, 0.490196 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Hallows2024_Skeleton": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows skeleton",
+      "Image": "rbxassetid://18307772546",
+      "Order": 188,
+      "PreviewColors": {
+        "PantsColor": "0.862745, 0.862745, 0.878431 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Hallows2024_Slenderman": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows slenderman",
+      "Image": "rbxassetid://18307772546",
+      "Order": 187,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.0705882, 0.0784314 - (Color3)",
+        "RoleColor": "0.0941176, 0.0941176, 0.101961 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0941176, 0.101961 - (Color3)",
+        "SkinColor": "0.0941176, 0.0941176, 0.101961 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Hallows2024_SmileDog": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows smile dog",
+      "Image": "rbxassetid://18307772546",
+      "Order": 185,
+      "PreviewColors": {
+        "PantsColor": "0.133333, 0.12549, 0.12549 - (Color3)",
+        "RoleColor": "0.658824, 0.141176, 0.141176 - (Color3)",
+        "ShirtColor": "0.188235, 0.172549, 0.172549 - (Color3)",
+        "SkinColor": "0.658824, 0.141176, 0.141176 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Hallows2024_WitchHat": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows witchhat",
+      "Image": "rbxassetid://18307772546",
+      "Order": 181,
+      "PreviewColors": {
+        "PantsColor": "0.0352941, 0.00784314, 0.0470588 - (Color3)",
+        "RoleColor": "0.313726, 0, 0.352941 - (Color3)",
+        "ShirtColor": "0.305882, 0, 0.384314 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "HotChocolate": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "now, how 'bout i fix you some chocolate?",
+      "DisplayName": "hot chocolate",
+      "Exclude": true,
+      "Image": "rbxassetid://84840107932477",
+      "Order": 286,
+      "PreviewColors": {
+        "PantsColor": "0.266667, 0.262745, 0.270588 - (Color3)",
+        "RoleColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "HungryZombie": {
+      "Description": "brainz...",
+      "DisplayName": "hungry zombie",
+      "Image": "rbxassetid://84665374879308",
+      "Order": 289,
+      "PreviewColors": {
+        "PantsColor": "0.352941, 0.470588, 0.745098 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "1, 1, 1 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "IGOR": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i can't stop you, i can't rock too",
+      "DisplayName": "igor",
+      "Image": "rbxassetid://80593746778633",
+      "Order": 200,
+      "PreviewColors": {
+        "PantsColor": "0.0784314, 0.360784, 0.815686 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0941176, 0.423529, 0.92549 - (Color3)",
+        "SkinColor": "0.721569, 0.556863, 0.4 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "InfectionOutfit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "i see you!!!",
+      "DisplayName": "infection",
+      "Image": "rbxassetid://105356260077125",
+      "Order": 178,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.478431, 0.282353, 0.282353 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "ItsThump": {
+      "Description": "Wee toddler",
+      "DisplayName": "thump",
+      "Image": "rbxassetid://14606409728",
+      "Order": 220,
+      "PreviewColors": {
+        "PantsColor": "0.647059, 0.541176, 0.12549 - (Color3)",
+        "RoleColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "ShirtColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Special"
+    },
+    "Janitor": {
+      "Author": "ChandelureBoi & Niclekk",
+      "AuthorsNew": [
+        "1632374261",
+        "724254153"
+      ],
+      "Description": "im moppin 'ere",
+      "DisplayName": "janitor",
+      "Image": "rbxassetid://18771492464",
+      "Order": 20,
+      "PreviewColors": {
+        "PantsColor": "0, 0.12549, 0.376471 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.278431, 0.290196, 1 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Jester": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i'm turning into jester!!!!",
+      "DisplayName": "jester",
+      "Image": "rbxassetid://90068073267489",
+      "Order": 111,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.133333, 0.14902 - (Color3)",
+        "RoleColor": "0.878431, 0.243137, 0.243137 - (Color3)",
+        "ShirtColor": "0.878431, 0.243137, 0.243137 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "KORE": {
+      "Description": "we have korblox at home",
+      "DisplayName": "kore",
+      "Image": "rbxassetid://135944590608710",
+      "Order": 193,
+      "PreviewColors": {
+        "HeadColor": "0.376471, 0.447059, 0.556863 - (Color3)",
+        "PantsColor": "0.243137, 0.321569, 0.478431 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.345098, 0.439216, 0.619608 - (Color3)",
+        "SkinColor": "0.854902, 0.878431, 0.917647 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "KillDroid": {
+      "Author": "Squistic",
+      "AuthorsNew": "229590000",
+      "Description": "Timmy Must Pay...",
+      "DisplayName": "killdroid",
+      "Image": "rbxassetid://84524402332805",
+      "Order": 261,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.203922, 0.203922 - (Color3)",
+        "RoleColor": "0.639216, 0.294118, 0.294118 - (Color3)",
+        "ShirtColor": "0.639216, 0.294118, 0.294118 - (Color3)",
+        "SkinColor": "0.639216, 0.294118, 0.294118 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Kimono": {
+      "Author": "TO0N3D",
+      "AuthorsNew": "759807422",
+      "Description": "bricks brah",
+      "DisplayName": "kimono",
+      "Image": "rbxassetid://106063197994396",
+      "Order": 53,
+      "PreviewColors": {
+        "PantsColor": "0.203922, 0.113725, 0.0823529 - (Color3)",
+        "RoleColor": "0.854902, 0.67451, 0.847059 - (Color3)",
+        "ShirtColor": "0.909804, 0.768627, 0.901961 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "King": {
+      "AdminOnly": true,
+      "Description": "shoutout to combat initiation (you shouldn't have this lol)",
+      "DisplayName": "king",
+      "Image": "rbxassetid://18307772546",
+      "Order": 179,
+      "PreviewColors": {
+        "PantsColor": "0, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
+      "Rarity": "Special"
+    },
+    "KingWin": {
+      "AdminOnly": true,
+      "Description": "whuh",
+      "DisplayName": "king (winner)",
+      "Image": "rbxassetid://18307772546",
+      "Order": 190,
+      "PreviewColors": {
+        "PantsColor": "0, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
+      "Rarity": "Special"
+    },
+    "Kitty": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "sweet, sharp, and ready for duty",
+      "DisplayName": "kitty",
+      "Image": "rbxassetid://76311030218641",
+      "Order": 231,
+      "PreviewColors": {
+        "PantsColor": "0.290196, 0.188235, 0.14902 - (Color3)",
+        "RoleColor": "0.384314, 0.258824, 0.203922 - (Color3)",
+        "ShirtColor": "0.384314, 0.258824, 0.203922 - (Color3)",
+        "SkinColor": "0.94902, 0.831373, 0.729412 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Knight": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "LEEEEEROOOOOOOOOOY JENKIIIIINNNS",
+      "DisplayName": "knight",
+      "Image": "rbxassetid://18309579270",
+      "LikeAndGroup": true,
+      "Order": 13,
+      "PreviewColors": {
+        "PantsColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "RoleColor": "0.388235, 0.372549, 0.384314 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Outrageous",
+      "Variants": {
+        "PearlescantKnight": {
+          "Description": "shiny! don't touch, please",
+          "DisplayName": "pearlescant knight",
+          "Image": "rbxassetid://18769075193",
+          "PreviewColors": {
+            "PantsColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+            "RoleColor": "1, 0, 0 - (Color3)",
+            "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+            "SkinColor": "0.921569, 0.921569, 0.941176 - (Color3)"
+          }
+        }
+      }
+    },
+    "KombatNinja": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "GET OVER HERE!",
+      "DisplayName": "kombatant",
+      "Image": "rbxassetid://123933910818562",
+      "Order": 271,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Rarity": "Epic",
+      "Variants": {
+        "Kombat Ninja No Hood": {
+          "Description": "GET OVER HERE!",
+          "DisplayName": "Kombatant (hoodless)",
+          "Image": "rbxassetid://123933910818562",
+          "PreviewColors": {
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+          },
+          "Rarity": "Epic"
+        }
+      }
+    },
+    "LastStander": {
+      "AdminOnly": true,
+      "Description": "always the last one standing",
+      "DisplayName": "last stander",
+      "Exclude": true,
+      "Image": "rbxassetid://139854766358175",
+      "Order": 195,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Leprechaun": {
+      "Author": "BlueGuyDev11231",
+      "AuthorsNew": "932753232",
+      "Description": "every coin you see is mine",
+      "DisplayName": "leprechaun",
+      "Image": "rbxassetid://103464654671517",
+      "Order": 203,
+      "PreviewColors": {
+        "PantsColor": "0.266667, 0.203922, 0.12549 - (Color3)",
+        "RoleColor": "0, 0.498039, 0 - (Color3)",
+        "ShirtColor": "0, 0.498039, 0 - (Color3)",
+        "SkinColor": "0.941176, 0.8, 0.67451 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Lifeguard": {
+      "AdminOnly": true,
+      "Author": "wip",
+      "AuthorsNew": "1207900452",
+      "Description": "lifeguard",
+      "DisplayName": "lifeguard",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 275,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "MELO": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "popipo",
+      "DisplayName": "melo",
+      "Image": "rbxassetid://79393443861392",
+      "Order": 214,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.164706, 0.227451 - (Color3)",
+        "RoleColor": "0, 0.345098, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.94902, 0.878431, 0.831373 - (Color3)"
+      },
+      "Rarity": "Outrageous",
+      "Variants": {
+        "MESSYMELO": {
+          "Author": "GlaresOfChaos & NicolaiXeno",
+          "Description": "popipo",
+          "DisplayName": "messy hair melo",
+          "Image": "rbxassetid://81813503935517",
+          "PreviewColors": {
+            "PantsColor": "0.180392, 0.219608, 0.25098 - (Color3)",
+            "RoleColor": "0.443137, 0.72549, 0.858824 - (Color3)",
+            "ShirtColor": "0.501961, 0.733333, 0.858824 - (Color3)",
+            "SkinColor": "0.94902, 0.878431, 0.831373 - (Color3)"
+          }
+        }
+      }
+    },
+    "Maid": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "i lost a bet",
+      "DisplayName": "maid",
+      "Image": "rbxassetid://127372620913310",
+      "Order": 96,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "ShirtColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Mark": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "i spy with my little eye",
+      "DisplayName": "mark",
+      "Image": "rbxassetid://87153017013139",
+      "Order": 145,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.235294, 0.243137 - (Color3)",
+        "RoleColor": "0.305882, 0.313726, 0.321569 - (Color3)",
+        "ShirtColor": "0.305882, 0.313726, 0.321569 - (Color3)",
+        "SkinColor": "0.423529, 0.439216, 0.454902 - (Color3)"
+      },
+      "Rarity": "CICollab"
+    },
+    "MeloBunny": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "popipo, but again",
+      "DisplayName": "melo bunny",
+      "Image": "rbxassetid://104755835076816",
+      "Order": 211,
+      "PreviewColors": {
+        "PantsColor": "0.203922, 0.211765, 0.235294 - (Color3)",
+        "RoleColor": "0.737255, 0.827451, 1 - (Color3)",
+        "ShirtColor": "0.439216, 0.494118, 0.619608 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Mimic": {
+      "Author": "8_Xewu27",
+      "AuthorsNew": "2471826222",
+      "Description": "this one elf girl thinks i'm a real chest",
+      "DisplayName": "mimic",
+      "Image": "rbxassetid://121669657587452",
+      "Order": 117,
+      "PreviewColors": {
+        "PantsColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "RoleColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "ShirtColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "SkinColor": "0.14902, 0.517647, 0.792157 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Mito": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "pretty on the surface. darker underneath",
+      "DisplayName": "mito",
+      "Image": "rbxassetid://110809361921124",
+      "Order": 234,
+      "PreviewColors": {
+        "PantsColor": "0.462745, 0.203922, 0.219608 - (Color3)",
+        "RoleColor": "0.619608, 0.282353, 0.298039 - (Color3)",
+        "ShirtColor": "0.619608, 0.282353, 0.298039 - (Color3)",
+        "SkinColor": "0.92549, 0.784314, 0.698039 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "MonsterHouseOutfit": {
+      "Author": "RealDoctorLeaf",
+      "AuthorsNew": "3884336398",
+      "Description": "no trespassing!",
+      "DisplayName": "haunted house",
+      "Image": "rbxassetid://113722372778759",
+      "Order": 104,
+      "PreviewColors": {
+        "PantsColor": "0.419608, 0.376471, 0.419608 - (Color3)",
+        "RoleColor": "1, 0.533333, 0 - (Color3)",
+        "ShirtColor": "0.529412, 0.478431, 0.529412 - (Color3)",
+        "SkinColor": "1, 0.533333, 0 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "MrRobot": {
+      "Description": "beep boop",
+      "DisplayName": "mr. robot",
+      "Image": "rbxassetid://17590371172",
+      "Order": 42,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.329412, 0.235294 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.8, 0.556863, 0.411765 - (Color3)",
+        "SkinColor": "0.690196, 0.52549, 0.407843 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "MrWellington": {
+      "Description": "come close!",
+      "DisplayName": "mr wellington",
+      "Exclude": true,
+      "Image": "rbxassetid://80599179034867",
+      "Order": 282,
+      "PreviewColors": {
+        "PantsColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "RoleColor": "0.458824, 0, 0 - (Color3)",
+        "ShirtColor": "0.458824, 0, 0 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "ChristmasBundle",
+      "Variants": {
+        "MeltedWellington": {
+          "Description": "enough of this...",
+          "DisplayName": "melted wellington",
+          "Image": "rbxassetid://75446462843966",
+          "PreviewColors": {
+            "PantsColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "RoleColor": "0.458824, 0, 0 - (Color3)",
+            "ShirtColor": "0.458824, 0, 0 - (Color3)",
+            "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+          }
+        }
+      }
+    },
+    "Mummy": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "a cadaver",
+      "DisplayName": "mummy",
+      "Image": "rbxassetid://137890030934340",
+      "Order": 105,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.839216, 0.776471, 0.65098 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "Nightstitch": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "the midnight thread tying fear to beauty",
+      "DisplayName": "nightstitch",
+      "Image": "rbxassetid://83139212250841",
+      "Order": 236,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "RoleColor": "0.227451, 0.227451, 0.243137 - (Color3)",
+        "ShirtColor": "0.227451, 0.227451, 0.243137 - (Color3)",
+        "SkinColor": "0.227451, 0.227451, 0.243137 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Nutcracker": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "im allergic to peanuts",
+      "DisplayName": "Nutcracker",
+      "Image": "rbxassetid://81539401661594",
+      "Order": 118,
+      "PreviewColors": {
+        "PantsColor": "0.196078, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.670588 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
+      "Rarity": "Holiday2024"
+    },
+    "PRINCESS": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "WIP",
+      "DisplayName": "princess",
+      "Image": "rbxassetid://77704621905028",
+      "Order": 89,
+      "PreviewColors": {
+        "PantsColor": "0.556863, 0.423529, 0.133333 - (Color3)",
+        "RoleColor": "0.886275, 0.196078, 0.196078 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "PUMPKIN": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "who stuck a knife in my face",
+      "DisplayName": "pumpkin",
+      "Image": "rbxassetid://128210521315602",
+      "Order": 92,
+      "PreviewColors": {
+        "PantsColor": "0.647059, 0.141176, 0.141176 - (Color3)",
+        "RoleColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "ShirtColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "SkinColor": "0.917647, 0.580392, 0.266667 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "Pal": {
+      "Author": "BimmyTheChimney",
+      "AuthorsNew": "7964571057",
+      "Description": "choose your character",
+      "DisplayName": "pal",
+      "Image": "rbxassetid://118091828780969",
+      "Order": 228,
+      "PreviewColors": {
+        "PantsColor": "0, 0.388235, 0.831373 - (Color3)",
+        "RoleColor": "0, 0, 0 - (Color3)",
+        "ShirtColor": "0, 0.45098, 1 - (Color3)",
+        "SkinColor": "1, 0.8, 0.6 - (Color3)"
+      },
+      "Rarity": "Rare"
+    },
+    "PeanutButterJelly": {
+      "Author": "Stevonthy",
+      "AuthorsNew": "254059916",
+      "Description": "there he go there he go there he go there he go",
+      "DisplayName": "pb&j",
+      "Image": "rbxassetid://18763673427",
+      "Order": 60,
+      "PreviewColors": {
+        "PantsColor": "0.886275, 0.607843, 0.25098 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.835294, 0.45098, 0.239216 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Pirate": {
+      "Description": "there's so many thieves in this sea",
+      "DisplayName": "pirate",
+      "Exclude": true,
+      "Image": "rbxassetid://118289245091461",
+      "Order": 194,
+      "PreviewColors": {
+        "PantsColor": "0.501961, 0.109804, 0.0784314 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "PixelBunny": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "the bite of...",
+      "DisplayName": "pixel bunny",
+      "Image": "rbxassetid://117227457460509",
+      "Order": 213,
+      "PreviewColors": {
+        "PantsColor": "0, 0.266667, 0.8 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0, 0.34902, 1 - (Color3)",
+        "SkinColor": "0, 0.34902, 1 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "PlagueDoctor": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "oh good heavens, it's worse than i thought.",
+      "DisplayName": "pestilent",
+      "Exclude": true,
+      "Image": "rbxassetid://18312522334",
+      "Order": 16,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.14902, 0.14902, 0.164706 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Plumber": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "mamma mia!",
+      "DisplayName": "plumber",
+      "Image": "rbxassetid://70496204530522",
+      "Order": 210,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.227451, 0.619608 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0, 0.34902, 1 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Plushie": {
+      "Author": "Xanjwarhdalt",
+      "AuthorsNew": "3170239406",
+      "Description": "its just 200 pledges",
+      "DisplayName": "plushie",
+      "Image": "rbxassetid://122179105265446",
+      "Order": 133,
+      "PreviewColors": {
+        "PantsColor": "0.0156863, 0.686275, 0.92549 - (Color3)",
+        "RoleColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "ShirtColor": "0.0431373, 0.45098, 0.686275 - (Color3)",
+        "SkinColor": "0.8, 0.815686, 0.839216 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Pretty Princess": {
+      "AdminOnly": true,
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "test",
+      "DisplayName": "pretty princess",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 233,
+      "PreviewColors": {
+        "PantsColor": "0, 0.345098, 0.72549 - (Color3)",
+        "RoleColor": "0, 0.517647, 1 - (Color3)",
+        "ShirtColor": "0, 0.517647, 1 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "RavenReaper": {
+      "Author": "snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "TAKE THE UNIVERSE AND GRIND IT DOWN TO THE FINEST POWDER AND SIEVE IT THROUGH THE FINEST SIEVE AND THEN SHOW ME ONE ATOM OF JUSTICE, ONE MOLECULE OF MERCY. AND YET YOU ACT AS IF THERE IS SOME IDEAL ORDER IN THE WORLD OR SOME RIGHTNESS IN THE UNIVERSE BY WHICH IT MAY BE JUDGED.",
+      "DisplayName": "raven reaper",
+      "Image": "rbxassetid://17859345455",
+      "Order": 4,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.156863, 0.172549 - (Color3)",
+        "RoleColor": "0.211765, 0.203922, 0.211765 - (Color3)",
+        "ShirtColor": "0.211765, 0.203922, 0.211765 - (Color3)",
+        "SkinColor": "0.266667, 0.282353, 0.305882 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Regiment": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "uniform of leaders who dare to fight beyond the walls",
+      "DisplayName": "regiment",
+      "Image": "rbxassetid://94893980604343",
+      "Order": 230,
+      "PreviewColors": {
+        "PantsColor": "0.321569, 0.266667, 0.203922 - (Color3)",
+        "RoleColor": "0.266667, 0.462745, 0.25098 - (Color3)",
+        "ShirtColor": "0.266667, 0.462745, 0.25098 - (Color3)",
+        "SkinColor": "0.941176, 0.8, 0.682353 - (Color3)"
+      },
+      "Rarity": "Outrageous",
+      "Variants": {
+        "Titan Shifter": {
+          "Description": "standard issue uniform of those who dare to fight beyond the walls",
+          "DisplayName": "titan shifter",
+          "Image": "rbxassetid://73752741001376",
+          "PreviewColors": {
+            "PantsColor": "0.266667, 0.203922, 0.156863 - (Color3)",
+            "RoleColor": "0.376471, 0.290196, 0.227451 - (Color3)",
+            "ShirtColor": "0.376471, 0.290196, 0.227451 - (Color3)",
+            "SkinColor": "0.941176, 0.8, 0.682353 - (Color3)"
+          },
+          "Rarity": "Outrageous"
+        }
+      }
+    },
+    "Renegade": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "man, i guess that's fate...",
+      "DisplayName": "renegade",
+      "Image": "rbxassetid://18625477260",
+      "Order": 54,
+      "PreviewColors": {
+        "PantsColor": "0.192157, 0.172549, 0.188235 - (Color3)",
+        "RoleColor": "0.25098, 0.235294, 0.25098 - (Color3)",
+        "ShirtColor": "0.192157, 0.172549, 0.188235 - (Color3)",
+        "SkinColor": "0.180392, 0.188235, 0.203922 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "RoboArms": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "hello runner",
+      "DisplayName": "robo arms",
+      "Image": "rbxassetid://105554016226368",
+      "Order": 44,
+      "PreviewColors": {
+        "PantsColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Rockstar": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "smells like teen spirit",
+      "DisplayName": "rockstar",
+      "Image": "rbxassetid://18325895613",
+      "LikeAndGroup": true,
+      "Order": 24,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.133333, 0.141176 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.831373, 0.776471, 0.752941 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Outrageous"
+    },
+    "Roswell": {
+      "Author": "uglyburger0",
+      "AuthorsNew": "22718068",
+      "Description": "nothing happened in 1947",
+      "DisplayName": "roswell",
+      "Image": "rbxassetid://17863914821",
+      "Order": 23,
+      "PreviewColors": {
+        "PantsColor": "0.580392, 0.611765, 0.541176 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.658824, 0.690196, 0.619608 - (Color3)",
+        "SkinColor": "1, 1, 1 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "RuinGuard": {
+      "Author": "snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "guard of a kingdom long gone",
+      "DisplayName": "ruin guard",
+      "Image": "rbxassetid://112318080069990",
+      "Order": 268,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.454902, 0.462745, 0.494118 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Runner Plush": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "untitled merch game",
+      "DisplayName": "runner plush",
+      "Image": "rbxassetid://111262054338170",
+      "Order": 257,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Holiday2025"
+    },
+    "SB_Jorgis": {
+      "Author": "shinon",
+      "AuthorsNew": "704409337",
+      "Description": "anyway enough about that. let's talk about my busted knee",
+      "DisplayName": "jorgis",
+      "Image": "rbxassetid://92983294400204",
+      "Order": 148,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.329412, 0.345098 - (Color3)",
+        "RoleColor": "0.403922, 0, 0.635294 - (Color3)",
+        "ShirtColor": "0.403922, 0, 0.635294 - (Color3)",
+        "SkinColor": "0.572549, 0.572549, 0.588235 - (Color3)"
+      },
+      "Rarity": "SlapBattlesCollab"
+    },
+    "SB_Pablo": {
+      "Author": "shinon",
+      "AuthorsNew": "704409337",
+      "Description": "HEHEHEHE YES, SUIT UP!",
+      "DisplayName": "pablo",
+      "Image": "rbxassetid://109886832085407",
+      "Order": 149,
+      "PreviewColors": {
+        "PantsColor": "0.803922, 0.803922, 0.803922 - (Color3)",
+        "RoleColor": "0.0745098, 0.741176, 0 - (Color3)",
+        "ShirtColor": "0.803922, 0.803922, 0.803922 - (Color3)",
+        "SkinColor": "0.0745098, 0.741176, 0 - (Color3)"
+      },
+      "Rarity": "SlapBattlesCollab"
+    },
+    "SCARECROW": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i dont want to stand in a field alone anymore",
+      "DisplayName": "scarecrow",
+      "Image": "rbxassetid://96506498524106",
+      "Order": 90,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.133333, 0.14902 - (Color3)",
+        "RoleColor": "0.647059, 0.239216, 0.313726 - (Color3)",
+        "ShirtColor": "0.647059, 0.176471, 0.176471 - (Color3)",
+        "SkinColor": "0.690196, 0.219608, 0.219608 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "SCP096": {
+      "AdminOnly": true,
+      "Description": "4 freaking studs",
+      "DisplayName": "scp-096",
+      "Image": "rbxassetid://17617086834",
+      "Order": 167,
+      "PreviewColors": {
+        "PantsColor": "0.721569, 0.705882, 0.698039 - (Color3)",
+        "RoleColor": "0.823529, 0.807843, 0.8 - (Color3)",
+        "ShirtColor": "0.823529, 0.807843, 0.8 - (Color3)",
+        "SkinColor": "0.823529, 0.807843, 0.8 - (Color3)"
+      },
+      "Rarity": "Admin",
+      "Variants": {
+        "Enraged": {
+          "Description": "JOE",
+          "DisplayName": "4 freaking studs",
+          "Image": "rbxassetid://17618539228",
+          "PreviewColors": {
+            "PantsColor": "0.721569, 0.705882, 0.698039 - (Color3)",
+            "RoleColor": "0.823529, 0.807843, 0.8 - (Color3)",
+            "ShirtColor": "0.823529, 0.807843, 0.8 - (Color3)",
+            "SkinColor": "0.823529, 0.807843, 0.8 - (Color3)"
+          }
+        }
+      }
+    },
+    "SWAT": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "protect and serve.",
+      "DisplayName": "SWAT",
+      "Image": "rbxassetid://18309068903",
+      "Order": 26,
+      "PreviewColors": {
+        "PantsColor": "0.172549, 0.188235, 0.211765 - (Color3)",
+        "RoleColor": "0.596078, 0.592157, 0.603922 - (Color3)",
+        "ShirtColor": "0.172549, 0.188235, 0.211765 - (Color3)",
+        "SkinColor": "0.298039, 0.313726, 0.337255 - (Color3)"
+      },
+      "Rarity": "Mythic",
+      "Variants": {
+        "SWATNoShield": {
+          "Description": "to just serve. serving.",
+          "DisplayName": "SWAT (no shield)",
+          "Image": "rbxassetid://18309142066",
+          "PreviewColors": {
+            "PantsColor": "0.172549, 0.188235, 0.211765 - (Color3)",
+            "RoleColor": "0.596078, 0.592157, 0.603922 - (Color3)",
+            "ShirtColor": "0.172549, 0.188235, 0.211765 - (Color3)",
+            "SkinColor": "0.298039, 0.313726, 0.337255 - (Color3)"
+          },
+          "Price": 0,
+          "Rarity": ""
+        }
+      }
+    },
+    "Samurai": {
+      "Author": "Squistic",
+      "AuthorsNew": "229590000",
+      "Description": "the strongest of his era",
+      "DisplayName": "samurai",
+      "Image": "rbxassetid://136640068908045",
+      "Order": 262,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.243137, 0.305882 - (Color3)",
+        "RoleColor": "0.960784, 0.145098, 0.0823529 - (Color3)",
+        "ShirtColor": "0.960784, 0.145098, 0.0823529 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Scientist": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "ze healing is not as rewarding as ze hurting",
+      "DisplayName": "scientist",
+      "Image": "rbxassetid://90970995183033",
+      "Order": 15,
+      "PreviewColors": {
+        "PantsColor": "0.243137, 0.243137, 0.25098 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.768627, 0.768627, 0.784314 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Scout": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "Grass Grows, Birds Flies, Sun Shines, And Brother... I Tag People. BONK!",
+      "DisplayName": "scout",
+      "Image": "rbxassetid://112225487612456",
+      "Order": 239,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.376471, 0.321569 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.913725, 0.737255, 0.619608 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Shark": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "what are fish again?",
+      "DisplayName": "shark",
+      "Exclude": true,
+      "Image": "rbxassetid://98185756050660",
+      "Order": 277,
+      "PreviewColors": {
+        "ArmsColor": "0, 0.286275, 0.705882 - (Color3)",
+        "HeadColor": "0.992157, 0.917647, 0.552941 - (Color3)",
+        "PantsColor": "0, 0.219608, 0.580392 - (Color3)",
+        "RoleColor": "0, 0.286275, 0.705882 - (Color3)",
+        "ShirtColor": "0, 0.286275, 0.705882 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "SummerBundle"
+    },
+    "ShortFuse": {
+      "Author": "maplazalea and shaddinaround",
+      "AuthorsNew": [
+        "195818320",
+        "179214622"
+      ],
+      "Description": "\"IM DA BOMB\" - ChandelureBoi",
+      "DisplayName": "shortfuse",
+      "Image": "rbxassetid://80430844055890",
+      "Order": 132,
+      "PreviewColors": {
+        "PantsColor": "0.556863, 0.337255, 0.164706 - (Color3)",
+        "RoleColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "ShirtColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "SkinColor": "0.847059, 0.529412, 0.286275 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Skater": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "utg update on the skatestation 2",
+      "DisplayName": "skater",
+      "Image": "rbxassetid://17859345636",
+      "Order": 1,
+      "PreviewColors": {
+        "PantsColor": "0.501961, 0.0784314, 0.0784314 - (Color3)",
+        "RoleColor": "0.721569, 0.109804, 0.109804 - (Color3)",
+        "ShirtColor": "0.721569, 0.109804, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Sleep": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "zzzzzzzzz....",
+      "DisplayName": "sleep",
+      "Image": "rbxassetid://101159726715308",
+      "Order": 102,
+      "PreviewColors": {
+        "PantsColor": "0.509804, 0.513726, 0.529412 - (Color3)",
+        "RoleColor": "0.356863, 0.364706, 0.411765 - (Color3)",
+        "ShirtColor": "0.356863, 0.364706, 0.411765 - (Color3)",
+        "SkinColor": "0.815686, 0.815686, 0.831373 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Slenderman": {
+      "AdminOnly": true,
+      "Description": "Collect my pages",
+      "DisplayName": "slenderman",
+      "Image": "rbxassetid://18823365296",
+      "Order": 219,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "Slim": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "collect them",
+      "DisplayName": "slim man",
+      "Image": "rbxassetid://109332746667535",
+      "Order": 110,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.0941176, 0.109804 - (Color3)",
+        "RoleColor": "0.109804, 0.109804, 0.12549 - (Color3)",
+        "ShirtColor": "0.109804, 0.109804, 0.12549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "SnowGal": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "when is this shift over",
+      "DisplayName": "snow gal",
+      "Exclude": true,
+      "Image": "rbxassetid://80200128752609",
+      "Order": 284,
+      "PreviewColors": {
+        "PantsColor": "0.470588, 0.313726, 0.254902 - (Color3)",
+        "RoleColor": "0.901961, 0.176471, 0.313726 - (Color3)",
+        "ShirtColor": "0.941176, 0.411765, 0.215686 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Snowman": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "did that just move?",
+      "DisplayName": "snowman",
+      "Image": "rbxassetid://104959605588933",
+      "Order": 112,
+      "PreviewColors": {
+        "PantsColor": "0.721569, 0.721569, 0.737255 - (Color3)",
+        "RoleColor": "0.815686, 0.815686, 0.815686 - (Color3)",
+        "ShirtColor": "0.815686, 0.815686, 0.815686 - (Color3)",
+        "SkinColor": "0.815686, 0.815686, 0.815686 - (Color3)"
+      },
+      "Rarity": "Holiday2024"
+    },
+    "Soldier": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "If tagging is sure to result in victory, then you must fight. Sun Tzu said that.",
+      "DisplayName": "soldier",
+      "Image": "rbxassetid://118843484344960",
+      "Order": 238,
+      "PreviewColors": {
+        "PantsColor": "0.360784, 0.305882, 0.266667 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.913725, 0.737255, 0.619608 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "Spade Knight": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "glory gleams brighter in gold",
+      "DisplayName": "spade knight",
+      "Image": "rbxassetid://73314681431772",
+      "Order": 241,
+      "PreviewColors": {
+        "PantsColor": "0.156863, 0.235294, 0.580392 - (Color3)",
+        "RoleColor": "0.219608, 0.321569, 0.768627 - (Color3)",
+        "ShirtColor": "0.219608, 0.321569, 0.768627 - (Color3)",
+        "SkinColor": "0.219608, 0.321569, 0.768627 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Sparkletime": {
+      "Author": "shinon",
+      "AuthorsNew": "704409337",
+      "Description": "sparkle on!",
+      "DisplayName": "sparkletime",
+      "Image": "rbxassetid://17859345069",
+      "Order": 21,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.141176, 0.156863 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0.223529, 0.235294 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Split": {
+      "Description": "don't get on my bad side",
+      "DisplayName": "split",
+      "Image": "rbxassetid://102455348215066",
+      "Order": 196,
+      "PreviewColors": {
+        "HeadColor": "0.992157, 0.917647, 0.552941 - (Color3)",
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RightArmColor": "0.992157, 0.917647, 0.552941 - (Color3)",
+        "RoleColor": "0, 0.345098, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.501961, 0.470588, 0.329412 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Spy": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "Intruder Alert!, Red Tagger In The Base!",
+      "DisplayName": "spy",
+      "Image": "rbxassetid://80948809243368",
+      "Order": 237,
+      "PreviewColors": {
+        "PantsColor": "0.329412, 0.235294, 0.203922 - (Color3)",
+        "RoleColor": "0.439216, 0.305882, 0.25098 - (Color3)",
+        "ShirtColor": "0.439216, 0.305882, 0.25098 - (Color3)",
+        "SkinColor": "0.658824, 0.501961, 0.423529 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "StarGuardian": {
+      "AdminOnly": true,
+      "Author": "Eef_x3",
+      "AuthorsNew": "177714903",
+      "Description": "wip idk",
+      "DisplayName": "star guardian",
+      "Image": "rbxassetid://90068073267489",
+      "Order": 130,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.133333, 0.14902 - (Color3)",
+        "RoleColor": "0.878431, 0.243137, 0.243137 - (Color3)",
+        "ShirtColor": "0.878431, 0.243137, 0.243137 - (Color3)",
+        "SkinColor": "0.878431, 0.243137, 0.243137 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "StarWarrior": {
+      "Author": "Eef_x3",
+      "AuthorsNew": "177714903",
+      "Description": "it's a shooting star, make a wish!",
+      "DisplayName": "star warrior",
+      "Image": "rbxassetid://121573110687514",
+      "Order": 129,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.14902, 0.768627 - (Color3)",
+        "RoleColor": "0.517647, 0.180392, 0.862745 - (Color3)",
+        "ShirtColor": "0.517647, 0.180392, 0.862745 - (Color3)",
+        "SkinColor": "0.768627, 0.878431, 0.92549 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "StickerManiac": {
+      "Author": "Xxshotgunfloodchamp1",
+      "AuthorsNew": "77098570",
+      "Description": "they won't come off help",
+      "DisplayName": "sticker maniac",
+      "Image": "rbxassetid://18307756841",
+      "Order": 25,
+      "PreviewColors": {
+        "PantsColor": "0.133333, 0.188235, 0.486275 - (Color3)",
+        "RoleColor": "0.164706, 0.235294, 0.596078 - (Color3)",
+        "ShirtColor": "0.164706, 0.235294, 0.596078 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "Student": {
+      "Description": "why do i always sit by the window",
+      "DisplayName": "student",
+      "Image": "rbxassetid://108646799547480",
+      "Order": 197,
+      "PreviewColors": {
+        "PantsColor": "0.219608, 0.25098, 0.305882 - (Color3)",
+        "RoleColor": "0, 0.345098, 1 - (Color3)",
+        "ShirtColor": "0.580392, 0.658824, 0.823529 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "SuperHero": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "you guys are the real heros...",
+      "DisplayName": "super hero",
+      "Image": "rbxassetid://95524851859534",
+      "Order": 139,
+      "PreviewColors": {
+        "PantsColor": "0.172549, 0.141176, 0.439216 - (Color3)",
+        "RoleColor": "0.188235, 0.156863, 0.494118 - (Color3)",
+        "ShirtColor": "0.188235, 0.156863, 0.494118 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "SuperTagger": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i have the sudden urge to farm",
+      "DisplayName": "super tagger",
+      "Image": "rbxassetid://82573960861069",
+      "Order": 212,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.4, 0.909804 - (Color3)",
+        "RoleColor": "1, 0.533333, 0.188235 - (Color3)",
+        "ShirtColor": "0.164706, 0.4, 0.909804 - (Color3)",
+        "SkinColor": "0.933333, 0.745098, 0.596078 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "Sweater": {
+      "Author": "yasailovesyou",
+      "AuthorsNew": "669855155",
+      "Description": "who spells neighborhood with a u",
+      "DisplayName": "sweater weather",
+      "Image": "rbxassetid://128527363280887",
+      "Order": 126,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.203922, 0.321569 - (Color3)",
+        "RoleColor": "0.133333, 0.517647, 0.721569 - (Color3)",
+        "ShirtColor": "0.133333, 0.517647, 0.721569 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "SweetBon": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "boss, can i leave?",
+      "DisplayName": "sweet bon",
+      "Exclude": true,
+      "Image": "rbxassetid://128860185962345",
+      "Order": 285,
+      "PreviewColors": {
+        "PantsColor": "0.105882, 0.164706, 0.207843 - (Color3)",
+        "RoleColor": "1, 0.34902, 0.34902 - (Color3)",
+        "ShirtColor": "1, 0.34902, 0.34902 - (Color3)",
+        "SkinColor": "0.8, 0.556863, 0.411765 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "SwordMaster": {
+      "Description": "so lonely at the top",
+      "DisplayName": "swordmaster",
+      "Image": "rbxassetid://136541314626015",
+      "Order": 199,
+      "PreviewColors": {
+        "ArmsColor": "0.14902, 0.298039, 0.721569 - (Color3)",
+        "PantsColor": "0.12549, 0.243137, 0.596078 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.14902, 0.298039, 0.721569 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "THEBLOXER": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "nowhere left to run",
+      "DisplayName": "the bloxler",
+      "Image": "rbxassetid://128250763905061",
+      "Order": 108,
+      "PreviewColors": {
+        "PantsColor": "0.211765, 0.211765, 0.235294 - (Color3)",
+        "RoleColor": "1, 0.615686, 1 - (Color3)",
+        "ShirtColor": "0.14902, 0.14902, 0.172549 - (Color3)",
+        "SkinColor": "1, 0.615686, 1 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "Tagbot": {
+      "AdminOnly": true,
+      "Author": "geocolada",
+      "AuthorsNew": "1448365173",
+      "Description": "beep boop",
+      "DisplayName": "tagbot",
+      "Exclude": true,
+      "Image": "rbxassetid://107040202334519",
+      "Order": 281,
+      "PreviewColors": {
+        "PantsColor": "0.298039, 0.227451, 0.203922 - (Color3)",
+        "RoleColor": "0.376471, 0.25098, 0.227451 - (Color3)",
+        "ShirtColor": "0.376471, 0.25098, 0.227451 - (Color3)",
+        "SkinColor": "0.964706, 0.92549, 0.67451 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "TaggerDrone": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "Just A Friendly Neighborhood Corporate Tagger Bot",
+      "DisplayName": "tagger drone",
+      "Image": "rbxassetid://122272109562996",
+      "Order": 264,
+      "PreviewColors": {
+        "PantsColor": "0.133333, 0.133333, 0.14902 - (Color3)",
+        "RoleColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "The Bold Action Man": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "I've Got The Perfect Plan.",
+      "DisplayName": "the bold action man",
+      "Image": "rbxassetid://120729555446175",
+      "Order": 240,
+      "PreviewColors": {
+        "PantsColor": "0.501961, 0.109804, 0.0784314 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.635294, 0.141176, 0.109804 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "TheArcader": {
+      "Author": "Dr_Radium",
+      "AuthorsNew": "1308015890",
+      "Description": "breaking records in every arcade",
+      "DisplayName": "the arcader",
+      "Image": "rbxassetid://103566903136012",
+      "Order": 207,
+      "PreviewColors": {
+        "PantsColor": "0.243137, 0.25098, 0.329412 - (Color3)",
+        "RoleColor": "0.603922, 0.65098, 1 - (Color3)",
+        "ShirtColor": "0.603922, 0.65098, 1 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "TheComedian": {
+      "Author": "Dr_Radium",
+      "AuthorsNew": "1308015890",
+      "Description": "mask on",
+      "DisplayName": "the comedian",
+      "Image": "rbxassetid://124677749805798",
+      "Order": 208,
+      "PreviewColors": {
+        "ArmsColor": "1, 0.870588, 0.164706 - (Color3)",
+        "HeadColor": "0.431373, 0.698039, 0.243137 - (Color3)",
+        "PantsColor": "0.843137, 0.721569, 0.12549 - (Color3)",
+        "RoleColor": "1, 0.870588, 0.164706 - (Color3)",
+        "ShirtColor": "1, 0.870588, 0.164706 - (Color3)",
+        "SkinColor": "0.431373, 0.698039, 0.243137 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "TheLegend": {
+      "Description": "give me one more tag",
+      "DisplayName": "the legend",
+      "Image": "rbxassetid://109241805027839",
+      "Order": 290,
+      "PreviewColors": {
+        "PantsColor": "0.882353, 0.117647, 0.117647 - (Color3)",
+        "RoleColor": "0.882353, 0.117647, 0.117647 - (Color3)",
+        "ShirtColor": "0.882353, 0.117647, 0.117647 - (Color3)",
+        "SkinColor": "0.8, 0.556863, 0.411765 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "TheRunner": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "dude it's him",
+      "DisplayName": "parkourist",
+      "Image": "rbxassetid://18771674198",
+      "Order": 45,
+      "PreviewColors": {
+        "PantsColor": "0.854902, 0.8, 0.556863 - (Color3)",
+        "RoleColor": "0.768627, 0.160784, 0.160784 - (Color3)",
+        "ShirtColor": "0.768627, 0.160784, 0.160784 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "TheStalker": {
+      "AdminOnly": true,
+      "Description": "holy",
+      "DisplayName": "the stalker",
+      "Image": "rbxassetid://17599428840",
+      "Order": 169,
+      "PreviewColors": {
+        "PantsColor": "0.0784314, 0.0705882, 0.0705882 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0784314, 0.0784314 - (Color3)",
+        "SkinColor": "1, 1, 1 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "ToonGuy": {
+      "Author": "Dr_Radium",
+      "AuthorsNew": "1308015890",
+      "Description": "golden era",
+      "DisplayName": "toonguy",
+      "Image": "rbxassetid://118963642219204",
+      "Order": 206,
+      "PreviewColors": {
+        "PantsColor": "0.619608, 0.619608, 0.635294 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.92549, 0.92549, 0.941176 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "ToyFigure": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "click clack click clack click",
+      "DisplayName": "toy figure",
+      "Image": "rbxassetid://18771641611",
+      "Order": 18,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "ToyNico": {
+      "AdminOnly": true,
+      "Description": "its him",
+      "DisplayName": "toy Nicolai",
+      "Image": "rbxassetid://17590581201",
+      "Order": 172,
+      "PreviewColors": {
+        "PantsColor": "0.156863, 0.156863, 0.156863 - (Color3)",
+        "RoleColor": "0.596078, 0.0784314, 0.0862745 - (Color3)",
+        "ShirtColor": "0.596078, 0.0784314, 0.0862745 - (Color3)",
+        "SkinColor": "0.596078, 0.596078, 0.611765 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "TrackRunner": {
+      "Author": "maplazalea & shaddinaround",
+      "AuthorsNew": [
+        "195818320",
+        "179214622"
+      ],
+      "Description": "she a runner she a trackstar",
+      "DisplayName": "track runner",
+      "Image": "rbxassetid://17713547536",
+      "Order": 43,
+      "PreviewColors": {
+        "PantsColor": "0.14902, 0.164706, 0.196078 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "TreasureFinder": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "dude i suck at this",
+      "DisplayName": "treasurerer",
+      "Exclude": true,
+      "Image": "rbxassetid://18769330288",
+      "Order": 61,
+      "PreviewColors": {
+        "PantsColor": "1, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.878431, 0.745098, 0.635294 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Outrageous"
+    },
+    "Truck": {
+      "AdminOnly": true,
+      "Author": "ck7608",
+      "AuthorsNew": "678190017",
+      "Description": "how do you type out the transformers noise",
+      "DisplayName": "truck",
+      "Exclude": true,
+      "Image": "rbxassetid://18628306440",
+      "Order": 57,
+      "PreviewColors": {
+        "PantsColor": "0.580392, 0.580392, 0.596078 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.768627, 0.156863, 0.109804 - (Color3)"
+      },
+      "Price": 25000,
+      "Rarity": "Outrageous"
+    },
+    "UntitledMermaid": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "dude these starfish are in my way",
+      "DisplayName": "untitled mermaid",
+      "Exclude": true,
+      "Image": "rbxassetid://107670714991865",
+      "Order": 276,
+      "PreviewColors": {
+        "PantsColor": "0.643137, 0.054902, 0.054902 - (Color3)",
+        "RoleColor": "0.831373, 0.0705882, 0.0705882 - (Color3)",
+        "ShirtColor": "0.768627, 0.0627451, 0.0627451 - (Color3)",
+        "SkinColor": "0.992157, 0.933333, 0.698039 - (Color3)"
+      },
+      "Rarity": "SummerBundle"
+    },
+    "Urotsuki": {
+      "AdminOnly": true,
+      "Description": "moderator",
+      "DisplayName": "urotsuki",
+      "Image": "rbxassetid://17600714112",
+      "Order": 160,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.258824, 0.215686 - (Color3)",
+        "RoleColor": "0.470588, 0.384314, 0.321569 - (Color3)",
+        "ShirtColor": "0.470588, 0.384314, 0.321569 - (Color3)",
+        "SkinColor": "0.894118, 0.729412, 0.658824 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "Valentad": {
+      "Author": "forleaveFR",
+      "AuthorsNew": "1207900452",
+      "Description": "owner of valentad's funfair",
+      "DisplayName": "valentad",
+      "Image": "rbxassetid://137601363140576",
+      "Order": 272,
+      "PreviewColors": {
+        "PantsColor": "0.619608, 0.133333, 0.243137 - (Color3)",
+        "RoleColor": "0.823529, 0.188235, 0.329412 - (Color3)",
+        "ShirtColor": "0.823529, 0.188235, 0.329412 - (Color3)",
+        "SkinColor": "0.933333, 0.768627, 0.831373 - (Color3)"
+      },
+      "Rarity": "Valentines2026"
+    },
+    "Vampire": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i want to tag your runner or something idk",
+      "DisplayName": "vampire",
+      "Exclude": true,
+      "Image": "rbxassetid://94856671420457",
+      "Order": 107,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "VampireGarfield": {
+      "Author": "forleaveFR",
+      "AuthorsNew": "1207900452",
+      "Description": "🦇🦇🦇",
+      "DisplayName": "vampire garfield",
+      "Exclude": true,
+      "Image": "rbxassetid://107040202334519",
+      "Order": 280,
+      "PreviewColors": {
+        "PantsColor": "0.345098, 0.137255, 0.137255 - (Color3)",
+        "RoleColor": "0.470588, 0.298039, 0.266667 - (Color3)",
+        "ShirtColor": "0.470588, 0.298039, 0.266667 - (Color3)",
+        "SkinColor": "0.964706, 0.92549, 0.67451 - (Color3)"
+      },
+      "Rarity": "HalloweenBundle"
+    },
+    "WEREWOLF": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i keep having to buy so many shirts",
+      "DisplayName": "werewolf",
+      "Image": "rbxassetid://97776129244456",
+      "Order": 88,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.14902, 0.14902 - (Color3)",
+        "RoleColor": "0.690196, 0.203922, 0.203922 - (Color3)",
+        "ShirtColor": "0.690196, 0.203922, 0.203922 - (Color3)",
+        "SkinColor": "0.690196, 0.203922, 0.203922 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "WINSTON": {
+      "Author": "00MF00",
+      "AuthorsNew": "721993047",
+      "Description": "do you wanna build a snowman?",
+      "DisplayName": "winston",
+      "Exclude": true,
+      "Image": "rbxassetid://114789370078148",
+      "Order": 127,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "WITCH": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "WIIIIITCH",
+      "DisplayName": "elder witch",
+      "Image": "rbxassetid://100348995088653",
+      "Order": 91,
+      "PreviewColors": {
+        "PantsColor": "0.298039, 0.266667, 0.305882 - (Color3)",
+        "RoleColor": "0.647059, 0.239216, 0.313726 - (Color3)",
+        "ShirtColor": "0.831373, 0.2, 0.2 - (Color3)",
+        "SkinColor": "0.407843, 0.658824, 0.337255 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "Wellington": {
+      "AdminOnly": true,
+      "Description": "(you shouldn't have this lol)",
+      "DisplayName": "wellington",
+      "Image": "rbxassetid://18307772546",
+      "Order": 263,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.0705882, 0.0705882 - (Color3)",
+        "RoleColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)",
+        "SkinColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "WheelChairMan": {
+      "Author": "pwnroast",
+      "AuthorsNew": "34598094",
+      "Description": "cant stop wont stop",
+      "DisplayName": "ouch",
+      "Image": "rbxassetid://103558457613862",
+      "Order": 265,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.105882, 0.164706, 0.207843 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "WrappedGuy": {
+      "Description": "hide behind this",
+      "DisplayName": "wrapped guy",
+      "Image": "rbxassetid://74451580877003",
+      "Order": 288,
+      "PreviewColors": {
+        "PantsColor": "0.431373, 0.588235, 0.862745 - (Color3)",
+        "RoleColor": "0.235294, 0.294118, 0.509804 - (Color3)",
+        "ShirtColor": "0.235294, 0.294118, 0.509804 - (Color3)",
+        "SkinColor": "1, 0.870588, 0.784314 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "ZACK": {
+      "Author": "00MF00",
+      "AuthorsNew": "721993047",
+      "Description": "i don't really wanna build a snowman",
+      "DisplayName": "zack",
+      "Exclude": true,
+      "Image": "rbxassetid://78029236452370",
+      "Order": 128,
+      "PreviewColors": {
+        "PantsColor": "0.109804, 0.266667, 0.341176 - (Color3)",
+        "RoleColor": "0.14902, 0.368627, 0.478431 - (Color3)",
+        "ShirtColor": "0.14902, 0.368627, 0.478431 - (Color3)",
+        "SkinColor": "0.933333, 0.784314, 0.67451 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "amongus": {
+      "Description": "oh my god",
+      "DisplayName": "crewmate",
+      "Image": "rbxassetid://17580108039",
+      "Order": 38,
+      "PreviewColors": {
+        "PantsColor": "0.803922, 0.0470588, 0.0470588 - (Color3)",
+        "RoleColor": "0.921569, 0.0705882, 0.0705882 - (Color3)",
+        "ShirtColor": "0.921569, 0.0705882, 0.0705882 - (Color3)",
+        "SkinColor": "0.921569, 0.0705882, 0.0705882 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "arsonist": {
+      "AdminOnly": true,
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "test",
+      "DisplayName": "arsonist",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 246,
+      "PreviewColors": {
+        "PantsColor": "0.0470588, 0.027451, 0.0941176 - (Color3)",
+        "RoleColor": "1, 0.65098, 0.0470588 - (Color3)",
+        "ShirtColor": "1, 0.372549, 0.164706 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "bear": {
+      "Description": "dude hes from that game",
+      "DisplayName": "bear",
+      "Image": "rbxassetid://18764066012",
+      "Order": 37,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.258824, 0.172549 - (Color3)",
+        "RoleColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "ShirtColor": "0.470588, 0.329412, 0.219608 - (Color3)",
+        "SkinColor": "0.454902, 0.337255, 0.211765 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "bobby": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "this shield is killing my back",
+      "DisplayName": "bobby",
+      "Image": "rbxassetid://108805651682269",
+      "Order": 146,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.196078, 0.235294 - (Color3)",
+        "RoleColor": "0.243137, 0.266667, 0.313726 - (Color3)",
+        "ShirtColor": "0.243137, 0.266667, 0.313726 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "CICollab"
+    },
+    "bomberman_outfit": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "gangster hillyblox? haven't heard that name in ages...",
+      "DisplayName": "bomberman",
+      "Image": "rbxassetid://117519768723036",
+      "Order": 120,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "boss zombie": {
+      "Description": "holy",
+      "DisplayName": "boss zombie",
+      "Image": "rbxassetid://17580113724",
+      "Order": 51,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.360784, 0.27451 - (Color3)",
+        "RoleColor": "0.486275, 0.360784, 0.27451 - (Color3)",
+        "ShirtColor": "0.486275, 0.360784, 0.27451 - (Color3)",
+        "SkinColor": "0.298039, 0.564706, 0.266667 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "brickbattler": {
+      "Author": "Snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "the original comp",
+      "DisplayName": "brickbattler",
+      "Image": "rbxassetid://17713547346",
+      "Order": 40,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.878431, 0.878431, 0.894118 - (Color3)"
+      },
+      "Rarity": "Rare"
+    },
+    "browncoat": {
+      "Author": "ChandelureBoi & Niclekk",
+      "AuthorsNew": [
+        "1632374261",
+        "724254153"
+      ],
+      "Description": "brains...",
+      "DisplayName": "browncoat",
+      "Image": "rbxassetid://75324262176418",
+      "Order": 134,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.360784, 0.27451 - (Color3)",
+        "RoleColor": "0.298039, 0.243137, 0.258824 - (Color3)",
+        "ShirtColor": "0.298039, 0.243137, 0.258824 - (Color3)",
+        "SkinColor": "0.462745, 0.596078, 0.360784 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "businessman": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "business is boomin!",
+      "DisplayName": "businessman",
+      "Image": "rbxassetid://77473283823941",
+      "Order": 77,
+      "PreviewColors": {
+        "PantsColor": "0.384314, 0.305882, 0.258824 - (Color3)",
+        "RoleColor": "0.298039, 0.298039, 0.290196 - (Color3)",
+        "ShirtColor": "0.298039, 0.298039, 0.290196 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "card": {
+      "AdminOnly": true,
+      "Description": "now playable",
+      "DisplayName": "card",
+      "Image": "rbxassetid://18565542713",
+      "Order": 153,
+      "PreviewColors": {
+        "PantsColor": "0.243137, 0.439216, 0.698039 - (Color3)",
+        "RoleColor": "0.407843, 0.635294, 0.886275 - (Color3)",
+        "ShirtColor": "0.407843, 0.635294, 0.886275 - (Color3)",
+        "SkinColor": "0.792157, 0.796078, 0.819608 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "career boy": {
+      "AdminOnly": true,
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "test",
+      "DisplayName": "career boy",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 253,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "chef": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "anyone can cookL",
+      "DisplayName": "meatball",
+      "Image": "rbxassetid://85890353747017 ",
+      "Order": 69,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.658824, 0.282353, 0.219608 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "chemist": {
+      "AdminOnly": true,
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "test",
+      "DisplayName": "chemist",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 250,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.054902, 0.458824, 0.74902 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "classic": {
+      "Description": "back to 2008",
+      "DisplayName": "classic",
+      "Image": "rbxassetid://17598759531",
+      "Order": 27,
+      "PreviewColors": {
+        "PantsColor": "0.101961, 0.14902, 0.188235 - (Color3)",
+        "RoleColor": "0.133333, 0.188235, 0.235294 - (Color3)",
+        "ShirtColor": "0.133333, 0.188235, 0.235294 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Rarity": "Common",
+      "Variants": {
+        "template": {
+          "Description": "shoutout my boy Dummy",
+          "DisplayName": "template",
+          "Image": "rbxassetid://17599770276",
+          "PreviewColors": {
+            "PantsColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+            "RoleColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+            "ShirtColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+            "SkinColor": "0.556863, 0.556863, 0.572549 - (Color3)"
+          },
+          "Price": 0,
+          "Rarity": ""
+        }
+      }
+    },
+    "classicZombie": {
+      "Description": "braiiinz",
+      "DisplayName": "zombie",
+      "Image": "rbxassetid://17580943639",
+      "Order": 28,
+      "PreviewColors": {
+        "PantsColor": "0.172549, 0.266667, 0.12549 - (Color3)",
+        "RoleColor": "0.227451, 0.360784, 0.164706 - (Color3)",
+        "ShirtColor": "0.227451, 0.360784, 0.164706 - (Color3)",
+        "SkinColor": "0.376471, 0.572549, 0.203922 - (Color3)"
+      },
+      "Rarity": "Common"
+    },
+    "climber": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "i rise up again",
+      "DisplayName": "climber",
+      "Exclude": true,
+      "Image": "rbxassetid://139378574476492",
+      "Order": 74,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.282353, 0.305882, 0.423529 - (Color3)",
+        "SkinColor": "0.376471, 0.4, 0.501961 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "cola": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "are you thirsty?",
+      "DisplayName": "cola",
+      "Image": "rbxassetid://109554296652420",
+      "Order": 82,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.533333, 0.541176, 0.556863 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "creeper": {
+      "Description": "minecraft's grim reaper",
+      "DisplayName": "creeper",
+      "Image": "rbxassetid://17599553547",
+      "Order": 46,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.376471, 0.109804 - (Color3)",
+        "RoleColor": "0.219608, 0.486275, 0.14902 - (Color3)",
+        "ShirtColor": "0.219608, 0.486275, 0.14902 - (Color3)",
+        "SkinColor": "0.266667, 0.52549, 0.188235 - (Color3)"
+      },
+      "Rarity": "Rare"
+    },
+    "cybernetic": {
+      "Author": "0C0IL",
+      "Description": "wake up",
+      "DisplayName": "cybernetic",
+      "Image": "rbxassetid://108522739918125",
+      "Order": 65,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "cyberpunk": {
+      "Author": "lovalic",
+      "Description": "how do u paint idk why im here LOL",
+      "DisplayName": "cyberpunk",
+      "Image": "rbxassetid://129168132498847",
+      "Order": 66,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "demonduster": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "look at my luscious locks",
+      "DisplayName": "demon duster",
+      "Image": "rbxassetid://122550990529325",
+      "Order": 98,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.14902, 0.156863 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.188235, 0.172549, 0.180392 - (Color3)",
+        "SkinColor": "0.8, 0.784314, 0.8 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "dino": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "he loves you. you love him",
+      "DisplayName": "dino",
+      "Image": "rbxassetid://132571988618048",
+      "Order": 80,
+      "PreviewColors": {
+        "PantsColor": "0.219608, 0.470588, 0.14902 - (Color3)",
+        "RoleColor": "0.290196, 0.603922, 0.196078 - (Color3)",
+        "ShirtColor": "0.290196, 0.603922, 0.196078 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "diver": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "i saw something in the ocean",
+      "DisplayName": "diver",
+      "Exclude": true,
+      "Image": "rbxassetid://109884807121547",
+      "Order": 81,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "doge": {
+      "Description": "much outfit! very swag.",
+      "DisplayName": "doge",
+      "Image": "rbxassetid://17590395193",
+      "Order": 33,
+      "PreviewColors": {
+        "PantsColor": "0.772549, 0.623529, 0.282353 - (Color3)",
+        "RoleColor": "0.784314, 0.803922, 0.6 - (Color3)",
+        "ShirtColor": "0.780392, 0.67451, 0.470588 - (Color3)",
+        "SkinColor": "0.784314, 0.803922, 0.6 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "drone": {
+      "AdminOnly": true,
+      "Description": "nicolai's test boy",
+      "DisplayName": "droneTest",
+      "Image": "rbxassetid://17600045598",
+      "Order": 157,
+      "PreviewColors": {
+        "PantsColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "employee": {
+      "Description": "man im a great asset to the company 💀",
+      "DisplayName": "employee",
+      "Exclude": true,
+      "Image": "rbxassetid://17581178891",
+      "Order": 48,
+      "PreviewColors": {
+        "ArmsColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "HeadColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "PantsColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "RoleColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "ShirtColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "ew": {
+      "AdminOnly": true,
+      "Description": "idek what this is",
+      "DisplayName": "ew",
+      "Image": "rbxassetid://17580852557",
+      "Order": 156,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "farmer": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "he had a farm",
+      "DisplayName": "farmer",
+      "Image": "rbxassetid://96053665485058",
+      "Order": 78,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "garfield": {
+      "Description": "the best boy!",
+      "DisplayName": "garfield",
+      "Image": "rbxassetid://17580699919",
+      "Order": 9,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Uncommon",
+      "Variants": {
+        "Reggie": {
+          "Description": "reginald",
+          "DisplayName": "reggie",
+          "Image": "rbxassetid://17581451755",
+          "LayoutOrder": 1,
+          "PreviewColors": {
+            "PantsColor": "0.592157, 0, 0 - (Color3)",
+            "RoleColor": "1, 0, 0 - (Color3)",
+            "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+            "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+          }
+        },
+        "Tourist": {
+          "Description": "wish you were here!",
+          "DisplayName": "tourist",
+          "Image": "rbxassetid://17615695818",
+          "LayoutOrder": 99,
+          "PreviewColors": {
+            "PantsColor": "0.203922, 0.360784, 0.52549 - (Color3)",
+            "RoleColor": "1, 1, 1 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+          }
+        }
+      }
+    },
+    "ghoulrider": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "look into my eyes",
+      "DisplayName": "ghoul rider",
+      "Exclude": true,
+      "Image": "rbxassetid://89989402139338 ",
+      "Order": 67,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.14902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "glassblower": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "the last glass bender",
+      "DisplayName": "glassblower",
+      "Image": "rbxassetid://73232748278350",
+      "Order": 73,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "god": {
+      "AdminOnly": true,
+      "Description": "do NOT put this in the hands of the public",
+      "DisplayName": "god",
+      "Image": "rbxassetid://18307772546",
+      "Order": 217,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.0705882, 0.0705882 - (Color3)",
+        "RoleColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)",
+        "SkinColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "gorilla": {
+      "Description": "shoutout",
+      "DisplayName": "gorilla",
+      "Image": "rbxassetid://85699219864295",
+      "Order": 154,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Special"
+    },
+    "guest": {
+      "Description": "make a free account to change how you look!",
+      "DisplayName": "guest",
+      "Image": "rbxassetid://17581016291",
+      "Order": 32,
+      "PreviewColors": {
+        "PantsColor": "0.133333, 0.133333, 0.133333 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.133333, 0.133333, 0.133333 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "jason": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "ch ch ch ha ha ha",
+      "DisplayName": "jason",
+      "Image": "rbxassetid://77704621905028",
+      "Order": 143,
+      "PreviewColors": {
+        "PantsColor": "0.556863, 0.423529, 0.133333 - (Color3)",
+        "RoleColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "SkinColor": "0.921569, 0.909804, 0.878431 - (Color3)"
+      },
+      "Rarity": "CICollab"
+    },
+    "jungle_dweller_outfit": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "those eyes will be the last thing you see",
+      "DisplayName": "jungle dweller",
+      "Image": "rbxassetid://18976566375",
+      "Order": 63,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.164706, 0.305882, 0.439216 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "lich": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "Fall.",
+      "DisplayName": "primordial",
+      "Image": "rbxassetid://91230082920842",
+      "Order": 87,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.25098, 0.376471 - (Color3)",
+        "RoleColor": "0.278431, 0.411765, 1 - (Color3)",
+        "ShirtColor": "0.282353, 0.356863, 0.690196 - (Color3)",
+        "SkinColor": "0.878431, 0.831373, 0.752941 - (Color3)"
+      },
+      "Rarity": "Halloween2024"
+    },
+    "littlemen": {
+      "AdminOnly": true,
+      "Description": "frens :)",
+      "DisplayName": "little men",
+      "Image": "rbxassetid://17599990066",
+      "Order": 163,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "lsplash": {
+      "Description": "DOORS REFERENCE",
+      "DisplayName": "lsplash",
+      "Image": "rbxassetid://17599726968",
+      "Order": 168,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.12549, 0.133333, 0.156863 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Special"
+    },
+    "mannequin": {
+      "Description": "don't look away...",
+      "DisplayName": "mannequin",
+      "Image": "rbxassetid://17599202639",
+      "Order": 35,
+      "PreviewColors": {
+        "PantsColor": "0.572549, 0.376471, 0.27451 - (Color3)",
+        "RoleColor": "0.658824, 0.439216, 0.321569 - (Color3)",
+        "ShirtColor": "0.658824, 0.439216, 0.321569 - (Color3)",
+        "SkinColor": "0.658824, 0.439216, 0.321569 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "markiplier": {
+      "AdminOnly": true,
+      "Description": "hello everybody",
+      "DisplayName": "markiplier",
+      "Image": "rbxassetid://1739858881",
+      "Order": 170,
+      "PreviewColors": {
+        "PantsColor": "0.45098, 0.486275, 0.690196 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.913725, 0.760784, 0.647059 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "medivalknight": {
+      "Description": "tagging for a righteous cause",
+      "DisplayName": "sacred knight",
+      "Image": "rbxassetid://122947897146614",
+      "Order": 191,
+      "PreviewColors": {
+        "PantsColor": "0.243137, 0.258824, 0.282353 - (Color3)",
+        "RoleColor": "0.384314, 0.407843, 0.439216 - (Color3)",
+        "ShirtColor": "0.305882, 0.321569, 0.345098 - (Color3)",
+        "SkinColor": "0.384314, 0.407843, 0.439216 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "monarch's guard": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "designed by @/c4ut10nz",
+      "DisplayName": "monarch's guard",
+      "Image": "rbxassetid://102132281205489",
+      "Order": 249,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "muffin": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "just muffin' around",
+      "DisplayName": "muffin",
+      "Exclude": true,
+      "Image": "rbxassetid://122993254733618 ",
+      "Order": 72,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "mushroom": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "its a mushroom",
+      "DisplayName": "mushroom",
+      "Image": "rbxassetid://81881502356314 ",
+      "Order": 68,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "newBear": {
+      "Author": "NicolaiXeno",
+      "Description": "welcome everyone!",
+      "DisplayName": "grizz",
+      "Image": "rbxassetid://87083390161384",
+      "Order": 135,
+      "PreviewColors": {
+        "PantsColor": "0.407843, 0.298039, 0.219608 - (Color3)",
+        "RoleColor": "0.54902, 0.407843, 0.309804 - (Color3)",
+        "ShirtColor": "0.54902, 0.407843, 0.309804 - (Color3)",
+        "SkinColor": "0.54902, 0.407843, 0.309804 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "nightguard": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "it be the nightguard",
+      "DisplayName": "nightguard",
+      "Image": "rbxassetid://116287517793946",
+      "Order": 70,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "oh god": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "Oh",
+      "DisplayName": "oh",
+      "Exclude": true,
+      "Image": "rbxassetid://17598858545",
+      "Order": 50,
+      "PreviewColors": {
+        "PantsColor": "0.941176, 0.294118, 0.294118 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.0392157, 0.431373, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "oswald": {
+      "AdminOnly": true,
+      "Description": "my greatest creation",
+      "DisplayName": "oswald",
+      "Image": "rbxassetid://17598726922",
+      "Order": 166,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.290196, 0.227451 - (Color3)",
+        "RoleColor": "0.329412, 0.517647, 0.298039 - (Color3)",
+        "ShirtColor": "0.329412, 0.517647, 0.298039 - (Color3)",
+        "SkinColor": "1, 0.788235, 0.788235 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "outline": {
+      "Description": "dude I can't tell if he has ntb or not this sucks",
+      "DisplayName": "outline",
+      "Image": "rbxassetid://17598799271",
+      "Order": 8,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "package": {
+      "Description": "ever visit the mall of robloxia?",
+      "DisplayName": "package giver",
+      "Image": "rbxassetid://17599622925",
+      "Order": 29,
+      "PreviewColors": {
+        "PantsColor": "0.321569, 0.596078, 0.831373 - (Color3)",
+        "RoleColor": "0.321569, 0.596078, 0.831373 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.878431, 0.878431, 0.894118 - (Color3)"
+      },
+      "Rarity": "Uncommon"
+    },
+    "paintball": {
+      "Description": "the first outfit we added! LETS SEE IF IT WORKS",
+      "DisplayName": "paintball gear",
+      "Image": "rbxassetid://17598629830",
+      "Order": 41,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Rare"
+    },
+    "painter_outfit": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "how do u paint idk why im here LOL",
+      "DisplayName": "painter",
+      "Exclude": true,
+      "Image": "rbxassetid://18976566207",
+      "Order": 64,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.572549, 0.572549, 0.588235 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "paralysis": {
+      "Description": "Help",
+      "DisplayName": "paralysis",
+      "Order": 36,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.0941176, 0.109804 - (Color3)",
+        "RoleColor": "0.133333, 0.133333, 0.14902 - (Color3)",
+        "ShirtColor": "0.133333, 0.133333, 0.14902 - (Color3)",
+        "SkinColor": "0.12549, 0.12549, 0.141176 - (Color3)"
+      },
+      "Rarity": "Rare"
+    },
+    "pingus": {
+      "AdminOnly": true,
+      "Description": "scourge.",
+      "DisplayName": "pingus",
+      "Image": "rbxassetid://17287694937",
+      "Order": 152,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.141176, 0.156863 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.984314, 0.788235, 0.701961 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "player": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "I'VE NEVER PLAYED THESE GAMES BEFORE!?",
+      "DisplayName": "player",
+      "Image": "rbxassetid://71865691519473",
+      "Order": 255,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "punk": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "i used to hunt vampires",
+      "DisplayName": "punk",
+      "Image": "rbxassetid://136157793938499",
+      "Order": 247,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.25098, 0.431373, 0.639216 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "raver": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "party like it's 2010.",
+      "DisplayName": "raver",
+      "Image": "rbxassetid://100299010013166",
+      "Order": 254,
+      "PreviewColors": {
+        "PantsColor": "0.298039, 0.603922, 0.290196 - (Color3)",
+        "RoleColor": "0.776471, 0.752941, 0.321569 - (Color3)",
+        "ShirtColor": "0.776471, 0.752941, 0.321569 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "redekbob": {
+      "AdminOnly": true,
+      "Description": "imtesting",
+      "DisplayName": "redekbob",
+      "Image": "rbxassetid://18307772546",
+      "Order": 216,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0, 0, 0 - (Color3)",
+        "ShirtColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "SkinColor": "0, 0, 0 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "reefdefender": {
+      "AdminOnly": true,
+      "Author": "ChandelureBoi",
+      "AuthorsNew": "1632374261",
+      "Description": "wip idk",
+      "DisplayName": "reef defender",
+      "Image": "rbxassetid://86622600980151",
+      "Order": 122,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.345098, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.670588 - (Color3)",
+        "SkinColor": "0.141176, 0.290196, 0.423529 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "rockdigger": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "person who keeps mining",
+      "DisplayName": "rockdigger",
+      "Image": "rbxassetid://99223388507698",
+      "Order": 76,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Common"
+    },
+    "rudetagger": {
+      "Description": "sometimes there's people you just gotta tag",
+      "DisplayName": "rude tagger",
+      "Image": "rbxassetid://96108379342607",
+      "Order": 192,
+      "PreviewColors": {
+        "PantsColor": "0.0862745, 0.12549, 0.243137 - (Color3)",
+        "RoleColor": "0.721569, 0.721569, 0.721569 - (Color3)",
+        "ShirtColor": "0.109804, 0.164706, 0.305882 - (Color3)",
+        "SkinColor": "0.941176, 0.933333, 0.92549 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "sailor": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "what do you do with a running sailor",
+      "DisplayName": "sailor",
+      "Image": "rbxassetid://71707117737861",
+      "Order": 79,
+      "PreviewColors": {
+        "PantsColor": "0.854902, 0.854902, 0.878431 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.988235 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.988235 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "security": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "about that bloxy cola i owe ya!",
+      "DisplayName": "security",
+      "Image": "rbxassetid://78871012079422",
+      "Order": 248,
+      "PreviewColors": {
+        "PantsColor": "0.25098, 0.431373, 0.639216 - (Color3)",
+        "RoleColor": "0, 0.254902, 0.713726 - (Color3)",
+        "ShirtColor": "0.164706, 0.470588, 0.737255 - (Color3)",
+        "SkinColor": "0.690196, 0.690196, 0.705882 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "seek": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "holy moly",
+      "DisplayName": "seek",
+      "Image": "rbxassetid://18307772546",
+      "Order": 173,
+      "PreviewColors": {
+        "PantsColor": "0.0784314, 0.0784314, 0.0862745 - (Color3)",
+        "RoleColor": "0.6, 0.556863, 0.54902 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0941176, 0.101961 - (Color3)",
+        "SkinColor": "0.6, 0.556863, 0.54902 - (Color3)"
+      },
+      "Rarity": "Special"
+    },
+    "show host": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "WHOOOOAAAAA MAMA HEY WHAT THE WHAT THE...",
+      "DisplayName": "show host",
+      "Image": "rbxassetid://125917979217953",
+      "Order": 251,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.235294, 0.290196 - (Color3)",
+        "RoleColor": "0.878431, 0.243137, 0.384314 - (Color3)",
+        "ShirtColor": "0.878431, 0.243137, 0.384314 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "silverfit": {
+      "Description": "Check out Blox Hunt, Dragon Rage, and more!",
+      "DisplayName": "silver fit",
+      "Image": "rbxassetid://17599312072",
+      "Order": 47,
+      "PreviewColors": {
+        "PantsColor": "1, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "simplicity": {
+      "Description": "minimalist design",
+      "DisplayName": "simplicity",
+      "Image": "rbxassetid://17580746343",
+      "Order": 49,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Rare",
+      "Variants": {
+        "Semi Simplicity": {
+          "Description": "now with notches",
+          "DisplayName": "semi simplicity",
+          "Image": "rbxassetid://17616225032",
+          "PreviewColors": {
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0, 0.34902, 1 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+          }
+        }
+      }
+    },
+    "skeleton": {
+      "Description": "man im dead 💀",
+      "DisplayName": "skeleton",
+      "Image": "rbxassetid://17580996055",
+      "Order": 34,
+      "PreviewColors": {
+        "PantsColor": "0.862745, 0.862745, 0.878431 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "spice merchant": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "incredible flavors from afar",
+      "DisplayName": "spice merchant",
+      "Image": "rbxassetid://72285414479109",
+      "Order": 83,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.878431, 0.878431, 0.894118 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "spidercovered": {
+      "Description": "could happen to anyone",
+      "DisplayName": "spiders",
+      "Image": "rbxassetid://17599019771",
+      "Order": 10,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "TextOuterColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)"
+      },
+      "Rarity": "Rare"
+    },
+    "stronghold_brute_outfit": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "he is a softie at heart",
+      "DisplayName": "the brute",
+      "Image": "rbxassetid://106501873170625",
+      "Order": 99,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.227451, 0.243137 - (Color3)",
+        "RoleColor": "0.529412, 0.529412, 0.529412 - (Color3)",
+        "ShirtColor": "0.0588235, 0.0588235, 0.0588235 - (Color3)",
+        "SkinColor": "0.266667, 0.266667, 0.290196 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "subspacePossess": {
+      "Author": "geocolada",
+      "AuthorsNew": "1448365173",
+      "Description": "i subspace you, you feel it",
+      "DisplayName": "subspace",
+      "Image": "rbxassetid://17580974595",
+      "Order": 7,
+      "PreviewColors": {
+        "PantsColor": "0.482353, 0.184314, 0.482353 - (Color3)",
+        "RoleColor": "0.686275, 0.392157, 1 - (Color3)",
+        "ShirtColor": "0.482353, 0.184314, 0.482353 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "surfer": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "surf's up",
+      "DisplayName": "surfer",
+      "Image": "rbxassetid://116062484195543",
+      "Order": 252,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "tagman": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "bat man's replacement on sick days",
+      "DisplayName": "tag man",
+      "Image": "rbxassetid://103000285999507",
+      "Order": 198,
+      "PreviewColors": {
+        "ArmsColor": "0.133333, 0.203922, 0.415686 - (Color3)",
+        "PantsColor": "0.109804, 0.164706, 0.345098 - (Color3)",
+        "RoleColor": "0.188235, 0.282353, 0.580392 - (Color3)",
+        "ShirtColor": "0.133333, 0.203922, 0.415686 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
+    },
+    "testingoutfit": {
+      "AdminOnly": true,
+      "Description": "testingoutfit",
+      "DisplayName": "testing outfit",
+      "Image": "rbxassetid://18307772546",
+      "Order": 218,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.376471, 0.376471 - (Color3)",
+        "RoleColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+        "ShirtColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+        "SkinColor": "0.498039, 0.498039, 0.498039 - (Color3)"
+      },
+      "Rarity": "Admin"
+    },
+    "the shadow": {
+      "AdminOnly": true,
+      "Description": "you're crazy im not even here",
+      "DisplayName": "the shadow",
+      "Image": "rbxassetid://17599677009",
+      "Order": 165,
+      "PreviewColors": {
+        "PantsColor": "0.721569, 0.721569, 0.721569 - (Color3)",
+        "RoleColor": "0.823529, 0.823529, 0.823529 - (Color3)",
+        "ShirtColor": "0.823529, 0.823529, 0.823529 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "theworm": {
+      "AdminOnly": true,
+      "Author": "the worm",
+      "Description": "im just wormin' around",
+      "DisplayName": "the worm™",
+      "Image": "rbxassetid://17580766134",
+      "Order": 164,
+      "PreviewColors": {
+        "PantsColor": "0.847059, 0.439216, 0.588235 - (Color3)",
+        "RoleColor": "0.909804, 0.494118, 0.643137 - (Color3)",
+        "ShirtColor": "0.909804, 0.494118, 0.643137 - (Color3)",
+        "SkinColor": "0.894118, 0.529412, 0.658824 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin",
+      "Variants": {
+        "Round Worm": {
+          "Description": "this is like equivalent to apple releasing a new phone",
+          "DisplayName": "roundworm™",
+          "Image": "rbxassetid://17663761950",
+          "PreviewColors": {
+            "PantsColor": "0.847059, 0.439216, 0.588235 - (Color3)",
+            "RoleColor": "0.909804, 0.494118, 0.643137 - (Color3)",
+            "ShirtColor": "0.909804, 0.494118, 0.643137 - (Color3)",
+            "SkinColor": "0.894118, 0.529412, 0.658824 - (Color3)"
+          }
+        },
+        "The Grub": {
+          "Description": "my second greatest creation",
+          "DisplayName": "the grub™",
+          "Image": "rbxassetid://17615864998",
+          "PreviewColors": {
+            "PantsColor": "0.721569, 0.658824, 0.52549 - (Color3)",
+            "RoleColor": "0.8, 0.760784, 0.635294 - (Color3)",
+            "ShirtColor": "0.8, 0.760784, 0.635294 - (Color3)",
+            "SkinColor": "0.839216, 0.776471, 0.635294 - (Color3)"
+          }
+        }
+      }
+    },
+    "thundxr": {
+      "Description": "hi ray",
+      "DisplayName": "thundxr",
+      "Image": "rbxassetid://17600151726",
+      "Order": 151,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0156863, 0.686275, 0.92549 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Special"
+    },
+    "toony": {
+      "Author": "geocolada",
+      "AuthorsNew": "1448365173",
+      "Description": "man im all tooned up 💀",
+      "DisplayName": "toony",
+      "Image": "rbxassetid://17599383150",
+      "Order": 39,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Mythic",
+      "Variants": {
+        "toonette": {
+          "DisplayName": "toonette",
+          "Image": "rbxassetid://17590297126",
+          "PreviewColors": {
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+          }
+        }
+      }
+    },
+    "trash": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "what is it doing?",
+      "DisplayName": "trash",
+      "Image": "rbxassetid://139047280416311",
+      "Order": 84,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "trooper": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "i'm pretty sure half of my weapons are war crime worthy",
+      "DisplayName": "trooper",
+      "Image": "rbxassetid://114739184481680",
+      "Order": 147,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.27451, 0.180392 - (Color3)",
+        "RoleColor": "0.298039, 0.368627, 0.227451 - (Color3)",
+        "ShirtColor": "0.298039, 0.368627, 0.227451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "CICollab"
+    },
+    "unfathomable rage beyond recognition": {
+      "AdminOnly": true,
+      "Description": "never will this be allowed",
+      "DisplayName": "unfathomable rage",
+      "Image": "rbxassetid://17580870797",
+      "Order": 158,
+      "PreviewColors": {
+        "PantsColor": "0.878431, 0.878431, 0.894118 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "untanieled": {
+      "Description": "the infamouser",
+      "DisplayName": "untanieled",
+      "Image": "rbxassetid://17590328425",
+      "Order": 150,
+      "PreviewColors": {
+        "PantsColor": "0, 0.8, 0.8 - (Color3)",
+        "RoleColor": "0, 1, 1 - (Color3)",
+        "ShirtColor": "0, 1, 1 - (Color3)",
+        "SkinColor": "0, 1, 1 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Special"
+    },
+    "vagabond": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "RAHHHHH",
+      "DisplayName": "vagabond",
+      "Image": "rbxassetid://126331371666602",
+      "Order": 144,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "CICollab"
+    },
+    "vampirehunter": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "garlic and stuff",
+      "DisplayName": "vampire hunter",
+      "Exclude": true,
+      "Image": "rbxassetid://77219172731404 ",
+      "Order": 71,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    },
+    "vaultboy": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "i feel like war does change but idk that's just me guys",
+      "DisplayName": "vault man",
+      "Exclude": true,
+      "Image": "rbxassetid://139186300067310",
+      "Order": 86,
+      "PreviewColors": {
+        "PantsColor": "0.298039, 0.462745, 0.8 - (Color3)",
+        "RoleColor": "0.486275, 0.666667, 1 - (Color3)",
+        "ShirtColor": "0.486275, 0.666667, 1 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
+      "Price": 0,
+      "Rarity": "Outrageous"
+    },
+    "vigilante": {
+      "Author": "Niclekk",
+      "AuthorsNew": "724254153",
+      "Description": "a long time waiting",
+      "DisplayName": "vigilante",
+      "Image": "rbxassetid://113009715850078",
+      "Order": 201,
+      "PreviewColors": {
+        "PantsColor": "0.0470588, 0.12549, 0.67451 - (Color3)",
+        "RoleColor": "0.0627451, 0.164706, 0.862745 - (Color3)",
+        "ShirtColor": "0.0627451, 0.164706, 0.862745 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "Rare"
+    },
+    "witch": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "hocus pocus",
+      "DisplayName": "witch",
+      "Image": "rbxassetid://102177185622232",
+      "Order": 75,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.172549, 0.188235 - (Color3)",
+        "RoleColor": "0.243137, 0.235294, 0.25098 - (Color3)",
+        "ShirtColor": "0.243137, 0.235294, 0.25098 - (Color3)",
+        "SkinColor": "0.329412, 0.596078, 0.282353 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "wizard": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "my potions are too strong for you",
+      "DisplayName": "wizard",
+      "Exclude": true,
+      "Image": "rbxassetid://108409761929374",
+      "Order": 85,
+      "PreviewColors": {
+        "PantsColor": "0.294118, 0.247059, 0.392157 - (Color3)",
+        "RoleColor": "1, 0.666667, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0.0156863 - (Color3)",
+        "SkinColor": "0.729412, 0.729412, 0.745098 - (Color3)"
+      },
+      "Rarity": "Outrageous"
+    }
+  },
+  "PlaceVersion": 22785,
+  "Timestamp": "2026-12-26T13:41:27Z"
+}
