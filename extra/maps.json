@@ -1,0 +1,2091 @@
+{
+  "Data": {
+    "4GlassHouses": {
+      "Author": "@Redekbob",
+      "Color": "0.333333, 0.666667, 1 - (Color3)",
+      "Icon": "rbxassetid://16719345506",
+      "Name": "4-way glass houses",
+      "Unavailable": true
+    },
+    "4Worlds": {
+      "Author": "@chamber_ed",
+      "Color": "0.333333, 0.498039, 0.270588 - (Color3)",
+      "Icon": "rbxassetid://107959598076115",
+      "Name": "four worlds",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ActionFaction": {
+      "Author": "@Xxshotgunfloodchamp1, @brobrothersforever",
+      "Color": "0.176471, 0.184314, 0.329412 - (Color3)",
+      "Icon": "rbxassetid://17844407419",
+      "Name": "action faction",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "AprilFoolsBloxburg": {
+      "Author": "@ck7608",
+      "Color": "0.164706, 0.639216, 1 - (Color3)",
+      "Icon": "rbxassetid://135645851118660",
+      "Name": "bloxburg (legacy)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "AprilFoolsRavenRock": {
+      "Author": "@Redekbob",
+      "Color": "0.486275, 0.776471, 0.713726 - (Color3)",
+      "Icon": "rbxassetid://135645851118660",
+      "Name": "raven rock (legacy)",
+      "Unavailable": true
+    },
+    "AquaArena": {
+      "Author": "@NotPitiful",
+      "Color": "0.290196, 0.290196, 0.890196 - (Color3)",
+      "Icon": "rbxassetid://115850299731296",
+      "Name": "aqua arena",
+      "Unavailable": true
+    },
+    "Area51": {
+      "Author": "@ck7608, @Redekbob",
+      "Color": "0.141176, 0.152941, 0.203922 - (Color3)",
+      "Icon": "rbxassetid://74224349966856",
+      "Name": "area 51"
+    },
+    "ArtisticMovementism": {
+      "Color": "0.729412, 0.643137, 0.533333 - (Color3)",
+      "Icon": "rbxassetid://139346736806354",
+      "Name": "artistic movementism",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "B-Side Crossroads": {
+      "Author": "@Redekbob",
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://95971815539021",
+      "Name": "crossroads (b-side)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "B-Side GlassHouses": {
+      "Author": "@Redekbob",
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://125639625243003",
+      "Name": "glass houses (b-side)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "B-Side Playground": {
+      "Author": "@Redekbob",
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://85469165207093",
+      "Name": "playground (b-side)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "B-Side Playground Old": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://131874758097046",
+      "Name": "playground (old b-side)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "B-Side RocketArena": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://135645851118660",
+      "Name": "rocket arena (b-side)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "B-Side RocketArena Old": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://135645851118660",
+      "Name": "rocket arena (old b-side)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "B-Side SFoTH": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://75690909755664",
+      "Name": "sfoth (b-side)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "B-Side SantaStronghold": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://107755638414080",
+      "Name": "santa's stronghold (b-side)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Balls2": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://111270635333643",
+      "Name": "balls",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Baseplate": {
+      "Color": "0.505882, 0.505882, 0.505882 - (Color3)",
+      "Icon": "rbxassetid://89927529481991",
+      "Name": "baseplate",
+      "Tags": [
+        "Legacy",
+        "Silly"
+      ],
+      "Unavailable": true
+    },
+    "Bastion": {
+      "Color": "0.309804, 0.298039, 0.25098 - (Color3)",
+      "Icon": "rbxassetid://120204671837108",
+      "Name": "bastion",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "BattlegroundArena": {
+      "Author": "@mypic1",
+      "Color": "1, 0.905882, 0.690196 - (Color3)",
+      "Icon": "rbxassetid://135457015599322",
+      "Name": "battleground arena",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "BloxCity": {
+      "Author": "@Redekbob",
+      "Color": "0.47451, 0.956863, 1 - (Color3)",
+      "Icon": "rbxassetid://15739378255",
+      "Name": "blox city (wip)",
+      "Unavailable": true
+    },
+    "BloxCityLegacy": {
+      "Color": "0.47451, 0.956863, 1 - (Color3)",
+      "Icon": "rbxassetid://15739378255",
+      "Name": "blox city (legacy)",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "BloxTag": {
+      "Color": "0.596078, 0.678431, 0.545098 - (Color3)",
+      "Icon": "rbxassetid://9514021473",
+      "Name": "blox tag",
+      "Tags": [
+        "Legacy",
+        "Community",
+        "Competitive"
+      ],
+      "Unavailable": true
+    },
+    "Bloxburg": {
+      "Author": "@Redekbob",
+      "Color": "0.164706, 0.639216, 1 - (Color3)",
+      "Icon": "rbxassetid://15739378255",
+      "Name": "bloxburg",
+      "Unavailable": true
+    },
+    "BloxburgTest": {
+      "Author": "@Redekbob, @ck7608, @thatchronical",
+      "Color": "0.164706, 0.639216, 1 - (Color3)",
+      "Icon": "rbxassetid://83860730104458",
+      "Name": "bloxburg",
+      "Unavailable": false,
+      "Variants": {
+        "Chinatown": {
+          "Weight": 10
+        },
+        "DeathBurg": {
+          "Weight": 8
+        },
+        "Lava Bloxburg": {
+          "Weight": 10
+        },
+        "ModernBloxburg": {
+          "Weight": 5
+        },
+        "TokyoTown": {
+          "Weight": 8
+        }
+      }
+    },
+    "BloxiaSewers": {
+      "Color": "0.235294, 0.309804, 0.223529 - (Color3)",
+      "Icon": "rbxassetid://101569190947407",
+      "Name": "BLOXia sewers",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Bloxopolis": {
+      "Author": "@mypic1",
+      "Color": "0.278431, 0.686275, 1 - (Color3)",
+      "Icon": "rbxassetid://103922914290036",
+      "Name": "Bloxopolis (Legacy)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "BloxopolisNew": {
+      "Author": "@mypic1, @ibanfata",
+      "Color": "0.278431, 0.686275, 1 - (Color3)",
+      "Icon": "rbxassetid://128118123614834",
+      "Name": "Bloxopolis",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "BoringBastion": {
+      "Author": "@Redekbob",
+      "Color": "0.415686, 0.415686, 0.415686 - (Color3)",
+      "Icon": "rbxassetid://107648785850446",
+      "Name": "boring bastion",
+      "Unavailable": true
+    },
+    "BridgeBonanza": {
+      "Color": "0.6, 0.545098, 0.439216 - (Color3)",
+      "Icon": "rbxassetid://106676724395321",
+      "Name": "bridge bonanza",
+      "Tags": [
+        "Legacy",
+        "Community",
+        "Competitive"
+      ],
+      "Unavailable": true
+    },
+    "BucketBay": {
+      "Author": "@ck7608",
+      "Color": "0.235294, 0.439216, 1 - (Color3)",
+      "Icon": "rbxassetid://86379520245175",
+      "Name": "bucket bay ⌛",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false,
+      "Weight": 15
+    },
+    "BuildAnything": {
+      "Author": "@Redekbob",
+      "Color": "0.615686, 0.615686, 0.615686 - (Color3)",
+      "Icon": "rbxassetid://92860666117332",
+      "Name": "build anything",
+      "Tags": [
+        "Testing"
+      ],
+      "Unavailable": true
+    },
+    "CandyLand": {
+      "Author": "@NotPitiful",
+      "Color": "0.968627, 0.545098, 0.839216 - (Color3)",
+      "Icon": "rbxassetid://112441209002369",
+      "Name": "candy land",
+      "Unavailable": true
+    },
+    "ChaosCanyon": {
+      "Author": "@Redekbob",
+      "Color": "0.960784, 0.803922, 0.188235 - (Color3)",
+      "Icon": "rbxassetid://16783021981",
+      "Name": "chaos canyon",
+      "Unavailable": false,
+      "Variants": {
+        "FarronCreek": {
+          "Weight": 15
+        }
+      }
+    },
+    "ChaosCanyonLegacy": {
+      "Color": "0.960784, 0.803922, 0.188235 - (Color3)",
+      "Icon": "rbxassetid://8549729846",
+      "Name": "chaos canyon (legacy)",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "ChaosCloudCity": {
+      "Author": "@maplazalea",
+      "Color": "0.0666667, 0.639216, 0.133333 - (Color3)",
+      "Icon": "rbxassetid://84348614507994",
+      "Name": "chaos cloud city",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Chinatown": {
+      "Author": "@ssunareii",
+      "Color": "1, 0.607843, 0.262745 - (Color3)",
+      "Icon": "rbxassetid://18762632105",
+      "Name": "chinatown bloxburg",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ChristmasEve": {
+      "Color": "0.639216, 0.513726, 0.513726 - (Color3)",
+      "Icon": "rbxassetid://137668782900886",
+      "Name": "christmas eve bloxburg",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Colo2": {
+      "Author": "@Redekbob",
+      "Color": "1, 0.898039, 0.52549 - (Color3)",
+      "Icon": "rbxassetid://135645851118660",
+      "Name": "colo2",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Colosseum": {
+      "Color": "1, 0.854902, 0.615686 - (Color3)",
+      "Icon": "rbxassetid://9514021324",
+      "Name": "colosseum",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Construction": {
+      "Author": "@TippmanPaintball",
+      "Color": "0.698039, 0.87451, 0.835294 - (Color3)",
+      "Icon": "rbxassetid://122359923238978",
+      "Name": "construction",
+      "Unavailable": true
+    },
+    "Courtyard": {
+      "Author": "@Redekbob, @jmholidae",
+      "Color": "0.262745, 0.172549, 0.32549 - (Color3)",
+      "Icon": "rbxassetid://93639715592068",
+      "Name": "courtyard",
+      "Weight": 4
+    },
+    "Craigville": {
+      "Author": "@craigalaigg",
+      "Color": "0.243137, 0.227451, 0.203922 - (Color3)",
+      "Icon": "rbxassetid://97664337203841",
+      "Name": "craigville",
+      "Unavailable": false,
+      "Weight": 20
+    },
+    "Crassruds": {
+      "Author": "@Redekbob",
+      "Color": "0.380392, 0.458824, 0.294118 - (Color3)",
+      "Icon": "rbxassetid://16737044942",
+      "Name": "crassruds",
+      "Unavailable": true
+    },
+    "CreepyPaths": {
+      "Color": "0.211765, 0.588235, 0.52549 - (Color3)",
+      "Icon": "rbxassetid://96029466690134",
+      "Name": "creepypaths",
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true
+    },
+    "CrossPaths": {
+      "Author": "@ck7608, @Redekbob",
+      "Color": "0.47451, 0.815686, 1 - (Color3)",
+      "Icon": "rbxassetid://128276370864973",
+      "Name": "crosspaths",
+      "Unavailable": false
+    },
+    "CrossRoads": {
+      "Author": "@Redekbob",
+      "Color": "0.305882, 0.756863, 0.203922 - (Color3)",
+      "Icon": "rbxassetid://15763910669",
+      "Name": "crossroads",
+      "Unavailable": false,
+      "Variants": {
+        "CrossyRoads": {
+          "Weight": 10
+        },
+        "ParallelRoads": {
+          "Weight": 15
+        },
+        "TownRoads": {
+          "Weight": 10
+        }
+      }
+    },
+    "CrossRoads3": {
+      "Author": "@Redekbob",
+      "Color": "1, 0, 0.866667 - (Color3)",
+      "Icon": "rbxassetid://137862402184891",
+      "Name": "cwosswoads :3",
+      "Tags": [
+        "Silly"
+      ],
+      "Unavailable": true
+    },
+    "CrossRoadsLegacy": {
+      "Color": "0.156863, 0.498039, 0.278431 - (Color3)",
+      "Icon": "rbxassetid://8549729461",
+      "Name": "crossroads (legacy)",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "CrossRoads^2": {
+      "Author": "@ssunareii",
+      "Color": "0.0666667, 0.639216, 0.133333 - (Color3)",
+      "Icon": "rbxassetid://129188574626439",
+      "Name": "crossroads^2",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "CrossroadsTest": {
+      "Author": "@Redekbob",
+      "Color": "0.305882, 0.756863, 0.203922 - (Color3)",
+      "Icon": "rbxassetid://116003630981981",
+      "Name": "crossroads (test)",
+      "Unavailable": false,
+      "Variants": {
+        "CrossyRoads": {
+          "Weight": 10
+        },
+        "ParallelRoads": {
+          "Weight": 15
+        },
+        "TownRoads": {
+          "Weight": 10
+        }
+      }
+    },
+    "CrossyRoads": {
+      "Author": "@Redekbob",
+      "Color": "0.560784, 1, 0.494118 - (Color3)",
+      "Icon": "rbxassetid://127089536845588",
+      "Name": "crossy-roads",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Dam": {
+      "Author": "@SolsBun",
+      "Color": "0.360784, 0.388235, 0.435294 - (Color3)",
+      "Icon": "rbxassetid://134944239377724",
+      "Name": "titanis' reservoir",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false,
+      "Weight": 15
+    },
+    "DeathBurg": {
+      "Author": "@verticoz, @chamber_ed",
+      "Color": "0.141176, 0.113725, 0.113725 - (Color3)",
+      "Icon": "rbxassetid://94111091378850",
+      "Name": "deathburg ⌛",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true,
+      "Weight": 15
+    },
+    "Desert": {
+      "Author": "@montemajami",
+      "Color": "0.486275, 0.498039, 0.341176 - (Color3)",
+      "Icon": "rbxassetid://122167422342846",
+      "Name": "desert",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "DividedLands": {
+      "Color": "0.290196, 0.498039, 0.541176 - (Color3)",
+      "Icon": "rbxassetid://111063164286144",
+      "Name": "divided lands",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "DonutShop": {
+      "Author": "@maplazalea",
+      "Color": "0.85098, 0.337255, 0.917647 - (Color3)",
+      "Icon": "rbxassetid://123427539456128",
+      "Name": "donut shop",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true,
+      "Weight": 11
+    },
+    "DragonValley": {
+      "Color": "0.784314, 0.717647, 0.458824 - (Color3)",
+      "Icon": "rbxassetid://115646079112312",
+      "Name": "dragon valley",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "DuoCross": {
+      "Author": "@Ronkhus",
+      "Color": "0.4, 0.654902, 0.294118 - (Color3)",
+      "Icon": "rbxassetid://114178523202873",
+      "Name": "duocross",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FactionAction": {
+      "Author": "@Redekbob",
+      "Color": "0.156863, 0.160784, 0.290196 - (Color3)",
+      "Icon": "rbxassetid://16748276431",
+      "Name": "faction action (wip)",
+      "Unavailable": false,
+      "Variants": []
+    },
+    "Factory": {
+      "Color": "0.356863, 0.341176, 0.321569 - (Color3)",
+      "Icon": "rbxassetid://9514021187",
+      "Name": "factory",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FarronCreek": {
+      "Author": "@chamber_ed",
+      "Color": "0.270588, 0.435294, 0.0784314 - (Color3)",
+      "Icon": "rbxassetid://18762633278",
+      "Name": "farron creek",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FarronCreek2": {
+      "Author": "@chamber_ed",
+      "Color": "0.113725, 0.298039, 0.0705882 - (Color3)",
+      "Icon": "rbxassetid://18762633278",
+      "Name": "farcre2",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FestiveTown": {
+      "Author": "@kupiofficial, @dylude0",
+      "Color": "0.980392, 0.886275, 1 - (Color3)",
+      "Icon": "rbxassetid://104049633579621",
+      "Name": "festive town (legacy)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FestiveTown2": {
+      "Author": "@Redekbob",
+      "Color": "0.372549, 0.207843, 0.705882 - (Color3)",
+      "Icon": "rbxassetid://84423907130095",
+      "IncludeGamemode": {
+        "Permafrost": true,
+        "SnowballFFA": true
+      },
+      "Name": "festive town",
+      "NavmeshConfig": {
+        "AgentHeight": 7,
+        "AgentRadius": 5,
+        "JumpDistance": 54,
+        "JumpHeight": 52,
+        "Resolution": 32
+      },
+      "Unavailable": true,
+      "Weight": 15
+    },
+    "FestiveTown3": {
+      "Author": "@thatchronical, @ck7608, @Squistic, @craigalaigg, & @Redekbob",
+      "Color": "0.372549, 0.207843, 0.705882 - (Color3)",
+      "Icon": "rbxassetid://84423907130095",
+      "IncludeGamemode": {
+        "Permafrost": true,
+        "SnowballFFA": true
+      },
+      "Name": "festive town",
+      "NavmeshConfig": {
+        "JumpDistance": 54,
+        "JumpHeight": 52,
+        "Resolution": 32
+      },
+      "Unavailable": false,
+      "Weight": 15
+    },
+    "FightField": {
+      "Color": "0.431373, 0.584314, 0.305882 - (Color3)",
+      "Icon": "rbxassetid://73145935618260",
+      "Name": "fight field",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FourSides": {
+      "Color": "0.67451, 0.74902, 0.607843 - (Color3)",
+      "Icon": "rbxassetid://130666185196422",
+      "Name": "four sided",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FrostRoads": {
+      "Author": "@SnowyCrest",
+      "Color": "0.564706, 0.647059, 0.568627 - (Color3)",
+      "Icon": "rbxassetid://82538836818669",
+      "IncludeGamemode": {
+        "Permafrost": true,
+        "SnowballFFA": true
+      },
+      "Name": "frostroads",
+      "NavmeshConfig": {
+        "AgentHeight": 7,
+        "AgentRadius": 5,
+        "JumpDistance": 54,
+        "JumpHeight": 52,
+        "Resolution": 32
+      },
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FrostedFaction": {
+      "Author": "@kupiofficial, @ratpi352",
+      "Color": "0.282353, 0.717647, 0.917647 - (Color3)",
+      "Icon": "rbxassetid://101945493984707",
+      "Name": "frosted action",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Frozen Lab 2": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://129157553663584",
+      "Name": "frozen lab 2",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FrozenLab": {
+      "Color": "0.572549, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://9514021024",
+      "Name": "frozen lab",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "FungalRock": {
+      "Author": "@0OFunkyPurple",
+      "Color": "0.643137, 0.235294, 0.976471 - (Color3)",
+      "Icon": "rbxassetid://95229026850394",
+      "Name": "fungal rock",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "GlassHeadquarters": {
+      "Author": "@maplazalea",
+      "Color": "0.0745098, 0.4, 1 - (Color3)",
+      "Icon": "rbxassetid://111747229623216",
+      "Name": "glass headquarters",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "GlassHouses": {
+      "Author": "@Redekbob",
+      "Color": "0.333333, 0.666667, 1 - (Color3)",
+      "Icon": "rbxassetid://16783072453",
+      "Name": "glass houses",
+      "Unavailable": false,
+      "Variants": {
+        "GrassHouses": {
+          "Weight": 10
+        },
+        "MedievalGlassHouses": {
+          "Weight": 10
+        },
+        "RealisticGlassHouses": {
+          "Weight": 5
+        },
+        "WalledGlassHouses": {
+          "Weight": 5
+        }
+      }
+    },
+    "GlassHousesLegacy": {
+      "Color": "0.333333, 0.666667, 1 - (Color3)",
+      "Icon": "rbxassetid://8561238171",
+      "Name": "glass houses (legacy)",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "GlassHousesTest": {
+      "Author": "@Redekbob, @ibanfata",
+      "Color": "0.333333, 0.666667, 1 - (Color3)",
+      "Icon": "rbxassetid://105811122151978",
+      "Name": "glass houses (test)",
+      "Unavailable": false,
+      "Variants": {
+        "GrassHouses": {
+          "Weight": 10
+        },
+        "MedievalGlassHouses": {
+          "Weight": 10
+        },
+        "RealisticGlassHouses": {
+          "Weight": 5
+        },
+        "WalledGlassHouses": {
+          "Weight": 5
+        }
+      }
+    },
+    "GrassHouses": {
+      "Author": "@Woomyko",
+      "Color": "0.196078, 0.372549, 0.196078 - (Color3)",
+      "Icon": "rbxassetid://18762633100",
+      "Name": "grass houses",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "GrassyHeights": {
+      "Color": "0.403922, 0.74902, 0.431373 - (Color3)",
+      "Icon": "rbxassetid://118037547153808",
+      "Name": "grassy heights",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "HauntedMansion": {
+      "Author": "@Redekbob, @ck7608, @thatchronical",
+      "Color": "0.839216, 0.0470588, 1 - (Color3)",
+      "Icon": "rbxassetid://78532943592641",
+      "Name": "haunted mansion",
+      "Unavailable": false,
+      "Variants": {
+        "DonutShop": {
+          "Weight": 1
+        },
+        "MellowMansion": {
+          "Weight": 1
+        }
+      }
+    },
+    "HauntedMansionLegacy": {
+      "Color": "0.411765, 0.25098, 0.156863 - (Color3)",
+      "Icon": "rbxassetid://8549728884",
+      "Name": "haunted mansion (legacy)",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "HighwayHavoc": {
+      "Author": "@thatchronical",
+      "Color": "0.0901961, 0.537255, 0.560784 - (Color3)",
+      "Icon": "rbxassetid://18762632911",
+      "Name": "highway havoc ⌛",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false
+    },
+    "InitiationCrossroads": {
+      "Author": "@Redekbob, @jmholidae",
+      "Color": "0.290196, 0.160784, 0.545098 - (Color3)",
+      "Icon": "rbxassetid://89292410615831",
+      "Name": "ci crossroads",
+      "Unavailable": true
+    },
+    "JungleArena": {
+      "Author": "@chamber_ed",
+      "Color": "0.00784314, 0.352941, 0.0509804 - (Color3)",
+      "Icon": "rbxassetid://18762632669",
+      "Name": "jungle arena",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Lava Bloxburg": {
+      "Author": "@ck7608",
+      "Color": "0.164706, 0.639216, 1 - (Color3)",
+      "Icon": "rbxassetid://18615710706",
+      "Name": "climate change bloxburg",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "LostCavern": {
+      "Color": "0.380392, 0.337255, 0.305882 - (Color3)",
+      "Icon": "rbxassetid://130803538427379",
+      "Name": "lost caverns",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "MARZ": {
+      "Color": "0.615686, 0.313726, 0.141176 - (Color3)",
+      "Icon": "rbxassetid://75135081382501",
+      "Name": "MARZ",
+      "Tags": [
+        "Legacy",
+        "Community",
+        "Competitive"
+      ],
+      "Unavailable": true
+    },
+    "MallMap": {
+      "Color": "0.898039, 0.988235, 1 - (Color3)",
+      "Icon": "rbxassetid://81751684311054",
+      "Name": "mall",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Meadowlands": {
+      "Author": "@chamber_ed",
+      "Color": "0.235294, 0.498039, 0.352941 - (Color3)",
+      "Icon": "rbxassetid://103060821415928",
+      "Name": "meadow lands",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "MedievalGlassHouses": {
+      "Author": "@chamber_ed",
+      "Color": "0.192157, 0.388235, 0.580392 - (Color3)",
+      "Icon": "rbxassetid://126694108606672",
+      "Name": "glass castles",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "MellowMansion": {
+      "Author": "@verticoz",
+      "Color": "0.741176, 0.988235, 1 - (Color3)",
+      "Icon": "rbxassetid://17844200995",
+      "Name": "mellow mansion",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "MercyHospital": {
+      "Author": "@thatchronical",
+      "Color": "0.294118, 0.0431373, 0.0470588 - (Color3)",
+      "Icon": "rbxassetid://18314460985",
+      "Name": "Mercy Hospital",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ModernBloxburg": {
+      "Author": "@ibanfata, @salmen777, @grspejyice",
+      "Color": "0.501961, 0.701961, 1 - (Color3)",
+      "Icon": "rbxassetid://132794939903703",
+      "Name": "modern bloxburg",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true,
+      "Weight": 20
+    },
+    "ModernEra": {
+      "Author": "@Zora560",
+      "Color": "0.737255, 0.317647, 0.0156863 - (Color3)",
+      "Icon": "rbxassetid://93909862901184",
+      "Name": "modern era",
+      "Unavailable": true,
+      "Weight": 15
+    },
+    "ModernEraOld": {
+      "Color": "0.737255, 0.317647, 0.0156863 - (Color3)",
+      "Icon": "rbxassetid://123952304951522",
+      "Name": "legacy modern era",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "ModernRavenrock": {
+      "Author": "@VisualStudioSeizedup",
+      "Color": "0.501961, 0.701961, 1 - (Color3)",
+      "Icon": "rbxassetid://76327158400123",
+      "Name": "modern ravenrock",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true,
+      "Weight": 20
+    },
+    "MoltenMaze": {
+      "Color": "1, 0.4, 0 - (Color3)",
+      "Icon": "rbxassetid://127747591773049",
+      "Name": "molten maze",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "MovementPlots": {
+      "Color": "0.388235, 0.423529, 0.439216 - (Color3)",
+      "Icon": "rbxassetid://86895170048683",
+      "Name": "movement plots",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Movementism": {
+      "Color": "0.952941, 0.929412, 0.0470588 - (Color3)",
+      "Icon": "rbxassetid://114358974020016",
+      "Name": "movementism",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "MushroomIsland": {
+      "Color": "0.4, 0.231373, 0.631373 - (Color3)",
+      "Icon": "rbxassetid://112312155132501",
+      "Name": "mushroom island",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "MyceliumRavine": {
+      "Author": "Fork (@XxZiegfriedxX)",
+      "Color": "0.160784, 0.0941176, 0.364706 - (Color3)",
+      "Icon": "rbxassetid://110381136280413",
+      "Name": "Mycelium Ravine",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ParallelRoads": {
+      "Author": "@Redekbob",
+      "Color": "0.329412, 0.792157, 0.215686 - (Color3)",
+      "Icon": "rbxassetid://82084775089463",
+      "Name": "parallelroads",
+      "Unavailable": true
+    },
+    "Parkadeant": {
+      "Author": "@arcadeant",
+      "Color": "1, 0, 0.0156863 - (Color3)",
+      "Icon": "rbxassetid://137506206064662",
+      "Name": "parkadeant",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ParkourCity": {
+      "Color": "0, 0.682353, 1 - (Color3)",
+      "Icon": "rbxassetid://9514020265",
+      "Name": "parkour city",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "PeacefulPlateau": {
+      "Author": "@ck7608",
+      "Color": "0.239216, 0.596078, 0 - (Color3)",
+      "Icon": "rbxassetid://107233880836521",
+      "Name": "peaceful plateau",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Phantasmagoria": {
+      "Color": "0, 1, 0.85098 - (Color3)",
+      "Icon": "rbxassetid://15131363195",
+      "Name": "phantasmagoria",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "PizzaPieParlor": {
+      "Author": "@thatchronical",
+      "Color": "0.294118, 0.0431373, 0.0470588 - (Color3)",
+      "Icon": "rbxassetid://115683689925683",
+      "Name": "pizza pie parlor",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false
+    },
+    "Playground": {
+      "Color": "0.333333, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://8829642481",
+      "Name": "playground",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "PlaygroundFortress": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://91866526276008",
+      "Name": "playground fortress",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Port": {
+      "Author": "@verticoz",
+      "Color": "0.364706, 0.443137, 0.580392 - (Color3)",
+      "Icon": "rbxassetid://119471836943330",
+      "Name": "port",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Prison": {
+      "Author": "@Redekbob",
+      "Color": "0.380392, 0.462745, 0.615686 - (Color3)",
+      "Icon": "rbxassetid://107425649387327",
+      "Name": "prison",
+      "Tags": [
+        "Testing",
+        "Silly",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "RaceArena": {
+      "Author": "@VisualStudioSeizedup",
+      "Color": "0.372549, 0.0745098, 0.0431373 - (Color3)",
+      "Icon": "rbxassetid://18762632472",
+      "Name": "race arena",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "RandomlyGenerated": {
+      "Author": "@Redekbob",
+      "Color": "0.34902, 0.45098, 0.615686 - (Color3)",
+      "Icon": "rbxassetid://80982237945893",
+      "Name": "literally randomly generated",
+      "Tags": [
+        "Silly"
+      ],
+      "Unavailable": true
+    },
+    "Randomness": {
+      "Color": "1, 0.882353, 0.458824 - (Color3)",
+      "Icon": "rbxassetid://110372871274376",
+      "Name": "randomness",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "RavageRock": {
+      "Author": "@VisualStudioSeizedup",
+      "Color": "0.47451, 0, 0 - (Color3)",
+      "Icon": "rbxassetid://18762752878",
+      "Name": "ravage rock",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Raven rock but I copied it while it was unanchored": {
+      "Author": "@Redekbob",
+      "Color": "0.34902, 0.45098, 0.615686 - (Color3)",
+      "Icon": "rbxassetid://94762027379837",
+      "Name": "raven rock but its unanchored",
+      "Tags": [
+        "Silly"
+      ],
+      "Unavailable": true
+    },
+    "RavenRanch": {
+      "Author": "@SnowyCrest",
+      "Color": "0.576471, 0.776471, 0.427451 - (Color3)",
+      "Icon": "rbxassetid://17861155185",
+      "Name": "raven ranch",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "RavenRock": {
+      "Author": "@Redekbob",
+      "Color": "0.486275, 0.776471, 0.713726 - (Color3)",
+      "Icon": "rbxassetid://15739396912",
+      "Name": "raven rock",
+      "Unavailable": false,
+      "Variants": {
+        "ModernRavenrock": {
+          "Weight": 5
+        },
+        "RavenRanch": {
+          "Weight": 10
+        },
+        "ZenRock": {
+          "Weight": 10
+        }
+      }
+    },
+    "RavenRockXMAS": {
+      "Author": "@Redekbob",
+      "Color": "0.615686, 0.835294, 0.788235 - (Color3)",
+      "Icon": "rbxassetid://124760556878616",
+      "IncludeGamemode": {
+        "Permafrost": true,
+        "SnowballFFA": true
+      },
+      "Name": "xmas raven rock",
+      "NavmeshConfig": {
+        "AgentHeight": 7,
+        "AgentRadius": 5,
+        "JumpDistance": 54,
+        "JumpHeight": 52,
+        "Resolution": 32
+      },
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true
+    },
+    "RealisticGlassHouses": {
+      "Author": "@codinnrr",
+      "Color": "0.419608, 0.682353, 1 - (Color3)",
+      "Icon": "rbxassetid://102739125051490",
+      "Name": "modern glass houses",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true,
+      "Weight": 20
+    },
+    "RiverBridge": {
+      "Color": "0.376471, 0.513726, 0.764706 - (Color3)",
+      "Icon": "rbxassetid://101689645045884",
+      "Name": "river bridge",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "RobloxHQ": {
+      "Author": "@thatchronical",
+      "Color": "0.32549, 0.729412, 1 - (Color3)",
+      "Icon": "rbxassetid://128799035859367",
+      "Name": "roblox hq",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false
+    },
+    "RobloxHQTest": {
+      "Author": "@thatchronical",
+      "Color": "0.32549, 0.729412, 1 - (Color3)",
+      "Icon": "rbxassetid://124164530734867",
+      "Name": "roblox hq (test) ⌛",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false,
+      "Weight": 15
+    },
+    "RocketArena": {
+      "Author": "@Redekbob",
+      "Color": "0.690196, 0.14902, 0.0784314 - (Color3)",
+      "Icon": "rbxassetid://17448815127",
+      "Name": "rocket arena",
+      "Unavailable": true
+    },
+    "RocketArenaLegacy": {
+      "Color": "0.784314, 0.227451, 0.0588235 - (Color3)",
+      "Icon": "rbxassetid://9225216251",
+      "Name": "rocket arena",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "RocketArenaTest": {
+      "Author": "@Redekbob",
+      "Color": "0.427451, 0, 0.00784314 - (Color3)",
+      "Icon": "rbxassetid://117042408528016",
+      "Name": "rocket arena",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false,
+      "Variants": {
+        "AquaArena": {
+          "Weight": 1.65
+        },
+        "BattlegroundArena": {
+          "Weight": 1.65
+        },
+        "HighwayHavoc": {
+          "Weight": 1.65
+        },
+        "ToyArena": {
+          "Weight": 1.65
+        }
+      }
+    },
+    "Ruination": {
+      "Author": "@chamber_ed",
+      "Color": "0.705882, 1, 0.32549 - (Color3)",
+      "Icon": "rbxassetid://8549729461",
+      "Name": "ruination",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "RuinsBurg": {
+      "Color": "0.545098, 0.67451, 0.482353 - (Color3)",
+      "Icon": "rbxassetid://128365255615633",
+      "Name": "ruinsburg",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Ruinsburg2": {
+      "Author": "@Redekbob",
+      "Color": "0.545098, 0.67451, 0.482353 - (Color3)",
+      "Icon": "rbxassetid://128365255615633",
+      "Name": "ruinsburg v2",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SFoTH": {
+      "Author": "@ck7608",
+      "Color": "1, 0.643137, 0.34902 - (Color3)",
+      "Icon": "rbxassetid://137150131345442",
+      "Name": "sword fights on the heights",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SFoTH2": {
+      "Author": "@ck7608",
+      "Color": "1, 0.643137, 0.34902 - (Color3)",
+      "Icon": "rbxassetid://106545665288432",
+      "Name": "sword fights on the heights",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false
+    },
+    "SFoTHLegacy": {
+      "Color": "0.784314, 0.341176, 0.0235294 - (Color3)",
+      "Icon": "rbxassetid://8588104139",
+      "Name": "sword fights on the heights",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "SFoTHTest": {
+      "Author": "@ck7608",
+      "Color": "1, 0.643137, 0.34902 - (Color3)",
+      "Icon": "rbxassetid://137150131345442",
+      "Name": "sword fights on the heights (test)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SandyTracks": {
+      "Color": "0.376471, 0.513726, 0.764706 - (Color3)",
+      "Icon": "rbxassetid://9522478048",
+      "Name": "sandy tracks",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SantasStronghold": {
+      "Author": "@Redekbob",
+      "Color": "0.831373, 0.980392, 1 - (Color3)",
+      "Icon": "rbxassetid://17448971262",
+      "Name": "santa's stronghold",
+      "Variants": {
+        "SatansStronghold": {
+          "Weight": 10
+        }
+      }
+    },
+    "SantasStrongholdLegacy": {
+      "Color": "0.831373, 0.980392, 1 - (Color3)",
+      "Icon": "rbxassetid://8571300913",
+      "Name": "santas stronghold (legacy)",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "SatansStronghold": {
+      "Author": "@ck7608",
+      "Color": "0.494118, 0.0862745, 0.0705882 - (Color3)",
+      "Icon": "rbxassetid://18762632242",
+      "Name": "satan's stronghold",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SchoolOfRobloxia": {
+      "Color": "0.654902, 1, 0.529412 - (Color3)",
+      "Icon": "rbxassetid://100146458888100",
+      "Name": "school of ROBLOXia",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Sinkholes": {
+      "Author": "@thatchronical",
+      "Color": "0.305882, 0.756863, 0.203922 - (Color3)",
+      "Icon": "rbxassetid://77559566647488",
+      "Name": "sinkroads",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SinkingRocketArena": {
+      "Author": "@Redekbob",
+      "Color": "0.690196, 0.203922, 0.0392157 - (Color3)",
+      "Icon": "rbxassetid://17448815127",
+      "Name": "sinking rocket arena",
+      "Unavailable": true
+    },
+    "Skeld": {
+      "Color": "0.423529, 0.2, 0.615686 - (Color3)",
+      "Icon": "rbxassetid://138518977961570",
+      "Name": "the skeld (what)",
+      "Tags": [
+        "Silly"
+      ],
+      "Unavailable": true
+    },
+    "Skylands": {
+      "Author": "@Redekbob",
+      "Color": "0.290196, 0.160784, 0.545098 - (Color3)",
+      "Icon": "rbxassetid://103570166345124",
+      "Name": "skylands",
+      "Unavailable": true,
+      "VoidGoesToSpawns": true
+    },
+    "SlapArena": {
+      "Author": "@Redekbob",
+      "Color": "0.305882, 0.756863, 0.203922 - (Color3)",
+      "Icon": "rbxassetid://92287738443024",
+      "Name": "slaparena",
+      "Unavailable": true,
+      "VoidGoesToSpawns": true
+    },
+    "SlappyRoads": {
+      "Author": "@Redekbob",
+      "Color": "0.305882, 0.756863, 0.203922 - (Color3)",
+      "Icon": "rbxassetid://134100206880668",
+      "Name": "slappyroads",
+      "Unavailable": true,
+      "VoidGoesToSpawns": true
+    },
+    "SnowySettlement": {
+      "Author": "mypic (@mypic1)",
+      "Color": "0.760784, 0.713726, 0.705882 - (Color3)",
+      "Icon": "rbxassetid://130963870688347",
+      "Name": "Snowy Settlement",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Spleef": {
+      "Author": "kupi (@kupiofficial)",
+      "Color": "0.666667, 0.972549, 1 - (Color3)",
+      "Icon": "rbxassetid://78606249288790",
+      "Name": "spleef",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Studville": {
+      "Author": "@Redekbob",
+      "Color": "0.47451, 1, 0.607843 - (Color3)",
+      "Icon": "rbxassetid://122487718886127",
+      "Name": "studville (major lag warning)",
+      "Tags": [
+        "Silly",
+        "Testing"
+      ],
+      "Unavailable": true
+    },
+    "SunkenAtoll": {
+      "Author": "@SnowyCrest",
+      "Color": "0.0156863, 0.356863, 0.345098 - (Color3)",
+      "Icon": "rbxassetid://124966408421459",
+      "Name": "sunken atoll",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SunsetChasm": {
+      "Author": "@chamber_ed",
+      "Color": "1, 0.54902, 0.180392 - (Color3)",
+      "Icon": "rbxassetid://136828919958297",
+      "Name": "sunset chasm",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SunsetPlains": {
+      "Color": "0.505882, 0.337255, 0.223529 - (Color3)",
+      "Icon": "rbxassetid://103504316917599",
+      "Name": "sunset plains",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "Swamp": {
+      "Color": "0.243137, 0.317647, 0.27451 - (Color3)",
+      "Icon": "rbxassetid://131813052955492",
+      "Name": "swamp",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SwampArena": {
+      "Author": "@kupiofficial, @iDeezBlox",
+      "Color": "0.172549, 0.211765, 0.152941 - (Color3)",
+      "Icon": "rbxassetid://95065379610389",
+      "Name": "swamp arena",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "SwampRock": {
+      "Author": "@VisualStudioSeizedup",
+      "Color": "0.0470588, 0.192157, 0.0627451 - (Color3)",
+      "Icon": "rbxassetid://132224331147664",
+      "Name": "swamp rock",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true,
+      "Weight": 15
+    },
+    "TagOutdoors": {
+      "Color": "0.4, 0.631373, 0.419608 - (Color3)",
+      "Icon": "rbxassetid://72993835484923",
+      "Name": "tag outdoors",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "TeapotTemple": {
+      "Author": "@ck7608",
+      "Color": "1, 0.972549, 0.607843 - (Color3)",
+      "Icon": "rbxassetid://98213317272800",
+      "Name": "teapot temple",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false,
+      "Weight": 15
+    },
+    "TestGround": {
+      "Author": "@Redekbob",
+      "Color": "0.615686, 0.615686, 0.615686 - (Color3)",
+      "Icon": "rbxassetid://82861252125433",
+      "Name": "test ground",
+      "Tags": [
+        "Testing"
+      ],
+      "Unavailable": true
+    },
+    "TexaHexa": {
+      "Color": "0.807843, 0.870588, 0.882353 - (Color3)",
+      "Icon": "rbxassetid://110633917137282",
+      "Name": "texa-hexa",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "TheSimulation": {
+      "Color": "0.709804, 0.737255, 0.764706 - (Color3)",
+      "Icon": "rbxassetid://109900487896405",
+      "Name": "the simulation",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "TimeZones": {
+      "Color": "0.0784314, 0.666667, 0.521569 - (Color3)",
+      "Icon": "rbxassetid://90748531204303",
+      "Name": "time zones",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "TinyBaseplate": {
+      "Author": "@Redekbob",
+      "Color": "0.407843, 0.407843, 0.407843 - (Color3)",
+      "Icon": "rbxassetid://119516336936071",
+      "Name": "tiny baseplate",
+      "Tags": [
+        "Silly"
+      ],
+      "Unavailable": true
+    },
+    "TokyoTown": {
+      "Author": "@thatchronical",
+      "Color": "0.290196, 0.160784, 0.545098 - (Color3)",
+      "Icon": "rbxassetid://96503097032757",
+      "Name": "tokyo town",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "TownRoads": {
+      "Author": "@Icantfly67, @RBX_BaconDad)",
+      "Color": "0.243137, 0.576471, 0.223529 - (Color3)",
+      "Icon": "rbxassetid://122214357670195",
+      "Name": "town-roads",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ToxicPit": {
+      "Author": "@ZappyZooms",
+      "Color": "0, 1, 0.0666667 - (Color3)",
+      "Icon": "rbxassetid://113774718243470",
+      "Name": "toxic pit",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ToyArena": {
+      "Author": "@Squistic",
+      "Color": "1, 0.4, 0.321569 - (Color3)",
+      "Icon": "rbxassetid://125405477747959",
+      "Name": "toy arena",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ToyCastle": {
+      "Color": "0.835294, 0.227451, 0.239216 - (Color3)",
+      "Icon": "rbxassetid://9514019897",
+      "Name": "toy castle",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "TropicalJamboree": {
+      "Author": "@chamber_ed",
+      "Color": "0.556863, 1, 0.458824 - (Color3)",
+      "Icon": "rbxassetid://18762632669",
+      "Name": "tropical jamboree",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "UltimatePaintball": {
+      "Author": "@Niclekk",
+      "Color": "0.713726, 0.509804, 1 - (Color3)",
+      "Icon": "rbxassetid://120512867953325",
+      "Name": "ultimate paintball arena",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false
+    },
+    "UndeadEstate": {
+      "Author": "@maplazalea",
+      "Color": "0.85098, 0.337255, 0.917647 - (Color3)",
+      "Icon": "rbxassetid://71317300690782",
+      "Name": "undead estate",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "UndergroundWar": {
+      "Color": "0.305882, 0.588235, 0.227451 - (Color3)",
+      "Icon": "rbxassetid://138325884301608",
+      "Name": "underground war",
+      "Tags": [
+        "Legacy",
+        "Silly"
+      ],
+      "Unavailable": true
+    },
+    "Vacated": {
+      "Color": "0.74902, 0.733333, 0.509804 - (Color3)",
+      "Icon": "rbxassetid://105400572729123",
+      "Name": "vacated",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "VirtualRoads": {
+      "Author": "@Redekbob",
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://93993429759823",
+      "Name": "virtual roads",
+      "Tags": [
+        "Silly"
+      ],
+      "Unavailable": true
+    },
+    "WalledGlassHouses": {
+      "Author": "@Redekbob",
+      "Color": "0.309804, 0.501961, 0.784314 - (Color3)",
+      "Icon": "rbxassetid://100130545118625",
+      "Name": "walled glass houses",
+      "Unavailable": true
+    },
+    "WesternOasis": {
+      "Color": "0.647059, 0.423529, 0.337255 - (Color3)",
+      "Icon": "rbxassetid://111379996925785",
+      "Name": "western oasis",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Westside": {
+      "Color": "0.517647, 0.356863, 0.168627 - (Color3)",
+      "Icon": "rbxassetid://9514019469",
+      "Name": "westside",
+      "Tags": [
+        "Legacy",
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "Westside__rock": {
+      "Author": "@thatchronical",
+      "Color": "0.819608, 0.792157, 0.505882 - (Color3)",
+      "Icon": "rbxassetid://120890290860010",
+      "Name": "westside rock",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": false,
+      "Weight": 15
+    },
+    "Yoricks": {
+      "Color": "0.329412, 0.129412, 0.00784314 - (Color3)",
+      "Icon": "rbxassetid://114623644024138",
+      "Name": "yorick's resting place",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "ZenRock": {
+      "Author": "@VisualStudioSeizedup",
+      "Color": "1, 0.54902, 0.180392 - (Color3)",
+      "Icon": "rbxassetid://102454630631624",
+      "Name": "zen rock",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ZenithZone": {
+      "Author": "@thatchronical",
+      "Color": "1, 0.376471, 0.0901961 - (Color3)",
+      "Icon": "rbxassetid://75992218811442",
+      "Name": "zenith zone",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "biggerbox": {
+      "Color": "0.129412, 0.129412, 0.129412 - (Color3)",
+      "Icon": "rbxassetid://113344074924691",
+      "Name": "bigger box",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "blankslate_1": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://18314460985",
+      "Name": "blankslate_1",
+      "Unavailable": true
+    },
+    "blankslate_2": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://18314460985",
+      "Name": "blankslate_2",
+      "Unavailable": true
+    },
+    "blankslate_3": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://18314460985",
+      "Name": "blankslate_3",
+      "Unavailable": true
+    },
+    "bombpassbox": {
+      "Author": "@Redekbob",
+      "Color": "0.407843, 0.192157, 0.192157 - (Color3)",
+      "Icon": "rbxassetid://78701953358598",
+      "Name": "bomb box",
+      "Tags": [
+        "Silly"
+      ],
+      "Unavailable": true
+    },
+    "box": {
+      "Color": "0.184314, 0.184314, 0.184314 - (Color3)",
+      "Icon": "rbxassetid://94521739706690",
+      "Name": "box",
+      "Tags": [
+        "Legacy"
+      ],
+      "Unavailable": true
+    },
+    "evilBloxburg": {
+      "Color": "1, 0.52549, 0.270588 - (Color3)",
+      "Icon": "rbxassetid://137327951705578",
+      "Name": "bloodburg",
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true,
+      "Variants": {
+        "Chinatown Bloxburg": {
+          "Weight": 10
+        },
+        "HighwayHavoc": {
+          "Weight": 5
+        },
+        "Lava Bloxburg": {
+          "Weight": 10
+        },
+        "TokyoTown": {
+          "Weight": 8
+        }
+      }
+    },
+    "evilChaosCanyon": {
+      "Color": "0.647059, 0.184314, 1 - (Color3)",
+      "Icon": "rbxassetid://96114028470868",
+      "Name": "cursed canyon",
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true,
+      "Variants": {
+        "FarronCreek": {
+          "Weight": 15
+        },
+        "PeacefulPlateau": {
+          "Weight": 15
+        }
+      }
+    },
+    "evilCrossRoads": {
+      "Color": "0.286275, 1, 0.0705882 - (Color3)",
+      "Icon": "rbxassetid://76843444922490",
+      "Name": "creepyroads",
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true,
+      "Variants": {
+        "Crassruds": {
+          "Weight": 1
+        },
+        "Crosspaths": {
+          "Weight": 5
+        },
+        "InitiationCrossroads": {
+          "Weight": 1
+        },
+        "ParallelRoads": {
+          "Weight": 15
+        }
+      }
+    },
+    "evilFactionAction": {
+      "Color": "1, 0.392157, 0.0117647 - (Color3)",
+      "Icon": "rbxassetid://130583723620460",
+      "Name": "frightful faction",
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true,
+      "Variants": {
+        "ActionFaction": {
+          "Weight": 10
+        }
+      }
+    },
+    "evilGlassHouses": {
+      "Color": "1, 0.513726, 0.952941 - (Color3)",
+      "Icon": "rbxassetid://112077936889436",
+      "Name": "ghastly houses",
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true,
+      "Variants": {
+        "4GlassHouses": {
+          "Weight": 10
+        },
+        "WalledGlassHouses": {
+          "Weight": 5
+        }
+      }
+    },
+    "evilRavenRock": {
+      "Color": "1, 0.388235, 0.14902 - (Color3)",
+      "Icon": "rbxassetid://86667374771234",
+      "Name": "wraith rock",
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true,
+      "Variants": {
+        "RavageRock": {
+          "Weight": 1
+        },
+        "RavenRockXMAS": {
+          "Weight": 0.75
+        }
+      }
+    },
+    "evilRocketArena": {
+      "Color": "0.054902, 0.976471, 0 - (Color3)",
+      "Icon": "rbxassetid://106091470074461",
+      "Name": "rotten arena",
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true,
+      "Variants": {
+        "AquaArena": {
+          "Weight": 1
+        },
+        "HighwayHavoc": {
+          "Weight": 1.65
+        },
+        "JungleArena": {
+          "Weight": 1.5
+        },
+        "RaceArena": {
+          "Weight": 1.25
+        },
+        "SinkingRocketArena": {
+          "Weight": 0.9
+        }
+      }
+    },
+    "evilSantasStronghold": {
+      "Color": "0, 0.517647, 0 - (Color3)",
+      "Icon": "rbxassetid://73678409141768",
+      "Name": "spectre's stronghold",
+      "Tags": [
+        "Seasonal"
+      ],
+      "Unavailable": true,
+      "Variants": {
+        "SatansStronghold": {
+          "Weight": 10
+        }
+      }
+    },
+    "goldenSFOTH": {
+      "Author": "@Niclekk, @maplazalea",
+      "Color": "1, 0.643137, 0.34902 - (Color3)",
+      "Icon": "rbxassetid://87591435486547",
+      "Name": "SFOTH (golden and azalea's ver)",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "hm2": {
+      "Author": "@Redekbob, @ck7608, @thatchronical",
+      "Color": "0.839216, 0.0470588, 1 - (Color3)",
+      "Icon": "rbxassetid://78532943592641",
+      "Name": "haunted mansion reboot (wip)",
+      "Unavailable": true
+    },
+    "menatrobelminesweeper": {
+      "Author": "@menatrobel, @itssuperman35",
+      "Color": "1, 0, 1 - (Color3)",
+      "Icon": "rbxassetid://94554957343097",
+      "Name": "menatrobel's minesweeper",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "nn_CrossRoads": {
+      "Color": "1, 1, 1 - (Color3)",
+      "Icon": "rbxassetid://105972089928900",
+      "Name": "nn_crossroads",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "ss2": {
+      "Author": "@Redekbob",
+      "Color": "0.831373, 0.980392, 1 - (Color3)",
+      "Icon": "rbxassetid://135645851118660",
+      "Name": "santa's stronghold reboot (wip)",
+      "Unavailable": true
+    },
+    "ss3": {
+      "Author": "@ck7608",
+      "Color": "1, 0.643137, 0.34902 - (Color3)",
+      "Icon": "rbxassetid://18314460985",
+      "Name": "ss3",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "wuhbluh": {
+      "Color": "0, 0, 0 - (Color3)",
+      "Icon": "rbxassetid://135645851118660",
+      "Name": "wuhbluh",
+      "Unavailable": true
+    }
+  },
+  "PlaceVersion": 22785,
+  "Timestamp": "2026-12-26T13:41:27Z"
+}
