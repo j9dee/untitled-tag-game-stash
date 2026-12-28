@@ -1,869 +1,1101 @@
 {
-  "Point": {
-    "Description": "You",
-    "Rarity": "Common",
-    "DisplayName": "point"
-  },
-  "Starpower": {
-    "Description": "100% original emote",
-    "Author": "mypic1\nmusic: TanielCoolGuy",
-    "DisplayName": "star power",
-    "WalkSpeed": 5,
-    "Rarity": "Mythic",
-    "Sound": "StarPower",
-    "AuthorsNew": "65982506"
-  },
-  "Stretch": {
-    "AuthorsNew": "70095384",
-    "Description": "you gotta loosen up those motor6ds",
-    "Rarity": "Uncommon",
-    "Author": "brobrothersforever",
-    "WalkSpeed": 0,
-    "DisplayName": "stretch"
-  },
-  "Gangnam": {
-    "Description": "style. Oh yeah",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "gangnam",
-    "WalkSpeed": 10,
-    "Rarity": "Outrageous",
-    "Sound": "Gangnam",
-    "AuthorsNew": "3235422758"
-  },
-  "JustWannaRock": {
-    "Description": "hi badhabits",
-    "Author": "Fr0stydias\nmusic: jasper.creations",
-    "DisplayName": "just wanna rock",
-    "AuthorsNew": "3235422758",
-    "Sound": "JustWannaRock",
-    "WalkSpeed": 5,
-    "Rarity": "Outrageous"
-  },
-  "Pushups": {
-    "Description": "drop and give me 30",
-    "Author": "Sleeby_Lamb",
-    "DisplayName": "pushups",
-    "Exclude": true,
-    "AuthorsNew": "26576224",
-    "WalkSpeed": 0,
-    "Rarity": "Rare"
-  },
-  "FriedDogs": {
-    "Description": "these skeletons are now alive",
-    "Author": "geocolada\nmusic: maplazalea",
-    "DisplayName": "fried dogs",
-    "Rarity": "Epic",
-    "WalkSpeed": 5,
-    "Sound": "FriedDogs",
-    "AuthorsNew": "1448365173"
-  },
-  "Shy": {
-    "Rarity": "Mythic",
-    "Description": "im blushing rn",
-    "AuthorsNew": "3987172466",
-    "Author": "Mechanical_Isopod",
-    "WalkSpeed": 0,
-    "DisplayName": "shy"
-  },
-  "BostonBreakdance": {
-    "AuthorsNew": "3235422758",
-    "Description": "break it down boston style",
-    "Rarity": "Epic",
-    "Author": "Fr0stydias",
-    "WalkSpeed": 0,
-    "DisplayName": "boston breakdance"
-  },
-  "Caramelldansen": {
-    "Authors": "34598094",
-    "Description": "pronounced care-ah-mel",
-    "Author": "pwnroast\nmusic: maplazalea",
-    "DisplayName": "caramel",
-    "WalkSpeed": 0,
-    "Sound": "Caramelldansen",
-    "Rarity": "Outrageous"
-  },
-  "Notepad": {
-    "Rarity": "Legendary",
-    "Description": "win+r notepad",
-    "Model": "Notepad",
-    "Author": "sleeby_lamb",
-    "AuthorsNew": "26576224",
-    "DisplayName": "notepad"
-  },
-  "YoungThing": {
-    "Description": "P.Y.T.",
-    "Author": "Fr0stydias\nmusic: TanielCoolGuy",
-    "DisplayName": "young thing",
-    "WalkSpeed": 5,
-    "AuthorsNew": "3235422758",
-    "Sound": "YoungThing",
-    "Rarity": "Mythic"
-  },
-  "Facepalm": {
-    "Description": "smh.",
-    "Rarity": "Common",
-    "DisplayName": "facepalm"
-  },
-  "TahRahRah": {
-    "Description": "...or those women!",
-    "Author": "daivians",
-    "DisplayName": "tah rah rah",
-    "WalkSpeed": 5,
-    "Rarity": "Outrageous",
-    "Sound": "TahRahRah",
-    "AuthorsNew": "83080151"
-  },
-  "Honored": {
-    "Description": "for i alone, am the honored one.",
-    "Author": "demlightt\nmusic: maplazalea",
-    "DisplayName": "honored",
-    "WalkSpeed": 0,
-    "Rarity": "Mythic",
-    "Sound": "Honored",
-    "AuthorsNew": "393562125"
-  },
-  "MonumentalVictory": {
-    "Description": "you're too slow!",
-    "AuthorsNew": "3566181246",
-    "Author": "ryalbern",
-    "Rarity": "Rare",
-    "DisplayName": "monumental victory"
-  },
-  "ReverentialBow": {
-    "Rarity": "Epic",
-    "Description": "m'lady",
-    "AuthorsNew": "1723859188",
-    "Author": "TheNoobGarry",
-    "WalkSpeed": 0,
-    "DisplayName": "reverential bow"
-  },
-  "PBJ": {
-    "Description": "you'll never guess what time it is",
-    "Author": "Fr0stydias/geocolada",
-    "DisplayName": "pbj time",
-    "WalkSpeed": 0,
-    "Rarity": "Outrageous",
-    "Sound": "PBJ",
-    "AuthorsNew": "3235422758"
-  },
-  "SpongeShuffle": {
-    "Rarity": "Epic",
-    "Description": "try not to trip",
-    "AuthorsNew": "65982506",
-    "Author": "mypic1",
-    "WalkSpeed": 5,
-    "DisplayName": "sponge shuffle"
-  },
-  "Manrobics": {
-    "Description": "get your muscles working!",
-    "Author": "Fr0stydias\nmusic: jasper.creations",
-    "DisplayName": "manrobics",
-    "AuthorsNew": "3235422758",
-    "Sound": "Manrobics",
-    "WalkSpeed": 5,
-    "Rarity": "Epic"
-  },
-  "DragonPose": {
-    "Description": "prepare yourself",
-    "Rarity": "Uncommon",
-    "Author": "brownbros616",
-    "AuthorsNew": "1734875624",
-    "DisplayName": "dragon pose"
-  },
-  "Adoring": {
-    "Description": "dont stare for too long",
-    "AuthorsNew": "913376473",
-    "Author": "Blazing",
-    "Rarity": "Rare",
-    "DisplayName": "adoring"
-  },
-  "Completion": {
-    "Description": "i've seen this somewhere before...",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "completion",
-    "Rarity": "Mythic",
-    "WalkSpeed": 5,
-    "Sound": "Completion",
-    "AuthorsNew": "3235422758"
-  },
-  "CaliforniaGurls": {
-    "Description": "we're unforgettable",
-    "Author": "Fr0stydias\nmusic: jasper.creations",
-    "DisplayName": "california",
-    "WalkSpeed": 5,
-    "AuthorsNew": "3235422758",
-    "Sound": "Cali",
-    "Rarity": "Legendary"
-  },
-  "XaviersDance": {
-    "Description": "he hittin' that fr",
-    "Author": "Fr0stydias\nmusic: jasper.creations",
-    "DisplayName": "xavier's dance",
-    "Rarity": "Outrageous",
-    "Sound": "Xavier",
-    "AuthorsNew": "3235422758"
-  },
-  "joeshuffle": {
-    "Description": "who is joe and why is he shuffling",
-    "Author": "eepyrilakuma\nmusic: maplazalea",
-    "DisplayName": "joe shuffle",
-    "Rarity": "Outrageous",
-    "WalkSpeed": 5,
-    "Sound": "joe shuffle",
-    "AuthorsNew": "78291203"
-  },
-  "Headlock": {
-    "Description": "don't choke",
-    "Author": "Fr0stydias\nmusic: 1nicopatty",
-    "DisplayName": "headlock",
-    "AuthorsNew": "3235422758",
-    "Sound": "Headlock",
-    "WalkSpeed": 5,
-    "Rarity": "Outrageous"
-  },
-  "Moonwalk": {
-    "Description": "maybe i AM the one",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "moonwalk",
-    "AuthorsNew": "3235422758",
-    "Sound": "Moonwalk",
-    "WalkSpeed": 10,
-    "Rarity": "Outrageous"
-  },
-  "Mesmerizer": {
-    "Description": "so... mesmerizing... Its 2 AM",
-    "Author": "CrafterRBLXGo\nmusic: maplazalea",
-    "DisplayName": "mesmerizer",
-    "Rarity": "Mythic",
-    "WalkSpeed": 5,
-    "Sound": "Mesmerizer",
-    "AuthorsNew": "245506607"
-  },
-  "SuperStar": {
-    "Description": "go, team, go!",
-    "AuthorsNew": "1734875624",
-    "Author": "Brownbros616",
-    "Rarity": "Epic",
-    "DisplayName": "super star"
-  },
-  "CoinFlip": {
-    "Description": "feelin' lucky?",
-    "Author": "wreckitrabbit",
-    "DisplayName": "coin flip",
-    "Model": "CoinFlip",
-    "AuthorsNew": "93827400",
-    "WalkSpeed": 0,
-    "Rarity": "Uncommon"
-  },
-  "ArmKicker": {
-    "Description": "laa lalalaaaa",
-    "Author": "mypic1",
-    "DisplayName": "arm kicker",
-    "Rarity": "Rare",
-    "Sound": "ArmKicker",
-    "AuthorsNew": "65982506",
-    "WalkSpeed": 5,
-    "ForceSpeed": 1.5
-  },
-  "Newgens": {
-    "Description": "these newgens man...",
-    "Price": 4125,
-    "Author": "Sleeby_Lamb",
-    "DisplayName": "Walk",
-    "Rarity": "Transcendental",
-    "WalkSpeed": 6,
-    "AuthorsNew": "26576224"
-  },
-  "Sturdy": {
-    "Description": "get sturdy wit it",
-    "Author": "Fr0stydias\nmusic: jasper.creations",
-    "DisplayName": "sturdy",
-    "WalkSpeed": 5,
-    "AuthorsNew": "3235422758",
-    "Sound": "Sturdy",
-    "Rarity": "Outrageous"
-  },
-  "Pikuniku": {
-    "Description": "ooo kill 'em",
-    "Author": "geocolada\nmusic: jasper.creations",
-    "DisplayName": "pikuniku",
-    "WalkSpeed": 0,
-    "AuthorsNew": "1448365173",
-    "Sound": "PikuNiku",
-    "Rarity": "Legendary"
-  },
-  "whoisyou": {
-    "Description": "oh? who is you?",
-    "Author": "eepyrilakuma\nmusic: maplazalea",
-    "DisplayName": "who is you",
-    "Rarity": "Mythic",
-    "WalkSpeed": 5,
-    "Sound": "who is you",
-    "AuthorsNew": "78291203"
-  },
-  "YouGoodBro": {
-    "Description": "the voices the voices the voices",
-    "AuthorsNew": "913376473",
-    "Author": "Blazing",
-    "Rarity": "Rare",
-    "DisplayName": "you good bro?"
-  },
-  "Mystery": {
-    "Description": "hand swirlies not included",
-    "Author": "Kitstops\nmusic: TanielCoolGuy",
-    "DisplayName": "mystery",
-    "WalkSpeed": 0,
-    "Rarity": "Mythic",
-    "Sound": "Mystery",
-    "AuthorsNew": "1421791231"
-  },
-  "Dance2013": {
-    "Description": "born in the iron cafe",
-    "Author": "maplazalea",
-    "DisplayName": "2013",
-    "WalkSpeed": 5,
-    "Rarity": "Rare",
-    "Sound": "2013",
-    "AuthorsNew": "195818320"
-  },
-  "Disgraced": {
-    "Description": "true strength lies not in physical prowess, but in the fear it instills.",
-    "Author": "1SyNet\nmusic: maplazalea",
-    "DisplayName": "disgraced",
-    "Rarity": "Legendary",
-    "Sound": "Disgraced",
-    "AuthorsNew": "122367331"
-  },
-  "AprilFools_Spin": {
-    "Description": "you spin me right round",
-    "Author": "NotVeryOptimistic",
-    "DisplayName": "spin",
-    "Rarity": "Transcendental",
-    "WalkSpeed": 5,
-    "Price": 1000,
-    "Sound": "crashout (Funky Mix)",
-    "AuthorsNew": "393950751"
-  },
-  "RAHH": {
-    "Description": "RAHH",
-    "Author": "pwnroast",
-    "DisplayName": "RAHH",
-    "Rarity": "Mythic",
-    "Model": "RAHH",
-    "Sound": "RAHH",
-    "WalkSpeed": 5,
-    "AuthorsNew": "34598094"
-  },
-  "RainCheck": {
-    "Description": "rain on me",
-    "Author": "alone\nmusic: maplazalea",
-    "DisplayName": "rain check",
-    "Rarity": "Outrageous",
-    "WalkSpeed": 5,
-    "Sound": "Rain Check",
-    "AuthorsNew": "291518017"
-  },
-  "Poison": {
-    "Description": "it's drivin' me out of my mind",
-    "Author": "xXTheGamblerXx\nmusic: maplazalea",
-    "DisplayName": "poison",
-    "Rarity": "Outrageous",
-    "WalkSpeed": 5,
-    "Sound": "Poison",
-    "AuthorsNew": "146192821"
-  },
-  "bumpin": {
-    "Description": "techno terminator",
-    "Author": "Fr0stydias\nmusic: nicopatty",
-    "DisplayName": "bumpin",
-    "Rarity": "Outrageous",
-    "WalkSpeed": 5,
-    "Sound": "Bumpin",
-    "AuthorsNew": "78291203"
-  },
-  "cabbage": {
-    "Description": "am i doing it right?",
-    "Author": "CrafterRBLXGo\nmusic: maplazalea",
-    "DisplayName": "cabbage patch",
-    "Rarity": "Rare",
-    "WalkSpeed": 5,
-    "Sound": "cabbage patch",
-    "AuthorsNew": "245506607"
-  },
-  "wonderwhere": {
-    "Description": "wonder wonder wonder",
-    "Author": "eepyrilakuma\nmusic: maplazalea",
-    "DisplayName": "wonder where i've been",
-    "Rarity": "Legendary",
-    "WalkSpeed": 5,
-    "Sound": "wonder",
-    "AuthorsNew": "78291203"
-  },
-  "Penguin": {
-    "Description": "in the penguin club. straight up \"penguin it\". and by \"it\", haha, well. let's just say.   My puffles",
-    "Author": "Fr0stydias\nmusic: TanielCoolGuy",
-    "DisplayName": "penguin",
-    "Rarity": "Legendary",
-    "Sound": "Penguin",
-    "AuthorsNew": "3235422758"
-  },
-  "Dance": {
-    "Description": "/e dance :D",
-    "Rarity": "Common",
-    "WalkSpeed": 5,
-    "DisplayName": "dance"
-  },
-  "Clueless": {
-    "Rarity": "Common",
-    "Description": "huh? what? im sorry huh? say whuh?! HUH? WHAT ARE YOU SAYING",
-    "Author": "TheNoobGarry",
-    "AuthorsNew": "1723859188",
-    "DisplayName": "clueless"
-  },
-  "SweatyTryhard": {
-    "Description": "gggulp",
-    "Author": "sleeby_lamb",
-    "DisplayName": "sweaty tryhard",
-    "Function": "function: 0x9425188a434984e7 - (function)",
-    "Model": "SweatyTryhard",
-    "Rarity": "Mythic",
-    "WalkSpeed": 0,
-    "AuthorsNew": "26576224"
-  },
-  "Outlaw": {
-    "Description": "reach for the stars",
-    "Author": "alone\nmusic: maplazalea",
-    "DisplayName": "outlaw",
-    "Rarity": "Outrageous",
-    "Sound": "Outlaw",
-    "AuthorsNew": "291518017"
-  },
-  "Griddy": {
-    "Description": "chop chop",
-    "Author": "NotVeryOptimistic\nmusic: nicopatty",
-    "DisplayName": "griddy",
-    "Rarity": "Epic",
-    "WalkSpeed": 1,
-    "Sound": "Griddy",
-    "AuthorsNew": "393950751"
-  },
-  "Stride": {
-    "Description": "c'mon! let's skip together!",
-    "Author": "Infernus\nmusic: maplazalea",
-    "DisplayName": "stride",
-    "Rarity": "Mythic",
-    "WalkSpeed": 5,
-    "Sound": "Stride",
-    "AuthorsNew": "643057512"
-  },
-  "Laugh": {
-    "Description": "how misfortunate for you",
-    "Rarity": "Common",
-    "DisplayName": "laugh"
-  },
-  "JustKnow": {
-    "Description": "i jus know it",
-    "Author": "1SyNet\nmusic: jasper.creations",
-    "DisplayName": "just know",
-    "WalkSpeed": 0,
-    "AuthorsNew": "122367331",
-    "Sound": "JustKnow",
-    "Rarity": "Legendary"
-  },
-  "KeepUp": {
-    "Description": "not too fast",
-    "Author": "bopy_0\nmusic: maplazalea",
-    "DisplayName": "keep up",
-    "Rarity": "Legendary",
-    "WalkSpeed": 1,
-    "Sound": "KeepUp",
-    "AuthorsNew": "352135252"
-  },
-  "SmoothMoves": {
-    "Description": "make them swoon",
-    "Author": "bopy_0\nmusic: maplazalea",
-    "DisplayName": "smooth moves",
-    "Rarity": "Legendary",
-    "WalkSpeed": 1,
-    "Sound": "SmoothMoves",
-    "AuthorsNew": "352135252"
-  },
-  "RatDance": {
-    "Description": "how he doin' that??",
-    "Author": "dariel\nmusic: maplazalea",
-    "DisplayName": "rat dance",
-    "Rarity": "Outrageous",
-    "Sound": "Rat Dance",
-    "WalkSpeed": 5
-  },
-  "static": {
-    "Description": "woohoo yeahh i love melo!!",
-    "Author": "Stevonthy\nmusic: maplazalea",
-    "DisplayName": "static",
-    "Rarity": "Mythic",
-    "WalkSpeed": 5,
-    "Sound": "static",
-    "AuthorsNew": "254059916"
-  },
-  "EngineerGaming": {
-    "Description": "yeesh. get a load of this guy.",
-    "Author": "xXTheGamblerXx\nmusic: maplazalea",
-    "DisplayName": "engineer gaming",
-    "Rarity": "Epic",
-    "WalkSpeed": 5,
-    "Sound": "EngineerGaming",
-    "AuthorsNew": "146192821"
-  },
-  "JumpUp": {
-    "Description": "not... much... jumping.............",
-    "Author": "CrafterRBLXGo\nmusic: maplazalea",
-    "DisplayName": "jump up",
-    "Rarity": "Epic",
-    "WalkSpeed": 5,
-    "Sound": "Jump Up",
-    "AuthorsNew": "245506607"
-  },
-  "SeriousMan": {
-    "Description": "sooooo sigma",
-    "Author": "mpe0111212\nmusic: 1nicopatty",
-    "DisplayName": "serious man",
-    "WalkSpeed": 5,
-    "AuthorsNew": "1610108176",
-    "Sound": "SeriousMan",
-    "Rarity": "Epic"
-  },
-  "Crackdown": {
-    "Description": "weird.. i feel like this is supposed to sound different...",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "crackdown",
-    "Rarity": "Epic",
-    "Sound": "Crackdown",
-    "AuthorsNew": "3235422758"
-  },
-  "AprilFools_67": {
-    "Description": "NAHHHHHHH 67 BOII THATS SO TUFF BOIIII 😂😂😂",
-    "Author": "SGL_Mashikk",
-    "DisplayName": "67",
-    "Rarity": "Transcendental",
-    "WalkSpeed": 0,
-    "Price": 1000,
-    "Sound": "sixseven",
-    "AuthorsNew": "3088772064"
-  },
-  "PerpetualFever": {
-    "Rarity": "Mythic",
-    "Description": "im so dizzy please stop",
-    "AuthorsNew": "393562125",
-    "Author": "DemlightWasTaken",
-    "WalkSpeed": 5,
-    "DisplayName": "perpetual fever"
-  },
-  "Assumptions": {
-    "Description": "do you feel the same?",
-    "Author": "alone\nmusic: maplazalea",
-    "DisplayName": "assumptions",
-    "Rarity": "Legendary",
-    "WalkSpeed": 5,
-    "Sound": "Assumptions",
-    "AuthorsNew": "291518017"
-  },
-  "Boppin": {
-    "Description": "this is a bop",
-    "Author": "Fr0stydias\nmusic: jasper.creations",
-    "DisplayName": "boppin'",
-    "AuthorsNew": "3235422758",
-    "Sound": "Boppin",
-    "WalkSpeed": 5,
-    "Rarity": "Outrageous"
-  },
-  "Kickstand": {
-    "Description": "im too see-through",
-    "Author": "daivians\nmusic: maplazalea",
-    "DisplayName": "kickstand",
-    "Rarity": "Outrageous",
-    "WalkSpeed": 5,
-    "Sound": "Kickstand",
-    "AuthorsNew": "83080151"
-  },
-  "Tanging": {
-    "Description": "ay ay ay",
-    "Author": "daivians\nmusic: maplazalea",
-    "DisplayName": "tanging",
-    "Rarity": "Mythic",
-    "WalkSpeed": 5,
-    "Sound": "Tanging",
-    "AuthorsNew": "83080151"
-  },
-  "Groove": {
-    "Description": "keep it movin' and groovin'.",
-    "Author": "Fr0stydias",
-    "DisplayName": "groove",
-    "AuthorsNew": "3235422758",
-    "Sound": "Groove",
-    "WalkSpeed": 5,
-    "Rarity": "Epic"
-  },
-  "BeatIt": {
-    "Description": "just!",
-    "Author": "daivians\nmusic: maplazalea",
-    "DisplayName": "beat it",
-    "Rarity": "Outrageous",
-    "WalkSpeed": 5,
-    "Sound": "Beat It",
-    "AuthorsNew": "83080151"
-  },
-  "FunMusic": {
-    "Description": "im too see-through",
-    "Author": "Sleeby_Lamb\nmusic: maplazalea",
-    "DisplayName": "fun music",
-    "Rarity": "TBA",
-    "WalkSpeed": 5,
-    "Sound": "Assumptions",
-    "AuthorsNew": "26576224"
-  },
-  "Thriller": {
-    "Description": "cause it's the... WHAT?!",
-    "Author": "Fr0stydias\nmusic: TanielCoolGuy",
-    "DisplayName": "thrilling",
-    "WalkSpeed": 0,
-    "Rarity": "Mythic",
-    "Sound": "Thriller",
-    "AuthorsNew": "3235422758"
-  },
-  "Cheer": {
-    "Description": "victory screech!!!",
-    "Rarity": "Common",
-    "DisplayName": "cheer"
-  },
-  "Bhop": {
-    "Description": "admin he doing it sideways",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "bhop",
-    "WalkSpeed": 32,
-    "Model": "Bhop",
-    "Rarity": "Outrageous",
-    "Sound": "Bhop",
-    "AuthorsNew": "3235422758"
-  },
-  "BackOn": {
-    "Description": "hi ors :D",
-    "Author": "DemlightWasTaken\nmusic: maplazalea",
-    "DisplayName": "back on",
-    "WalkSpeed": 0,
-    "Rarity": "Outrageous",
-    "Sound": "BackOn",
-    "AuthorsNew": "393562125"
-  },
-  "AlreadyDead": {
-    "Description": "sure glad this meme is already dead!",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "already dead",
-    "WalkSpeed": 0,
-    "Rarity": "Legendary",
-    "Sound": "AlreadyDead",
-    "AuthorsNew": "3235422758"
-  },
-  "Pooled": {
-    "Description": "just another player in your game",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "pooled",
-    "WalkSpeed": 0,
-    "Rarity": "Outrageous",
-    "Sound": "Pooled",
-    "AuthorsNew": "3235422758"
-  },
-  "Eggrolled": {
-    "Description": "it come with it (has 2 animations!)",
-    "Author": "ninjacoola12",
-    "DisplayName": "eggrolled",
-    "Rarity": "Mythic",
-    "Sound": "Eggrolled\nmusic: jasper.creations",
-    "AuthorsNew": "30163936"
-  },
-  "Pretending": {
-    "Description": "im just tryna get my paper straight",
-    "Author": "Fr0stydias\nmusic: 1nicopatty",
-    "DisplayName": "pretending",
-    "WalkSpeed": 5,
-    "Rarity": "Rare",
-    "Sound": "Pretending",
-    "AuthorsNew": "3235422758"
-  },
-  "InternetAngel": {
-    "Description": "needy runner overload!",
-    "Author": "alone\nmusic: maplazalea",
-    "DisplayName": "internet angel",
-    "WalkSpeed": 0,
-    "Rarity": "Outrageous",
-    "Sound": "InternetAngel",
-    "AuthorsNew": "291518017"
-  },
-  "ThugItOut": {
-    "Description": "you gotta loosen up those motor6ds",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "thug it out",
-    "WalkSpeed": 0,
-    "Rarity": "Mythic",
-    "Sound": "ThugItOut",
-    "AuthorsNew": "3235422758"
-  },
-  "PartyCrasher": {
-    "Description": "round ended 2 hours ago and they're still here",
-    "Author": "SComics\nmusic: jasper.creations",
-    "DisplayName": "party crasher",
-    "WalkSpeed": 0,
-    "AuthorsNew": "76144759",
-    "Sound": "PartyCrasher",
-    "Rarity": "Mythic"
-  },
-  "Schadenfredue": {
-    "Description": "noun | pleasure derived by someone from another person's misfortune.",
-    "Author": "Fr0stydias",
-    "DisplayName": "schadenfredue",
-    "Sound": "Schadenfredue",
-    "AuthorsNew": "3235422758",
-    "WalkSpeed": 0,
-    "Rarity": "Epic"
-  },
-  "Hugo": {
-    "Description": "i dont want you, i want money",
-    "Author": "alone\nmusic: jasper.creations",
-    "DisplayName": "hugo",
-    "WalkSpeed": 5,
-    "Rarity": "Outrageous",
-    "Sound": "Hugo",
-    "AuthorsNew": "291518017"
-  },
-  "Sleep": {
-    "Description": "honk shewa",
-    "Author": "TheNoobGarry",
-    "DisplayName": "sleep",
-    "ViewportOffset": "1.5, 1, -1.5 - (Vector3)",
-    "Model": "sleepyahhh",
-    "AuthorsNew": "1723859188",
-    "Rarity": "Epic"
-  },
-  "BuddyWasSick": {
-    "Description": "small gentleman was ill, completely thefted his assets",
-    "Author": "1SyNet",
-    "DisplayName": "buddy",
-    "AuthorsNew": "122367331",
-    "Sound": "BuddyWasSick\nmusic: jasper.creations",
-    "Rarity": "Mythic"
-  },
-  "Popipo": {
-    "Description": "EEEEEEEEE!!!!!!!",
-    "Author": "TheNoobGarry\nmusic: maplazalea",
-    "DisplayName": "popipo",
-    "AuthorsNew": "1723859188",
-    "Sound": "Popipo",
-    "Rarity": "Outrageous"
-  },
-  "Smug": {
-    "Description": "dancing 'till the break of dawn",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "smug",
-    "Rarity": "Mythic",
-    "Sound": "Smug",
-    "AuthorsNew": "3235422758"
-  },
-  "Sit": {
-    "Description": "just gonna sit here for a while.",
-    "Rarity": "Uncommon",
-    "WalkSpeed": 0,
-    "DisplayName": "sit"
-  },
-  "Overpowering": {
-    "Description": "AAAAAAAAAAAAAAA",
-    "Author": "brownbros616",
-    "DisplayName": "overpowering",
-    "Model": "Powering",
-    "AuthorsNew": "1734875624",
-    "WalkSpeed": 12,
-    "Rarity": "Outrageous"
-  },
-  "metroman": {
-    "Description": "i'm finally free to get in touch with my true power... tagging",
-    "Author": "CrafterRBLXGo\nmusic: maplazalea",
-    "DisplayName": "metro man",
-    "Rarity": "Epic",
-    "WalkSpeed": 5,
-    "Sound": "metro man",
-    "AuthorsNew": "245506607"
-  },
-  "Brat": {
-    "Description": "legacy is undebated",
-    "Author": "SComics\nmusic: jasper.creations",
-    "DisplayName": "brat",
-    "WalkSpeed": 0,
-    "Rarity": "Epic",
-    "Sound": "Brat",
-    "AuthorsNew": "76144759"
-  },
-  "Bumblebee": {
-    "Description": "i know what u want from me :D",
-    "Author": "Kitstops\nmusic: TanielCoolGuy",
-    "DisplayName": "bumblebee",
-    "WalkSpeed": 5,
-    "Rarity": "Legendary",
-    "Sound": "Bumblebee",
-    "AuthorsNew": "1421791231"
-  },
-  "Wave": {
-    "Description": "hi!!! hello!!!!!",
-    "Price": 0,
-    "Rarity": "Common",
-    "DisplayName": "wave"
-  },
-  "Flair": {
-    "Description": "i'm too fast!",
-    "Author": "Fr0stydias\nmusic: maplazalea",
-    "DisplayName": "flair",
-    "WalkSpeed": 0,
-    "Rarity": "Mythic",
-    "Sound": "Flair",
-    "AuthorsNew": "3235422758"
-  },
-  "MetTheQuota": {
-    "Description": "don't disappoint the company.",
-    "Author": "Fr0stydias\nmusic: uglyburger0",
-    "DisplayName": "met the quota",
-    "AuthorsNew": "3235422758",
-    "Sound": "MetTheQuota",
-    "WalkSpeed": 5,
-    "Rarity": "Legendary"
-  },
-  "DreamDiary": {
-    "Description": "dream dream, her dream is still going on (has 3 animations!)",
-    "Author": "sleeby_lamb\nmusic: maplazalea",
-    "DisplayName": "dream diary",
-    "Rarity": "Mythic",
-    "Sound": "DreamDiary",
-    "AuthorsNew": "26576224"
-  },
-  "Meditate": {
-    "Rarity": "Common",
-    "Description": "pondering",
-    "AuthorsNew": "1723859188",
-    "Author": "TheNoobGarry",
-    "WalkSpeed": 1,
-    "DisplayName": "meditate"
-  },
-  "ArmBrush": {
-    "AuthorsNew": "26576224",
-    "Description": "lightwork no reaction",
-    "Rarity": "Rare",
-    "Author": "Sleeby_Lamb",
-    "WalkSpeed": 0,
-    "DisplayName": "arm brush"
-  },
-  "SeeUAgain": {
-    "Description": "can you make it last forever?",
-    "Author": "Fr0stydias\nmusic: TanielCoolGuy",
-    "DisplayName": "see u again",
-    "WalkSpeed": 5,
-    "AuthorsNew": "3235422758",
-    "Sound": "SeeUAgain",
-    "Rarity": "Mythic"
-  }
+  "Data": {
+    "Adoring": {
+      "Author": "Blazing",
+      "AuthorsNew": "913376473",
+      "Description": "dont stare for too long",
+      "DisplayName": "adoring",
+      "Order": 9,
+      "Rarity": "Rare"
+    },
+    "AlreadyDead": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "sure glad this meme is already dead!",
+      "DisplayName": "already dead",
+      "Order": 63,
+      "Rarity": "Legendary",
+      "Sound": "AlreadyDead",
+      "WalkSpeed": 0
+    },
+    "AprilFools_67": {
+      "Author": "SGL_Mashikk",
+      "AuthorsNew": "3088772064",
+      "Description": "NAHHHHHHH 67 BOII THATS SO TUFF BOIIII 😂😂😂",
+      "DisplayName": "67",
+      "Order": 102,
+      "Price": 1000,
+      "Rarity": "Transcendental",
+      "Sound": "sixseven",
+      "WalkSpeed": 0
+    },
+    "AprilFools_Spin": {
+      "Author": "NotVeryOptimistic",
+      "AuthorsNew": "393950751",
+      "Description": "you spin me right round",
+      "DisplayName": "spin",
+      "Order": 101,
+      "Price": 1000,
+      "Rarity": "Transcendental",
+      "Sound": "crashout (Funky Mix)",
+      "WalkSpeed": 5
+    },
+    "ArmBrush": {
+      "Author": "Sleeby_Lamb",
+      "AuthorsNew": "26576224",
+      "Description": "lightwork no reaction",
+      "DisplayName": "arm brush",
+      "Order": 28,
+      "Rarity": "Rare",
+      "WalkSpeed": 0
+    },
+    "ArmKicker": {
+      "Author": "mypic1",
+      "AuthorsNew": "65982506",
+      "Description": "laa lalalaaaa",
+      "DisplayName": "arm kicker",
+      "ForceSpeed": 1.5,
+      "Order": 7,
+      "Rarity": "Rare",
+      "Sound": "ArmKicker",
+      "WalkSpeed": 5
+    },
+    "Assumptions": {
+      "Author": "alone\nmusic: maplazalea",
+      "AuthorsNew": "291518017",
+      "Description": "do you feel the same?",
+      "DisplayName": "assumptions",
+      "Order": 71,
+      "Rarity": "Legendary",
+      "Sound": "Assumptions",
+      "WalkSpeed": 5
+    },
+    "BackOn": {
+      "Author": "DemlightWasTaken\nmusic: maplazalea",
+      "AuthorsNew": "393562125",
+      "Description": "hi ors :D",
+      "DisplayName": "back on",
+      "Order": 64,
+      "Rarity": "Outrageous",
+      "Sound": "BackOn",
+      "WalkSpeed": 0
+    },
+    "BeachBall": {
+      "Author": "Fr0stydias",
+      "AuthorsNew": "26576224",
+      "Description": "ballin",
+      "DisplayName": "Beach ball",
+      "Exclude": true,
+      "Function": "(function)",
+      "Model": "BeachBall",
+      "Order": 103,
+      "Rarity": "SummerBundle",
+      "WalkSpeed": 0
+    },
+    "BeatIt": {
+      "Author": "daivians\nmusic: maplazalea",
+      "AuthorsNew": "83080151",
+      "Description": "just!",
+      "DisplayName": "beat it",
+      "Order": 73,
+      "Rarity": "Outrageous",
+      "Sound": "Beat It",
+      "WalkSpeed": 5
+    },
+    "Bhop": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "admin he doing it sideways",
+      "DisplayName": "bhop",
+      "Model": "Bhop",
+      "Order": 65,
+      "Rarity": "Outrageous",
+      "Sound": "Bhop",
+      "WalkSpeed": 32
+    },
+    "Boppin": {
+      "Author": "Fr0stydias\nmusic: jasper.creations",
+      "AuthorsNew": "3235422758",
+      "Description": "this is a bop",
+      "DisplayName": "boppin'",
+      "Order": 24,
+      "Rarity": "Outrageous",
+      "Sound": "Boppin",
+      "WalkSpeed": 5
+    },
+    "BostonBreakdance": {
+      "Author": "Fr0stydias",
+      "AuthorsNew": "3235422758",
+      "Description": "break it down boston style",
+      "DisplayName": "boston breakdance",
+      "Order": 25,
+      "Rarity": "Epic",
+      "WalkSpeed": 0
+    },
+    "Brat": {
+      "Author": "SComics\nmusic: jasper.creations",
+      "AuthorsNew": "76144759",
+      "Description": "legacy is undebated",
+      "DisplayName": "brat",
+      "Order": 41,
+      "Rarity": "Epic",
+      "Sound": "Brat",
+      "WalkSpeed": 0
+    },
+    "BuddyWasSick": {
+      "Author": "1SyNet",
+      "AuthorsNew": "122367331",
+      "Description": "small gentleman was ill, completely thefted his assets",
+      "DisplayName": "buddy",
+      "Order": 52,
+      "Rarity": "Mythic",
+      "Sound": "BuddyWasSick\nmusic: jasper.creations"
+    },
+    "Bumblebee": {
+      "Author": "Kitstops\nmusic: TanielCoolGuy",
+      "AuthorsNew": "1421791231",
+      "Description": "i know what u want from me :D",
+      "DisplayName": "bumblebee",
+      "Order": 37,
+      "Rarity": "Legendary",
+      "Sound": "Bumblebee",
+      "WalkSpeed": 5
+    },
+    "CaliforniaGurls": {
+      "Author": "Fr0stydias\nmusic: jasper.creations",
+      "AuthorsNew": "3235422758",
+      "Description": "we're unforgettable",
+      "DisplayName": "california",
+      "Order": 22,
+      "Rarity": "Legendary",
+      "Sound": "Cali",
+      "WalkSpeed": 5
+    },
+    "Caramelldansen": {
+      "Author": "pwnroast\nmusic: maplazalea",
+      "Authors": "34598094",
+      "Description": "pronounced care-ah-mel",
+      "DisplayName": "caramel",
+      "Order": 60,
+      "Rarity": "Outrageous",
+      "Sound": "Caramelldansen",
+      "WalkSpeed": 0
+    },
+    "Cheer": {
+      "Description": "victory screech!!!",
+      "DisplayName": "cheer",
+      "Order": 4,
+      "Rarity": "Common"
+    },
+    "Clueless": {
+      "Author": "TheNoobGarry",
+      "AuthorsNew": "1723859188",
+      "Description": "huh? what? im sorry huh? say whuh?! HUH? WHAT ARE YOU SAYING",
+      "DisplayName": "clueless",
+      "Order": 83,
+      "Rarity": "Common"
+    },
+    "CoinFlip": {
+      "Author": "wreckitrabbit",
+      "AuthorsNew": "93827400",
+      "Description": "feelin' lucky?",
+      "DisplayName": "coin flip",
+      "Model": "CoinFlip",
+      "Order": 33,
+      "Rarity": "Uncommon",
+      "WalkSpeed": 0
+    },
+    "Completion": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "i've seen this somewhere before...",
+      "DisplayName": "completion",
+      "Order": 91,
+      "Rarity": "Mythic",
+      "Sound": "Completion",
+      "WalkSpeed": 5
+    },
+    "Crackdown": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "weird.. i feel like this is supposed to sound different...",
+      "DisplayName": "crackdown",
+      "Order": 79,
+      "Rarity": "Epic",
+      "Sound": "Crackdown"
+    },
+    "Dance": {
+      "Description": "/e dance :D",
+      "DisplayName": "dance",
+      "Order": 15,
+      "Rarity": "Common",
+      "WalkSpeed": 5
+    },
+    "Dance2013": {
+      "Author": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Description": "born in the iron cafe",
+      "DisplayName": "2013",
+      "Order": 34,
+      "Rarity": "Rare",
+      "Sound": "2013",
+      "WalkSpeed": 5
+    },
+    "Disgraced": {
+      "Author": "1SyNet\nmusic: maplazalea",
+      "AuthorsNew": "122367331",
+      "Description": "true strength lies not in physical prowess, but in the fear it instills.",
+      "DisplayName": "disgraced",
+      "Order": 78,
+      "Rarity": "Legendary",
+      "Sound": "Disgraced"
+    },
+    "DragonPose": {
+      "Author": "brownbros616",
+      "AuthorsNew": "1734875624",
+      "Description": "prepare yourself",
+      "DisplayName": "dragon pose",
+      "Order": 56,
+      "Rarity": "Uncommon"
+    },
+    "DreamDiary": {
+      "Author": "sleeby_lamb\nmusic: maplazalea",
+      "AuthorsNew": "26576224",
+      "Description": "dream dream, her dream is still going on (has 3 animations!)",
+      "DisplayName": "dream diary",
+      "Order": 47,
+      "Rarity": "Mythic",
+      "Sound": "DreamDiary"
+    },
+    "Eggrolled": {
+      "Author": "ninjacoola12",
+      "AuthorsNew": "30163936",
+      "Description": "it come with it (has 2 animations!)",
+      "DisplayName": "eggrolled",
+      "Order": 38,
+      "Rarity": "Mythic",
+      "Sound": "Eggrolled\nmusic: jasper.creations"
+    },
+    "EngineerGaming": {
+      "Author": "xXTheGamblerXx\nmusic: maplazalea",
+      "AuthorsNew": "146192821",
+      "Description": "yeesh. get a load of this guy.",
+      "DisplayName": "engineer gaming",
+      "Order": 82,
+      "Rarity": "Epic",
+      "Sound": "EngineerGaming",
+      "WalkSpeed": 5
+    },
+    "Facepalm": {
+      "Description": "smh.",
+      "DisplayName": "facepalm",
+      "Order": 5,
+      "Rarity": "Common"
+    },
+    "Flair": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "i'm too fast!",
+      "DisplayName": "flair",
+      "Order": 61,
+      "Rarity": "Mythic",
+      "Sound": "Flair",
+      "WalkSpeed": 0
+    },
+    "FriedDogs": {
+      "Author": "geocolada\nmusic: maplazalea",
+      "AuthorsNew": "1448365173",
+      "Description": "these skeletons are now alive",
+      "DisplayName": "fried dogs",
+      "Order": 77,
+      "Rarity": "Epic",
+      "Sound": "FriedDogs",
+      "WalkSpeed": 5
+    },
+    "FunMusic": {
+      "Author": "Sleeby_Lamb\nmusic: maplazalea",
+      "AuthorsNew": "26576224",
+      "Description": "im too see-through",
+      "DisplayName": "fun music",
+      "Order": 76,
+      "Rarity": "TBA",
+      "Sound": "Assumptions",
+      "WalkSpeed": 5
+    },
+    "Gangnam": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "style. Oh yeah",
+      "DisplayName": "gangnam",
+      "Order": 67,
+      "Rarity": "Outrageous",
+      "Sound": "Gangnam",
+      "WalkSpeed": 10
+    },
+    "GoKart": {
+      "Author": "NicolaiXeno & ck7608",
+      "AuthorsNew": [
+        "206198490",
+        "678190017"
+      ],
+      "Booleans": {
+        "DisableTagging": true,
+        "EnableDriving": true,
+        "MuteFootsteps": true
+      },
+      "Description": "beep beep vroom vroom",
+      "DisplayName": "go-kart",
+      "Function": "(function)",
+      "JumpPower": 28,
+      "Model": "GoKart",
+      "Order": 110,
+      "Rarity": "Outrageous",
+      "Sound": "GoKartEngine",
+      "TagSound": "GoKartHonk",
+      "Values": {
+        "MaxSpeed": 32
+      }
+    },
+    "Griddy": {
+      "Author": "NotVeryOptimistic\nmusic: nicopatty",
+      "AuthorsNew": "393950751",
+      "Description": "chop chop",
+      "DisplayName": "griddy",
+      "Order": 90,
+      "Rarity": "Epic",
+      "Sound": "Griddy",
+      "WalkSpeed": 1
+    },
+    "Groove": {
+      "Author": "Fr0stydias",
+      "AuthorsNew": "3235422758",
+      "Description": "keep it movin' and groovin'.",
+      "DisplayName": "groove",
+      "Order": 14,
+      "Rarity": "Epic",
+      "Sound": "Groove",
+      "WalkSpeed": 5
+    },
+    "Headlock": {
+      "Author": "Fr0stydias\nmusic: 1nicopatty",
+      "AuthorsNew": "3235422758",
+      "Description": "don't choke",
+      "DisplayName": "headlock",
+      "Order": 19,
+      "Rarity": "Outrageous",
+      "Sound": "Headlock",
+      "WalkSpeed": 5
+    },
+    "Honored": {
+      "Author": "demlightt\nmusic: maplazalea",
+      "AuthorsNew": "393562125",
+      "Description": "for i alone, am the honored one.",
+      "DisplayName": "honored",
+      "Order": 68,
+      "Rarity": "Mythic",
+      "Sound": "Honored",
+      "WalkSpeed": 0
+    },
+    "Hugo": {
+      "Author": "alone\nmusic: jasper.creations",
+      "AuthorsNew": "291518017",
+      "Description": "i dont want you, i want money",
+      "DisplayName": "hugo",
+      "Order": 45,
+      "Rarity": "Outrageous",
+      "Sound": "Hugo",
+      "WalkSpeed": 5
+    },
+    "InternetAngel": {
+      "Author": "alone\nmusic: maplazalea",
+      "AuthorsNew": "291518017",
+      "Description": "needy runner overload!",
+      "DisplayName": "internet angel",
+      "Order": 59,
+      "Rarity": "Outrageous",
+      "Sound": "InternetAngel",
+      "WalkSpeed": 0
+    },
+    "JumpUp": {
+      "Author": "CrafterRBLXGo\nmusic: maplazalea",
+      "AuthorsNew": "245506607",
+      "Description": "not... much... jumping.............",
+      "DisplayName": "jump up",
+      "Order": 81,
+      "Rarity": "Epic",
+      "Sound": "Jump Up",
+      "WalkSpeed": 5
+    },
+    "JustKnow": {
+      "Author": "1SyNet\nmusic: jasper.creations",
+      "AuthorsNew": "122367331",
+      "Description": "i jus know it",
+      "DisplayName": "just know",
+      "Order": 29,
+      "Rarity": "Legendary",
+      "Sound": "JustKnow",
+      "WalkSpeed": 0
+    },
+    "JustWannaRock": {
+      "Author": "Fr0stydias\nmusic: jasper.creations",
+      "AuthorsNew": "3235422758",
+      "Description": "hi badhabits",
+      "DisplayName": "just wanna rock",
+      "Order": 16,
+      "Rarity": "Outrageous",
+      "Sound": "JustWannaRock",
+      "WalkSpeed": 5
+    },
+    "KeepUp": {
+      "Author": "bopy_0\nmusic: maplazalea",
+      "AuthorsNew": "352135252",
+      "Description": "not too fast",
+      "DisplayName": "keep up",
+      "Order": 87,
+      "Rarity": "Legendary",
+      "Sound": "KeepUp",
+      "WalkSpeed": 1
+    },
+    "Kickstand": {
+      "Author": "daivians\nmusic: maplazalea",
+      "AuthorsNew": "83080151",
+      "Description": "im too see-through",
+      "DisplayName": "kickstand",
+      "Order": 75,
+      "Rarity": "Outrageous",
+      "Sound": "Kickstand",
+      "WalkSpeed": 5
+    },
+    "Laugh": {
+      "Description": "how misfortunate for you",
+      "DisplayName": "laugh",
+      "Order": 3,
+      "Rarity": "Common"
+    },
+    "Manrobics": {
+      "Author": "Fr0stydias\nmusic: jasper.creations",
+      "AuthorsNew": "3235422758",
+      "Description": "get your muscles working!",
+      "DisplayName": "manrobics",
+      "Order": 26,
+      "Rarity": "Epic",
+      "Sound": "Manrobics",
+      "WalkSpeed": 5
+    },
+    "Meditate": {
+      "Author": "TheNoobGarry",
+      "AuthorsNew": "1723859188",
+      "Description": "pondering",
+      "DisplayName": "meditate",
+      "Order": 88,
+      "Rarity": "Common",
+      "WalkSpeed": 1
+    },
+    "Mesmerizer": {
+      "Author": "CrafterRBLXGo\nmusic: maplazalea",
+      "AuthorsNew": "245506607",
+      "Description": "so... mesmerizing... Its 2 AM",
+      "DisplayName": "mesmerizer",
+      "Order": 80,
+      "Rarity": "Mythic",
+      "Sound": "Mesmerizer",
+      "WalkSpeed": 5
+    },
+    "MetTheQuota": {
+      "Author": "Fr0stydias\nmusic: uglyburger0",
+      "AuthorsNew": "3235422758",
+      "Description": "don't disappoint the company.",
+      "DisplayName": "met the quota",
+      "Order": 13,
+      "Rarity": "Legendary",
+      "Sound": "MetTheQuota",
+      "WalkSpeed": 5
+    },
+    "MonumentalVictory": {
+      "Author": "ryalbern",
+      "AuthorsNew": "3566181246",
+      "Description": "you're too slow!",
+      "DisplayName": "monumental victory",
+      "Order": 10,
+      "Rarity": "Rare"
+    },
+    "Moonwalk": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "maybe i AM the one",
+      "DisplayName": "moonwalk",
+      "Order": 50,
+      "Rarity": "Outrageous",
+      "Sound": "Moonwalk",
+      "WalkSpeed": 10
+    },
+    "Mystery": {
+      "Author": "Kitstops\nmusic: TanielCoolGuy",
+      "AuthorsNew": "1421791231",
+      "Description": "hand swirlies not included",
+      "DisplayName": "mystery",
+      "Order": 44,
+      "Rarity": "Mythic",
+      "Sound": "Mystery",
+      "WalkSpeed": 0
+    },
+    "Newgens": {
+      "Author": "Sleeby_Lamb",
+      "AuthorsNew": "26576224",
+      "Description": "these newgens man...",
+      "DisplayName": "Walk",
+      "Order": 85,
+      "Price": 4125,
+      "Rarity": "Transcendental",
+      "WalkSpeed": 6
+    },
+    "Notepad": {
+      "Author": "sleeby_lamb",
+      "AuthorsNew": "26576224",
+      "Description": "win+r notepad",
+      "DisplayName": "notepad",
+      "Model": "Notepad",
+      "Order": 57,
+      "Rarity": "Legendary"
+    },
+    "Outlaw": {
+      "Author": "alone\nmusic: maplazalea",
+      "AuthorsNew": "291518017",
+      "Description": "reach for the stars",
+      "DisplayName": "outlaw",
+      "Order": 46,
+      "Rarity": "Outrageous",
+      "Sound": "Outlaw"
+    },
+    "Overpowering": {
+      "Author": "brownbros616",
+      "AuthorsNew": "1734875624",
+      "Description": "AAAAAAAAAAAAAAA",
+      "DisplayName": "overpowering",
+      "Model": "Powering",
+      "Order": 32,
+      "Rarity": "Outrageous",
+      "WalkSpeed": 12
+    },
+    "PBJ": {
+      "Author": "Fr0stydias/geocolada",
+      "AuthorsNew": "3235422758",
+      "Description": "you'll never guess what time it is",
+      "DisplayName": "pbj time",
+      "Order": 54,
+      "Rarity": "Outrageous",
+      "Sound": "PBJ",
+      "WalkSpeed": 0
+    },
+    "PartyCrasher": {
+      "Author": "SComics\nmusic: jasper.creations",
+      "AuthorsNew": "76144759",
+      "Description": "round ended 2 hours ago and they're still here",
+      "DisplayName": "party crasher",
+      "Order": 30,
+      "Rarity": "Mythic",
+      "Sound": "PartyCrasher",
+      "WalkSpeed": 0
+    },
+    "Penguin": {
+      "Author": "Fr0stydias\nmusic: TanielCoolGuy",
+      "AuthorsNew": "3235422758",
+      "Description": "in the penguin club. straight up \"penguin it\". and by \"it\", haha, well. let's just say.   My puffles",
+      "DisplayName": "penguin",
+      "Order": 48,
+      "Rarity": "Legendary",
+      "Sound": "Penguin"
+    },
+    "PerpetualFever": {
+      "Author": "DemlightWasTaken",
+      "AuthorsNew": "393562125",
+      "Description": "im so dizzy please stop",
+      "DisplayName": "perpetual fever",
+      "Order": 39,
+      "Rarity": "Mythic",
+      "WalkSpeed": 5
+    },
+    "Pikuniku": {
+      "Author": "geocolada\nmusic: jasper.creations",
+      "AuthorsNew": "1448365173",
+      "Description": "ooo kill 'em",
+      "DisplayName": "pikuniku",
+      "Order": 31,
+      "Rarity": "Legendary",
+      "Sound": "PikuNiku",
+      "WalkSpeed": 0
+    },
+    "Point": {
+      "Description": "You",
+      "DisplayName": "point",
+      "Order": 2,
+      "Rarity": "Common"
+    },
+    "Poison": {
+      "Author": "xXTheGamblerXx\nmusic: maplazalea",
+      "AuthorsNew": "146192821",
+      "Description": "it's drivin' me out of my mind",
+      "DisplayName": "poison",
+      "Order": 92,
+      "Rarity": "Outrageous",
+      "Sound": "Poison",
+      "WalkSpeed": 5
+    },
+    "Pooled": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "just another player in your game",
+      "DisplayName": "pooled",
+      "Order": 62,
+      "Rarity": "Outrageous",
+      "Sound": "Pooled",
+      "WalkSpeed": 0
+    },
+    "Popipo": {
+      "Author": "TheNoobGarry\nmusic: maplazalea",
+      "AuthorsNew": "1723859188",
+      "Description": "EEEEEEEEE!!!!!!!",
+      "DisplayName": "popipo",
+      "Order": 51,
+      "Rarity": "Outrageous",
+      "Sound": "Popipo"
+    },
+    "Pretending": {
+      "Author": "Fr0stydias\nmusic: 1nicopatty",
+      "AuthorsNew": "3235422758",
+      "Description": "im just tryna get my paper straight",
+      "DisplayName": "pretending",
+      "Order": 35,
+      "Rarity": "Rare",
+      "Sound": "Pretending",
+      "WalkSpeed": 5
+    },
+    "Pushups": {
+      "Author": "Sleeby_Lamb",
+      "AuthorsNew": "26576224",
+      "Description": "drop and give me 30",
+      "DisplayName": "pushups",
+      "Exclude": true,
+      "Order": 27,
+      "Rarity": "Rare",
+      "WalkSpeed": 0
+    },
+    "RAHH": {
+      "Author": "pwnroast",
+      "AuthorsNew": "34598094",
+      "Description": "RAHH",
+      "DisplayName": "RAHH",
+      "Model": "RAHH",
+      "Order": 100,
+      "Rarity": "Mythic",
+      "Sound": "RAHH",
+      "WalkSpeed": 5
+    },
+    "RainCheck": {
+      "Author": "alone\nmusic: maplazalea",
+      "AuthorsNew": "291518017",
+      "Description": "rain on me",
+      "DisplayName": "rain check",
+      "Order": 72,
+      "Rarity": "Outrageous",
+      "Sound": "Rain Check",
+      "WalkSpeed": 5
+    },
+    "RatDance": {
+      "Author": "dariel\nmusic: maplazalea",
+      "Description": "how he doin' that??",
+      "DisplayName": "rat dance",
+      "Order": 84,
+      "Rarity": "Outrageous",
+      "Sound": "Rat Dance",
+      "WalkSpeed": 5
+    },
+    "ReverentialBow": {
+      "Author": "TheNoobGarry",
+      "AuthorsNew": "1723859188",
+      "Description": "m'lady",
+      "DisplayName": "reverential bow",
+      "Order": 40,
+      "Rarity": "Epic",
+      "WalkSpeed": 0
+    },
+    "Schadenfredue": {
+      "Author": "Fr0stydias",
+      "AuthorsNew": "3235422758",
+      "Description": "noun | pleasure derived by someone from another person's misfortune.",
+      "DisplayName": "schadenfredue",
+      "Order": 23,
+      "Rarity": "Epic",
+      "Sound": "Schadenfredue",
+      "WalkSpeed": 0
+    },
+    "SeeUAgain": {
+      "Author": "Fr0stydias\nmusic: TanielCoolGuy",
+      "AuthorsNew": "3235422758",
+      "Description": "can you make it last forever?",
+      "DisplayName": "see u again",
+      "Order": 17,
+      "Rarity": "Mythic",
+      "Sound": "SeeUAgain",
+      "WalkSpeed": 5
+    },
+    "SeriousMan": {
+      "Author": "mpe0111212\nmusic: 1nicopatty",
+      "AuthorsNew": "1610108176",
+      "Description": "sooooo sigma",
+      "DisplayName": "serious man",
+      "Order": 21,
+      "Rarity": "Epic",
+      "Sound": "SeriousMan",
+      "WalkSpeed": 5
+    },
+    "Shy": {
+      "Author": "Mechanical_Isopod",
+      "AuthorsNew": "3987172466",
+      "Description": "im blushing rn",
+      "DisplayName": "shy",
+      "Order": 42,
+      "Rarity": "Mythic",
+      "WalkSpeed": 0
+    },
+    "Sit": {
+      "Description": "just gonna sit here for a while.",
+      "DisplayName": "sit",
+      "Order": 6,
+      "Rarity": "Uncommon",
+      "WalkSpeed": 0
+    },
+    "Sleep": {
+      "Author": "TheNoobGarry",
+      "AuthorsNew": "1723859188",
+      "Description": "honk shewa",
+      "DisplayName": "sleep",
+      "Model": "sleepyahhh",
+      "Order": 53,
+      "Rarity": "Epic",
+      "ViewportOffset": "1.5, 1, -1.5 - (Vector3)"
+    },
+    "SmoothMoves": {
+      "Author": "bopy_0\nmusic: maplazalea",
+      "AuthorsNew": "352135252",
+      "Description": "make them swoon",
+      "DisplayName": "smooth moves",
+      "Order": 86,
+      "Rarity": "Legendary",
+      "Sound": "SmoothMoves",
+      "WalkSpeed": 1
+    },
+    "Smug": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "dancing 'till the break of dawn",
+      "DisplayName": "smug",
+      "Order": 49,
+      "Rarity": "Mythic",
+      "Sound": "Smug"
+    },
+    "SpongeShuffle": {
+      "Author": "mypic1",
+      "AuthorsNew": "65982506",
+      "Description": "try not to trip",
+      "DisplayName": "sponge shuffle",
+      "Order": 11,
+      "Rarity": "Epic",
+      "WalkSpeed": 5
+    },
+    "Starpower": {
+      "Author": "mypic1\nmusic: TanielCoolGuy",
+      "AuthorsNew": "65982506",
+      "Description": "100% original emote",
+      "DisplayName": "star power",
+      "Order": 36,
+      "Rarity": "Mythic",
+      "Sound": "StarPower",
+      "WalkSpeed": 5
+    },
+    "Stretch": {
+      "Author": "brobrothersforever",
+      "AuthorsNew": "70095384",
+      "Description": "you gotta loosen up those motor6ds",
+      "DisplayName": "stretch",
+      "Order": 55,
+      "Rarity": "Uncommon",
+      "WalkSpeed": 0
+    },
+    "Stride": {
+      "Author": "Infernus\nmusic: maplazalea",
+      "AuthorsNew": "643057512",
+      "Description": "c'mon! let's skip together!",
+      "DisplayName": "stride",
+      "Order": 89,
+      "Rarity": "Mythic",
+      "Sound": "Stride",
+      "WalkSpeed": 5
+    },
+    "Sturdy": {
+      "Author": "Fr0stydias\nmusic: jasper.creations",
+      "AuthorsNew": "3235422758",
+      "Description": "get sturdy wit it",
+      "DisplayName": "sturdy",
+      "Order": 18,
+      "Rarity": "Outrageous",
+      "Sound": "Sturdy",
+      "WalkSpeed": 5
+    },
+    "SuperStar": {
+      "Author": "Brownbros616",
+      "AuthorsNew": "1734875624",
+      "Description": "go, team, go!",
+      "DisplayName": "super star",
+      "Order": 12,
+      "Rarity": "Epic"
+    },
+    "SweatyTryhard": {
+      "Author": "sleeby_lamb",
+      "AuthorsNew": "26576224",
+      "Description": "gggulp",
+      "DisplayName": "sweaty tryhard",
+      "Function": "(function)",
+      "Model": "SweatyTryhard",
+      "Order": 43,
+      "PreviewFunction": true,
+      "Rarity": "Mythic",
+      "WalkSpeed": 0
+    },
+    "TahRahRah": {
+      "Author": "daivians",
+      "AuthorsNew": "83080151",
+      "Description": "...or those women!",
+      "DisplayName": "tah rah rah",
+      "Order": 69,
+      "Rarity": "Outrageous",
+      "Sound": "TahRahRah",
+      "WalkSpeed": 5
+    },
+    "Tanging": {
+      "Author": "daivians\nmusic: maplazalea",
+      "AuthorsNew": "83080151",
+      "Description": "ay ay ay",
+      "DisplayName": "tanging",
+      "Order": 74,
+      "Rarity": "Mythic",
+      "Sound": "Tanging",
+      "WalkSpeed": 5
+    },
+    "Thriller": {
+      "Author": "Fr0stydias\nmusic: TanielCoolGuy",
+      "AuthorsNew": "3235422758",
+      "Description": "cause it's the... WHAT?!",
+      "DisplayName": "thrilling",
+      "Order": 66,
+      "Rarity": "Mythic",
+      "Sound": "Thriller",
+      "WalkSpeed": 0
+    },
+    "ThugItOut": {
+      "Author": "Fr0stydias\nmusic: maplazalea",
+      "AuthorsNew": "3235422758",
+      "Description": "you gotta loosen up those motor6ds",
+      "DisplayName": "thug it out",
+      "Order": 58,
+      "Rarity": "Mythic",
+      "Sound": "ThugItOut",
+      "WalkSpeed": 0
+    },
+    "Vroom": {
+      "Author": "NicolaiXeno & ck7608",
+      "AuthorsNew": [
+        "206198490",
+        "678190017"
+      ],
+      "Booleans": {
+        "DisableTagging": true,
+        "EnableDriving": true,
+        "MuteFootsteps": true
+      },
+      "Description": "wip",
+      "DisplayName": "vroom",
+      "Exclude": true,
+      "Function": "(function)",
+      "JumpPower": 42,
+      "Model": "GoKart",
+      "Order": 111,
+      "Price": 1000,
+      "Rarity": "Admin",
+      "Sound": "GoKartEngine",
+      "TagSound": "vroomGoKart",
+      "Values": {
+        "MaxSpeed": 64
+      },
+      "WalkSpeed": 64
+    },
+    "Wave": {
+      "Description": "hi!!! hello!!!!!",
+      "DisplayName": "wave",
+      "Order": 1,
+      "Price": 0,
+      "Rarity": "Common"
+    },
+    "XaviersDance": {
+      "Author": "Fr0stydias\nmusic: jasper.creations",
+      "AuthorsNew": "3235422758",
+      "Description": "he hittin' that fr",
+      "DisplayName": "xavier's dance",
+      "Order": 70,
+      "Rarity": "Outrageous",
+      "Sound": "Xavier"
+    },
+    "YouGoodBro": {
+      "Author": "Blazing",
+      "AuthorsNew": "913376473",
+      "Description": "the voices the voices the voices",
+      "DisplayName": "you good bro?",
+      "Order": 8,
+      "Rarity": "Rare"
+    },
+    "YoungThing": {
+      "Author": "Fr0stydias\nmusic: TanielCoolGuy",
+      "AuthorsNew": "3235422758",
+      "Description": "P.Y.T.",
+      "DisplayName": "young thing",
+      "Order": 20,
+      "Rarity": "Mythic",
+      "Sound": "YoungThing",
+      "WalkSpeed": 5
+    },
+    "bumpin": {
+      "Author": "Fr0stydias\nmusic: nicopatty",
+      "AuthorsNew": "78291203",
+      "Description": "techno terminator",
+      "DisplayName": "bumpin",
+      "Order": 99,
+      "Rarity": "Outrageous",
+      "Sound": "Bumpin",
+      "WalkSpeed": 5
+    },
+    "cabbage": {
+      "Author": "CrafterRBLXGo\nmusic: maplazalea",
+      "AuthorsNew": "245506607",
+      "Description": "am i doing it right?",
+      "DisplayName": "cabbage patch",
+      "Order": 93,
+      "Rarity": "Rare",
+      "Sound": "cabbage patch",
+      "WalkSpeed": 5
+    },
+    "dance alone": {
+      "Author": "mMashikk",
+      "AuthorsNew": "3088772064",
+      "Description": "wip",
+      "DisplayName": "dance alone",
+      "Image": "rbxassetid://72620214176779",
+      "Order": 104,
+      "Price": 1000,
+      "Rarity": "Admin",
+      "WalkSpeed": 5
+    },
+    "instructions": {
+      "Author": "lovetheme",
+      "AuthorsNew": "78291203",
+      "Description": "wip",
+      "DisplayName": "instructions",
+      "Order": 108,
+      "Price": 1000,
+      "Rarity": "Admin",
+      "WalkSpeed": 5
+    },
+    "joeshuffle": {
+      "Author": "eepyrilakuma\nmusic: maplazalea",
+      "AuthorsNew": "78291203",
+      "Description": "who is joe and why is he shuffling",
+      "DisplayName": "joe shuffle",
+      "Order": 98,
+      "Rarity": "Outrageous",
+      "Sound": "joe shuffle",
+      "WalkSpeed": 5
+    },
+    "kwikflip": {
+      "Author": "mMashikk",
+      "AuthorsNew": "3088772064",
+      "Description": "wip",
+      "DisplayName": "kwik flip",
+      "Order": 105,
+      "Price": 1000,
+      "Rarity": "Admin",
+      "WalkSpeed": 5
+    },
+    "metroman": {
+      "Author": "CrafterRBLXGo\nmusic: maplazalea",
+      "AuthorsNew": "245506607",
+      "Description": "i'm finally free to get in touch with my true power... tagging",
+      "DisplayName": "metro man",
+      "Order": 94,
+      "Rarity": "Epic",
+      "Sound": "metro man",
+      "WalkSpeed": 5
+    },
+    "missme": {
+      "Author": "Golden",
+      "AuthorsNew": "245506607",
+      "Description": "wip",
+      "DisplayName": "miss me",
+      "Order": 107,
+      "Price": 1000,
+      "Rarity": "Admin",
+      "WalkSpeed": 5
+    },
+    "signatureshuffle": {
+      "Author": "mMashikk",
+      "AuthorsNew": "3088772064",
+      "Description": "wip",
+      "DisplayName": "signature shuffle",
+      "Order": 106,
+      "Price": 1000,
+      "Rarity": "Admin",
+      "WalkSpeed": 5
+    },
+    "static": {
+      "Author": "Stevonthy\nmusic: maplazalea",
+      "AuthorsNew": "254059916",
+      "Description": "woohoo yeahh i love melo!!",
+      "DisplayName": "static",
+      "Order": 95,
+      "Rarity": "Mythic",
+      "Sound": "static",
+      "WalkSpeed": 5
+    },
+    "treatyourself": {
+      "Author": "Fr0stydias",
+      "AuthorsNew": "26576224",
+      "Description": "want some?",
+      "DisplayName": "treat yourself",
+      "Exclude": true,
+      "Model": "treatyourself",
+      "Order": 109,
+      "Rarity": "HalloweenBundle",
+      "WalkSpeed": 0
+    },
+    "whoisyou": {
+      "Author": "eepyrilakuma\nmusic: maplazalea",
+      "AuthorsNew": "78291203",
+      "Description": "oh? who is you?",
+      "DisplayName": "who is you",
+      "Order": 96,
+      "Rarity": "Mythic",
+      "Sound": "who is you",
+      "WalkSpeed": 5
+    },
+    "wonderwhere": {
+      "Author": "eepyrilakuma\nmusic: maplazalea",
+      "AuthorsNew": "78291203",
+      "Description": "wonder wonder wonder",
+      "DisplayName": "wonder where i've been",
+      "Order": 97,
+      "Rarity": "Legendary",
+      "Sound": "wonder",
+      "WalkSpeed": 5
+    }
+  },
+  "PlaceVersion": 22785,
+  "Timestamp": "2026-12-26T13:41:27Z"
 }
