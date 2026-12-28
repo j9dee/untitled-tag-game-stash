@@ -1,0 +1,5053 @@
+{
+  "Data": {
+    "Agent": {
+      "Color": "0, 0.00392157, 0 - (Color3)",
+      "DescText": "tag your target. last alive wins!",
+      "HideName": false,
+      "Multipliers": {
+        "AccelerationMultiplier": 1.33
+      },
+      "PantsColor": "0, 0.0352941, 0.00392157 - (Color3)",
+      "PluralName": "Agents",
+      "RoleText": "AGENT",
+      "ShirtColor": "0, 0.0666667, 0.0196078 - (Color3)",
+      "TextColor": "0, 0.0470588, 0 - (Color3)",
+      "TextOuterColor": "0, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE AN"
+    },
+    "AllValuesTest": {
+      "ArmsColor": "1, 1, 1 - (Color3)",
+      "Booleans": {
+        "DisableFriction": true,
+        "DisableJumping": true,
+        "DisableMomentum": true,
+        "DisableRailGrinding": true,
+        "DisableRolling": true,
+        "DisableRopeSwinging": true,
+        "DisableSliding": true,
+        "DisableSprinting": true,
+        "DisableSwingBars": true,
+        "DisableTightropes": true,
+        "DisableVaulting": true,
+        "DisableWalking": true,
+        "DisableWallClimbs": true,
+        "DisableWindowSmashing": true,
+        "DisableZipLining": true,
+        "EnableTictacs": true,
+        "EnableWallrunning": true,
+        "FixVaultLadders": true
+      },
+      "Color": "1, 1, 1 - (Color3)",
+      "CosmeticsColor": "1, 1, 1 - (Color3)",
+      "DescText": "used to test role values",
+      "DisableAccessories": true,
+      "DisableOutfits": true,
+      "HeadColor": "1, 1, 1 - (Color3)",
+      "HideName": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 1,
+        "FrictionDecayMultiplier": 1,
+        "FrictionMidairMultiplier": 1,
+        "FrictionMultiplier": 1,
+        "FrictionSpeedMultiplier": 1,
+        "GravityMultiplier": 1,
+        "HeadSizeMultiplier": 1.5,
+        "JumpPowerMultiplier": 1,
+        "MomentumDecayMultiplier": 1,
+        "MomentumMidairMultiplier": 1,
+        "MomentumMultiplier": 1,
+        "MomentumSpeedMultiplier": 1,
+        "RailGrindMultiplier": 1,
+        "RollBoostMultiplier": 1,
+        "RopeSwingMultiplier": 1,
+        "RunSpeedMultiplier": 1,
+        "SizeMultiplier": 1,
+        "SlideSlopeMultiplier": 1,
+        "SwingBarMultiplier": 1,
+        "WalkSpeedMultiplier": 1,
+        "WallClimbMultiplier": 1,
+        "WindowSmashMultiplier": 1,
+        "ZipLineMultiplier": 1
+      },
+      "NoEmotes": true,
+      "NoParticles": true,
+      "NoTrails": true,
+      "PantsColor": "1, 1, 1 - (Color3)",
+      "PluralName": "ALL VALUE PEOPLE",
+      "RoleText": "ALL VALUES",
+      "ShirtColor": "1, 1, 1 - (Color3)",
+      "SkinColor": "1, 1, 1 - (Color3)",
+      "TextColor": "1, 1, 1 - (Color3)",
+      "TextOuterColor": "1, 1, 1 - (Color3)",
+      "Transparency": 0,
+      "VignetteColor": "1, 1, 1 - (Color3)",
+      "YouAreText": "YOU HAVE"
+    },
+    "Arsonist": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Arsonist",
+      "Color": "1, 0.65098, 0.0470588 - (Color3)",
+      "DescText": "burn the RUNNERS!",
+      "HideName": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 1.25,
+        "FrictionMultiplier": -1,
+        "TagCooldown": 0.75,
+        "TagPlayerKnockback": 0.5
+      },
+      "PantsColor": "0.0470588, 0.027451, 0.0941176 - (Color3)",
+      "PluralName": "ARSONISTS",
+      "RoleText": "ARSONIST",
+      "ShirtColor": "1, 0.372549, 0.164706 - (Color3)",
+      "TextColor": "0.211765, 0.152941, 0.0705882 - (Color3)",
+      "TextOuterColor": "1, 0.623529, 0.0980392 - (Color3)",
+      "YouAreText": "YOU ARE AN"
+    },
+    "Ashen": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Dead",
+      "CastShadow": false,
+      "Color": "1, 1, 1 - (Color3)",
+      "DeadRole": true,
+      "DescText": "tag a runner!",
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Ghosts",
+      "IncrementalSoundTime": "5 120  - (NumberRange)",
+      "PantsColor": "1, 1, 1 - (Color3)",
+      "PluralName": "ASHEN",
+      "RoleText": "ASHEN",
+      "ShirtColor": "1, 1, 1 - (Color3)",
+      "TextColor": "1, 1, 1 - (Color3)",
+      "TextOuterColor": "0.560784, 0.560784, 0.560784 - (Color3)",
+      "Transparency": 0.55,
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioReverb",
+          "Properties": {
+            "DecayRatio": 1,
+            "DecayTime": 2,
+            "Density": 1,
+            "Diffusion": 0.4,
+            "DryLevel": -2,
+            "EarlyDelayTime": 0.12,
+            "HighCutFrequency": 20000,
+            "LateDelayTime": 0.04,
+            "LowShelfFrequency": 1500,
+            "ReferenceFrequency": 2500,
+            "WetLevel": -14
+          }
+        },
+        {
+          "Name": "AudioFader",
+          "Properties": {
+            "Volume": 0.75
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "AshyBomb": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Bomb",
+      "Color": "1, 0.470588, 0 - (Color3)",
+      "DescText": "quick! give it away before it EXPLODES!",
+      "ExplodeAfterRound": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130473008122076"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://91023773303978"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130473008122076"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://91023773303978"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 3.5,
+        "RunSpeedMultiplier": 1.015,
+        "TagCooldown": 0.8,
+        "TagPlayerKnockback": 2
+      },
+      "PantsColor": "0.6, 0.278431, 0 - (Color3)",
+      "PluralName": "ASHY BOMBS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.AshenBomb",
+      "RoleText": "ASHY BOMB",
+      "ShirtColor": "1, 0.552941, 0.00392157 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "RoleOutfit": "ReplicatedStorage.Outfits.Hallows2024_Bomb"
+        }
+      },
+      "TextColor": "1, 0.470588, 0 - (Color3)",
+      "TextOuterColor": "0.654902, 0.305882, 0 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "150": 0.15,
+        "300": 0,
+        "80": 0.75
+      },
+      "YouAreText": "YOU HAVE THE"
+    },
+    "Assassin": {
+      "Color": "0, 0.00392157, 0 - (Color3)",
+      "DescText": "eliminate the target!",
+      "HideName": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 1.33
+      },
+      "PantsColor": "0, 0.0352941, 0.00392157 - (Color3)",
+      "PluralName": "Assassins",
+      "RoleText": "ASSASSIN",
+      "ShirtColor": "0, 0.0666667, 0.0196078 - (Color3)",
+      "TextColor": "0, 0.0470588, 0 - (Color3)",
+      "TextOuterColor": "0, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE AN"
+    },
+    "AsymmSlasher": {
+      "Animations": {
+        "Run": "Roles.AsymmSlasher.Run"
+      },
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Slasher",
+      "Booleans": {
+        "ForceThirdPerson": true
+      },
+      "Color": "0.121569, 0, 0 - (Color3)",
+      "DescText": "hunt your PREY.",
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://113693899257682"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://97612259867672"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97612259867672"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://113693899257682"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Slasher",
+      "IncrementalSoundTime": "15 45  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 1.5,
+        "CameraOffset": "0, 2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1 - (CFrame)",
+        "CameraThirdPersonDistance": 6,
+        "CameraThirdPersonShoulderDistance": 0,
+        "JumpPowerMultiplier": 1.5,
+        "RollBoostMultiplier": 0.85,
+        "RollSpeedMultiplier": 0.85,
+        "TagCooldown": 1.25
+      },
+      "NightVision": true,
+      "NightVisionColor": "1, 0, 0 - (Color3)",
+      "PantsColor": "0.0470588, 0, 0 - (Color3)",
+      "PluralName": "SLASHERS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.SlasherClaws",
+      "RoleText": "SLASHER",
+      "ShirtColor": "0.494118, 0, 0 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.231373, 0, 0 - (Color3)",
+      "TextOuterColor": "1, 0, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "AzureFalcons": {
+      "Color": "0.294118, 0.815686, 1 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.172549, 0.694118, 0.878431 - (Color3)",
+      "PluralName": "AZURE FALCONS",
+      "RoleText": "AZURE FALCONS",
+      "ShirtColor": "0.298039, 0.819608, 0.996078 - (Color3)",
+      "TextColor": "0.294118, 0.815686, 1 - (Color3)",
+      "TextOuterColor": "0.172549, 0.694118, 0.878431 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "BabyInfected": {
+      "Animations": [],
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.InfectPlayer",
+      "Color": "0, 1, 0.368627 - (Color3)",
+      "DescText": "you are small, use that to your advantage",
+      "FaceDecal": [
+        168332015,
+        133360891,
+        629906620,
+        629946036,
+        7131308
+      ],
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Zombies",
+      "IncrementalSoundTime": "2 50  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.6,
+        "FrictionDecayMultiplier": 2,
+        "HeadSizeMultiplier": 0.85,
+        "JumpPowerMultiplier": 0.8,
+        "MomentumDecayMultiplier": 0.75,
+        "MomentumMultiplier": 1.25,
+        "RangeMultiplier": 0.875,
+        "RollBoostMultiplier": 2,
+        "RunSpeedMultiplier": 1.075,
+        "SizeMultiplier": 0.6,
+        "TagCooldown": 0.55,
+        "TagPlayerKnockback": 0.45,
+        "WindowSmashMultiplier": 2
+      },
+      "NoCollide": true,
+      "PantsColor": "0.294118, 0.356863, 0.411765 - (Color3)",
+      "PluralName": "BABIES",
+      "RoleText": "BABY ZOMBIE",
+      "ShirtColor": "0.411765, 0.207843, 0.145098 - (Color3)",
+      "SkinColor": "0.560784, 0.768627, 0.541176 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.0196078, 1, 0.329412 - (Color3)",
+      "TextOuterColor": "0.105882, 0.666667, 0.341176 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.8
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "BananaBunnies": {
+      "Color": "1, 0.913725, 0.564706 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.835294, 0.768627, 0.505882 - (Color3)",
+      "PluralName": "BANANA BUNNIES",
+      "RoleText": "BANANA BUNNIES",
+      "ShirtColor": "0.996078, 0.909804, 0.568627 - (Color3)",
+      "TextColor": "1, 0.905882, 0.745098 - (Color3)",
+      "TextOuterColor": "1, 0.913725, 0.564706 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Baron": {
+      "Color": "0.545098, 0.14902, 0.0784314 - (Color3)",
+      "DescText": "overthrow the ROYAL!",
+      "Multipliers": {
+        "AccelerationMultiplier": 1.75
+      },
+      "PantsColor": "0.384314, 0, 0 - (Color3)",
+      "PluralName": "BARONS",
+      "RoleText": "BARON",
+      "ShirtColor": "0.545098, 0.14902, 0.0784314 - (Color3)",
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.545098, 0.14902, 0.0784314 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.04
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "LowGain": -7
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "BigInfected": {
+      "Animations": [],
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.InfectPlayer",
+      "Color": "0, 0.654902, 0 - (Color3)",
+      "DescText": "you are VERY strong, throw other zombies!",
+      "FaceDecal": [
+        168332015,
+        133360891,
+        629906620,
+        629946036,
+        7131308
+      ],
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Zombies",
+      "IncrementalSoundTime": "20 40  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.75,
+        "FrictionDecayMultiplier": 1.25,
+        "HeadSizeMultiplier": 0.875,
+        "JumpPowerMultiplier": 1.1,
+        "RangeMultiplier": 1.2,
+        "RunSpeedMultiplier": 0.95,
+        "SizeMultiplier": 1.25,
+        "TagCooldown": 2.35,
+        "TagPartKnockback": 3,
+        "TagPlayerKnockback": 2.6,
+        "WindowSmashMultiplier": -2.35
+      },
+      "PantsColor": "0.223529, 0.137255, 0.0862745 - (Color3)",
+      "PluralName": "BRUTES",
+      "RoleText": "BRUTE ZOMBIE",
+      "ShirtColor": "0.313726, 0.164706, 0.105882 - (Color3)",
+      "SkinColor": "0.501961, 0.568627, 0.360784 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.121569, 0.603922, 0.0117647 - (Color3)",
+      "TextOuterColor": "0, 0.4, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.92
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE"
+    },
+    "BlackCats": {
+      "Color": "0, 0, 0 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0, 0, 0 - (Color3)",
+      "PluralName": "BLACK CATS",
+      "RoleText": "BLACK CATS",
+      "ShirtColor": "0.0980392, 0.0980392, 0.0980392 - (Color3)",
+      "TextColor": "0.133333, 0.133333, 0.133333 - (Color3)",
+      "TextOuterColor": "0, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "BlueCaptain": {
+      "Color": "0, 0.34902, 1 - (Color3)",
+      "DescText": "expand your team!",
+      "Multipliers": {
+        "AccelerationMultiplier": 3,
+        "JumpPowerMultiplier": 1.025,
+        "RunSpeedMultiplier": 1.05,
+        "TagCooldown": 0.75
+      },
+      "PantsColor": "0.152941, 0.0627451, 0.654902 - (Color3)",
+      "PluralName": "BLUE CAPTAINS",
+      "RoleText": "BLUE CAPTAIN",
+      "ShirtColor": "0, 0.6, 1 - (Color3)",
+      "TextColor": "0, 0.568627, 1 - (Color3)",
+      "TextOuterColor": "0, 0.184314, 1 - (Color3)",
+      "YouAreText": "YOU ARE THE"
+    },
+    "BlueJays": {
+      "Color": "0.556863, 0.662745, 0.858824 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.435294, 0.541176, 0.737255 - (Color3)",
+      "PluralName": "BLUE JAYS",
+      "RoleText": "BLUE JAYS",
+      "ShirtColor": "0.560784, 0.666667, 0.862745 - (Color3)",
+      "TextColor": "0.556863, 0.662745, 0.858824 - (Color3)",
+      "TextOuterColor": "0.435294, 0.541176, 0.737255 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "BlueJuggernaut": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Juggernaut",
+      "Color": "0, 0.34902, 1 - (Color3)",
+      "DescText": "use your army to crush the enemy!",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.85,
+        "HeadSizeMultiplier": 1,
+        "JumpPowerMultiplier": 1.22,
+        "RunSpeedMultiplier": 1.026,
+        "SizeMultiplier": 1.2,
+        "TagCooldown": 1.1764705882352942,
+        "TagKnockback": 1.6,
+        "WindowSmashMultiplier": -2
+      },
+      "PantsColor": "0.152941, 0.0627451, 0.654902 - (Color3)",
+      "PluralName": "BLUE JUGGERNAUTS",
+      "RoleText": "BLUE JUGGERNAUT",
+      "ShirtColor": "0, 0.6, 1 - (Color3)",
+      "TextColor": "0, 0.568627, 1 - (Color3)",
+      "TextOuterColor": "0, 0.184314, 1 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.92
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.2
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE THE"
+    },
+    "BlueMinion": {
+      "Color": "0.0137255, 0.117647, 0.5 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "PantsColor": "0.0509804, 0.0803922, 0.343137 - (Color3)",
+      "PluralName": "BLUE MINIONS",
+      "RoleText": "BLUE MINION",
+      "ShirtColor": "0, 0.215686, 0.445098 - (Color3)",
+      "TextColor": "0, 0.392157, 0.5 - (Color3)",
+      "TextOuterColor": "0, 0.22549, 0.5 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "BlueTeam": {
+      "Color": "0.027451, 0.235294, 1 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "PantsColor": "0.101961, 0.160784, 0.686275 - (Color3)",
+      "PluralName": "BLUE TEAM",
+      "RoleText": "BLUE TEAM",
+      "ShirtColor": "0, 0.431373, 0.890196 - (Color3)",
+      "TextColor": "0, 0.784314, 1 - (Color3)",
+      "TextOuterColor": "0, 0.45098, 1 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "BlueTeamFlag": {
+      "Color": "0.027451, 0.235294, 1 - (Color3)",
+      "DescText": "bring it to the closest spawn!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "PantsColor": "0.101961, 0.160784, 0.686275 - (Color3)",
+      "PluralName": "BLUE TEAM",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Flag",
+      "RoleText": "FLAG",
+      "ShirtColor": "0, 0.431373, 0.890196 - (Color3)",
+      "Substitute": "BlueTeam",
+      "TextColor": "0, 0.784314, 1 - (Color3)",
+      "TextOuterColor": "0, 0.45098, 1 - (Color3)",
+      "YouAreText": "YOU HAVE THE"
+    },
+    "BlueTeamPaintball": {
+      "Color": "0.027451, 0.235294, 1 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 0.75,
+        "MoveSmoothing": 0.75,
+        "RunSpeedMultiplier": 0.9
+      },
+      "PantsColor": "0.101961, 0.160784, 0.686275 - (Color3)",
+      "PluralName": "BLUE TEAM",
+      "RoleOutfit": "paintball",
+      "RoleText": "BLUE TEAM",
+      "ShirtColor": "0, 0.431373, 0.890196 - (Color3)",
+      "TextColor": "0, 0.784314, 1 - (Color3)",
+      "TextOuterColor": "0, 0.45098, 1 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Bodyguard": {
+      "Color": "0.576471, 0.576471, 0.756863 - (Color3)",
+      "DescText": "protect the target at all costs!",
+      "Multipliers": {
+        "AccelerationMultiplier": 1.5
+      },
+      "PantsColor": "0.054902, 0.0666667, 0.152941 - (Color3)",
+      "PluralName": "Bodyguards",
+      "RoleText": "BODYGUARD",
+      "ShirtColor": "0.576471, 0.576471, 0.756863 - (Color3)",
+      "TextColor": "0.576471, 0.576471, 0.756863 - (Color3)",
+      "TextOuterColor": "0, 0.101961, 0.227451 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Bomb": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Bomb",
+      "Color": "1, 0.470588, 0 - (Color3)",
+      "DescText": "quick! give it away before it EXPLODES!",
+      "ExplodeAfterRound": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130473008122076"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://91023773303978"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130473008122076"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://91023773303978"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 3.5,
+        "RunSpeedMultiplier": 1.015,
+        "TagCooldown": 0.8,
+        "TagPlayerKnockback": 2
+      },
+      "PantsColor": "0.6, 0.278431, 0 - (Color3)",
+      "PluralName": "BOMB",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Bomb",
+      "RoleText": "BOMB",
+      "ShirtColor": "1, 0.552941, 0.00392157 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "RoleOutfit": "ReplicatedStorage.Outfits.Hallows2024_Bomb"
+        }
+      },
+      "TextColor": "1, 0.470588, 0 - (Color3)",
+      "TextOuterColor": "0.654902, 0.305882, 0 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "150": 0.15,
+        "300": 0,
+        "80": 0.75
+      },
+      "YouAreText": "YOU HAVE THE"
+    },
+    "Bronze": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Royalty",
+      "Color": "0.803922, 0.498039, 0.254902 - (Color3)",
+      "DescText": "3rd place!",
+      "Function": "(function)",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://89855481056395"
+          },
+          {
+            "Alpha": 0.3,
+            "Icon": "rbxassetid://127566724826411"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://85449574485988"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://85449574485988"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://89855481056395"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 1.75
+      },
+      "PantsColor": "0.54902, 0.333333, 0.176471 - (Color3)",
+      "PluralName": "BRONZE",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Greed",
+      "RoleOutfitColor": "0.803922, 0.498039, 0.254902 - (Color3)",
+      "RoleText": "BRONZE CROWN",
+      "ShirtColor": "0.803922, 0.498039, 0.254902 - (Color3)",
+      "Skins": {
+        "CrownElimination": {
+          "RoleOutfit": "Bomb"
+        },
+        "Hallows": {
+          "DescText": "find and steal a head!",
+          "HeadTransparency": 1,
+          "PluralName": "HEADLESS",
+          "RoleText": "HEADLESS",
+          "YouAreText": "YOU ARE"
+        }
+      },
+      "TextColor": "0.921569, 0.647059, 0.392157 - (Color3)",
+      "TextOuterColor": "0.45098, 0.254902, 0.137255 - (Color3)",
+      "VIPRoleOutfit": "ReplicatedStorage.Outfits.VeryGreedy",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.04
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "LowGain": -7
+          }
+        }
+      ],
+      "YouAreText": "YOU HAVE THE"
+    },
+    "Burning": {
+      "BecomeShakeAmount": 7,
+      "BecomeShakeIntensity": 25,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.OnFire",
+      "Color": "1, 0.584314, 0 - (Color3)",
+      "DescText": "GET SOMEONE TO PUT YOU OUT",
+      "FaceDecal": 1193464234,
+      "Multipliers": {
+        "AccelerationMultiplier": 10,
+        "JumpPowerMultiplier": 0.9,
+        "MomentumMultiplier": 2,
+        "RunSpeedMultiplier": 1.25
+      },
+      "PantsColor": "0.192157, 0.215686, 0.239216 - (Color3)",
+      "PluralName": "ON FIRE",
+      "RoleOutfit": "ReplicatedStorage.Outfits.OnFire",
+      "RoleText": "ON FIRE",
+      "ShirtColor": "0.172549, 0.176471, 0.254902 - (Color3)",
+      "TextColor": "1, 0.411765, 0.0196078 - (Color3)",
+      "TextOuterColor": "1, 0.74902, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.25
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE"
+    },
+    "Chiller": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Chiller",
+      "Color": "0.34902, 0.85098, 1 - (Color3)",
+      "DescText": "get REVENGE on those who didn't save you!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://70623629163411"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://111126737760362"
+          }
+        ],
+        "Victim": {
+          "Icon": "rbxassetid://111126737760362"
+        }
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 1.2,
+        "RunSpeedMultiplier": 0.925,
+        "TagCooldown": 2.2222222222222223
+      },
+      "PantsColor": "0.529412, 0.592157, 0.666667 - (Color3)",
+      "PluralName": "CHILLERS",
+      "RoleText": "CHILLER",
+      "ShirtColor": "0.403922, 0.870588, 1 - (Color3)",
+      "TextColor": "0.00392157, 0.819608, 1 - (Color3)",
+      "TextOuterColor": "0.752941, 0.968627, 1 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "CloakInfected": {
+      "Animations": [],
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.InfectPlayer",
+      "Color": "0.619608, 1, 0.592157 - (Color3)",
+      "DescText": "you are cloaked, sneak up on RUNNERS!",
+      "FaceDecal": [
+        168332015,
+        133360891,
+        629906620,
+        629946036,
+        7131308
+      ],
+      "FadeInDistance": 25,
+      "FadeInThreshold": 25,
+      "HideName": true,
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Zombies",
+      "IncrementalSoundTime": "5 20  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.5,
+        "JumpPowerMultiplier": 0.95,
+        "RangeMultiplier": 0.95,
+        "RunSpeedMultiplier": 0.975,
+        "TagCooldown": 2.35,
+        "TagPlayerKnockback": 1.15
+      },
+      "NightVision": true,
+      "NightVisionColor": "0.847059, 1, 0.843137 - (Color3)",
+      "NoCollide": true,
+      "PantsColor": "0.345098, 0.254902, 0.247059 - (Color3)",
+      "PluralName": "CLOAKERS",
+      "RoleText": "CLOAKED ZOMBIE",
+      "ShirtColor": "0.411765, 0.282353, 0.239216 - (Color3)",
+      "SkinColor": "0.678431, 0.768627, 0.603922 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.415686, 0.776471, 0.396078 - (Color3)",
+      "TextOuterColor": "0.337255, 0.490196, 0.172549 - (Color3)",
+      "Transparency": 0.2,
+      "YouAreText": "YOU ARE"
+    },
+    "CompDyingTagger": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.CompetitiveDying",
+      "BecomeTime": 3,
+      "Color": "1, 0, 0 - (Color3)",
+      "DescText": "to tag someone!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://140017715015472"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://89819081032490"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://89819081032490"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://140017715015472"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 3.5
+      },
+      "PantsColor": "0.784314, 0.152941, 0.109804 - (Color3)",
+      "PluralName": "TAGGERS",
+      "RoleText": "15 SECONDS",
+      "ShirtColor": "1, 0, 0 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "1, 0, 1 - (Color3)",
+          "PantsColor": "0.694118, 0, 0.694118 - (Color3)",
+          "ShirtColor": "1, 0, 1 - (Color3)",
+          "TextColor": "1, 0, 1 - (Color3)",
+          "TextOuterColor": "0.694118, 0, 0.694118 - (Color3)"
+        },
+        "QuickCompetitive": {
+          "RoleText": "20 SECONDS"
+        }
+      },
+      "TextColor": "1, 0, 0 - (Color3)",
+      "TextOuterColor": "0.666667, 0, 0 - (Color3)",
+      "YouAreText": "YOU HAVE"
+    },
+    "CopperWeasels": {
+      "Color": "0.686275, 0.356863, 0.247059 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.513726, 0.298039, 0.196078 - (Color3)",
+      "PluralName": "COPPER WEASELS",
+      "RoleText": "COPPER WEASELS",
+      "ShirtColor": "0.690196, 0.360784, 0.25098 - (Color3)",
+      "TextColor": "0.686275, 0.356863, 0.247059 - (Color3)",
+      "TextOuterColor": "0.490196, 0.254902, 0.176471 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Crewmate": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.RoleReveal",
+      "Booleans": {
+        "DontPlayTagAnimation": true,
+        "MuteDefaultSwingSound": true
+      },
+      "Color": "0.541176, 0.988235, 0.988235 - (Color3)",
+      "DescText": "guys this is just like among us",
+      "Footsteps": "ReplicatedStorage.Sounds.Footsteps.AmongUs",
+      "ForceFirstPerson": true,
+      "ForceOutfit": "amongus",
+      "HideName": true,
+      "HideTagFeed": true,
+      "Multipliers": {
+        "GravityMultiplier": 1.1,
+        "RunSpeedMultiplier": 0.65,
+        "TagCooldown": 2.5,
+        "TagPlayerKnockback": 0
+      },
+      "MuteDefaultBecomeSound": true,
+      "PantsColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+      "PluralName": "CREWMATES",
+      "RandomizedClothing": true,
+      "RoleText": "CREWMATE",
+      "ShirtColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+      "TextColor": "0.541176, 0.988235, 0.988235 - (Color3)",
+      "TextOuterColor": "0.360784, 0.654902, 0.654902 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.1
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "CrimsonDragons": {
+      "Color": "0.752941, 0, 0 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.631373, 0, 0 - (Color3)",
+      "PluralName": "CRIMSON DRAGONS",
+      "RoleText": "CRIMSON DRAGONS",
+      "ShirtColor": "0.756863, 0.00392157, 0.00392157 - (Color3)",
+      "TextColor": "0.752941, 0, 0 - (Color3)",
+      "TextOuterColor": "0.631373, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Crown": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Royalty",
+      "Color": "1, 0.819608, 0 - (Color3)",
+      "DescText": "run from the PEASANTS and protect your CROWN!",
+      "Icons": {
+        "Tagger": {
+          "Icon": "rbxassetid://110398603120781"
+        },
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://110398603120781"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://89224854927823"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 3,
+        "TagCooldown": 0.6,
+        "TagPlayerKnockback": 1.75
+      },
+      "PantsColor": "0.92549, 0.627451, 0.0352941 - (Color3)",
+      "PluralName": "CROWN",
+      "RoleOutfit": "ReplicatedStorage.Outfits.ColorCrown",
+      "RoleText": "CROWN",
+      "ShirtColor": "1, 0.819608, 0 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "1, 0.615686, 0 - (Color3)",
+          "DescText": "keep your head on your shoulders!",
+          "HeadTransparency": 1,
+          "PluralName": "HEADED",
+          "RoleOutfit": "Hallows2024_Crown",
+          "RoleText": "HEAD",
+          "TextColor": "1, 0.85098, 0 - (Color3)",
+          "TextOuterColor": "1, 0.466667, 0 - (Color3)",
+          "VIPRoleOutfit": "Hallows2024_Crown",
+          "YouAreText": "YOU HAVE A"
+        }
+      },
+      "TextColor": "1, 0.819608, 0 - (Color3)",
+      "TextOuterColor": "0.909804, 0.498039, 0.137255 - (Color3)",
+      "VIPRoleOutfit": "ReplicatedStorage.Outfits.CrownVIP",
+      "YouAreText": "YOU HAVE THE"
+    },
+    "Dead": {
+      "BecomeShakeIntensity": 50,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Dead",
+      "CastShadow": false,
+      "ChatColor": "0.760784, 0.760784, 0.760784 - (Color3)",
+      "Color": "1, 1, 1 - (Color3)",
+      "DeadRole": true,
+      "DescText": [
+        "better luck next time!",
+        "whoops",
+        "aww shucks",
+        "you'll get 'em next time!",
+        "sorry, you died",
+        "you died!",
+        "aww man",
+        "its so over"
+      ],
+      "HideName": true,
+      "ImmuneToEnvironmentalDamage": true,
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Ghosts",
+      "IncrementalSoundTime": "5 120  - (NumberRange)",
+      "Massless": true,
+      "NightVision": true,
+      "NightVisionColor": "1, 1, 1 - (Color3)",
+      "NoCollide": true,
+      "PantsColor": "0.572549, 0.603922, 0.603922 - (Color3)",
+      "PluralName": "DEAD",
+      "RoleText": "OOF",
+      "ShirtColor": "0.941176, 0.992157, 1 - (Color3)",
+      "TextColor": "1, 1, 1 - (Color3)",
+      "TextOuterColor": "0.666667, 0.666667, 0.666667 - (Color3)",
+      "Transparency": 0.55,
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioReverb",
+          "Properties": {
+            "DecayRatio": 1,
+            "DecayTime": 2,
+            "Density": 1,
+            "Diffusion": 0.4,
+            "DryLevel": -2,
+            "EarlyDelayTime": 0.12,
+            "HighCutFrequency": 20000,
+            "LateDelayTime": 0.04,
+            "LowShelfFrequency": 1500,
+            "ReferenceFrequency": 2500,
+            "WetLevel": -14
+          }
+        },
+        {
+          "Name": "AudioFader",
+          "Properties": {
+            "Volume": 0.75
+          }
+        }
+      ],
+      "YouAreText": ""
+    },
+    "DerivativeOfDerivative": {
+      "Color": "0, 0.34902, 1 - (Color3)",
+      "DescText": "double derivative! this is for back end testing ignore sorry",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": [],
+      "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+      "PluralName": "RUNNERS",
+      "RoleText": "RUNNER",
+      "ShirtColor": "0.0980392, 1, 1 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "0, 1, 0 - (Color3)",
+          "PantsColor": "0, 0.694118, 0 - (Color3)",
+          "ShirtColor": "0, 1, 0 - (Color3)",
+          "TextColor": "0, 1, 0 - (Color3)",
+          "TextOuterColor": "0, 0.694118, 0 - (Color3)"
+        }
+      },
+      "TextColor": "0, 0.784314, 1 - (Color3)",
+      "TextOuterColor": "0, 0.45098, 1 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "DerivativeOfRunner": {
+      "Color": "0, 0.34902, 1 - (Color3)",
+      "DescText": "runner, but derivative! this is for back end testing ignore sorry",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": [],
+      "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+      "PluralName": "RUNNERS",
+      "RoleText": "RUNNER",
+      "ShirtColor": "0.0392157, 0.45098, 0.686275 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "0, 1, 0 - (Color3)",
+          "PantsColor": "0, 0.694118, 0 - (Color3)",
+          "ShirtColor": "0, 1, 0 - (Color3)",
+          "TextColor": "0, 1, 0 - (Color3)",
+          "TextOuterColor": "0, 0.694118, 0 - (Color3)"
+        }
+      },
+      "TextColor": "0, 0.784314, 1 - (Color3)",
+      "TextOuterColor": "0, 0.45098, 1 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Eliminator": {
+      "Color": "0.596078, 0, 0 - (Color3)",
+      "DescText": "tag a RUNNER or DIE!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://140017715015472"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://89819081032490"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://89819081032490"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://140017715015472"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 2.5
+      },
+      "PantsColor": "0.0705882, 0.0745098, 0.113725 - (Color3)",
+      "PluralName": "ELIMINATORS",
+      "RoleText": "ELIMINATOR",
+      "ShirtColor": "0.690196, 0, 0 - (Color3)",
+      "TextColor": "0.666667, 0, 0.0117647 - (Color3)",
+      "TextOuterColor": "0.505882, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE AN"
+    },
+    "Employee": {
+      "ArmsColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Employee",
+      "Color": "0.886275, 0.45098, 0.0745098 - (Color3)",
+      "DescText": "be a great asset to the company",
+      "ForceFirstPerson": true,
+      "ForceOutfit": "employee",
+      "Multipliers": [],
+      "NoFullTilt": true,
+      "PantsColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+      "PluralName": "EMPLOYEES",
+      "RoleText": "EMPLOYEE",
+      "ShirtColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+      "TextColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+      "TextOuterColor": "0.65098, 0.321569, 0.054902 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioCompressor",
+          "Properties": {
+            "MakeupGain": 5,
+            "Ratio": 50,
+            "Threshold": -25
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "HighGain": 10,
+            "LowGain": -23,
+            "MidGain": -25,
+            "MidRange": "900 2300  - (NumberRange)"
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.75
+          }
+        },
+        {
+          "Name": "AudioFader",
+          "Properties": {
+            "Volume": 0.35
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE AN"
+    },
+    "FFATagger": {
+      "Color": "0.545098, 0.14902, 0.0784314 - (Color3)",
+      "DescText": "tag other players to be the LAST ONE STANDING!",
+      "HighlightColor": "0.792157, 0.215686, 0.113725 - (Color3)",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://140017715015472"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://89819081032490"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://89819081032490"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://140017715015472"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelMultiplier": 1.75
+      },
+      "PantsColor": "0.384314, 0, 0 - (Color3)",
+      "PluralName": "ALONE",
+      "RoleText": "ALONE",
+      "ShirtColor": "0.545098, 0.14902, 0.0784314 - (Color3)",
+      "Skins": {
+        "Snowball": {
+          "Color": "0, 0.807843, 0.968627 - (Color3)",
+          "HighlightColor": "0, 0.807843, 0.968627 - (Color3)",
+          "PantsColor": "0, 0.34902, 0.666667 - (Color3)",
+          "ShirtColor": "0, 0.701961, 1 - (Color3)",
+          "TextColor": "0.54902, 0.941176, 1 - (Color3)",
+          "TextOuterColor": "0, 0.701961, 1 - (Color3)"
+        }
+      },
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.545098, 0.14902, 0.0784314 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "FalsePeasant": {
+      "Color": "0.309804, 0.156863, 0 - (Color3)",
+      "DescText": "get out of the action! your potions will respawn!",
+      "HideHealth": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://89855481056395"
+          },
+          {
+            "Alpha": 0.3,
+            "Icon": "rbxassetid://127566724826411"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://85449574485988"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://85449574485988"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://89855481056395"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 1.75
+      },
+      "PantsColor": "0.137255, 0.105882, 0.0745098 - (Color3)",
+      "PluralName": "PEASANTS",
+      "RoleText": "DISGUISED",
+      "ShirtColor": "0.407843, 0.309804, 0.172549 - (Color3)",
+      "Skins": {
+        "CrownElimination": {
+          "RoleOutfit": "Bomb"
+        },
+        "Hallows": {
+          "DescText": "find and steal a head!",
+          "HeadTransparency": 1,
+          "PluralName": "HEADLESS",
+          "RoleText": "HEADLESS",
+          "YouAreText": "YOU ARE"
+        }
+      },
+      "Substitute": "Peasant",
+      "TextColor": "0.631373, 0.521569, 0.392157 - (Color3)",
+      "TextOuterColor": "1, 0.745098, 0.486275 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.04
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "LowGain": -7
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE"
+    },
+    "FastInfected": {
+      "Animations": [],
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.InfectPlayer",
+      "Color": "0.415686, 1, 0.027451 - (Color3)",
+      "DescText": "build up speed to infect the RUNNERS!",
+      "FaceDecal": [
+        168332015,
+        133360891,
+        629906620,
+        629946036,
+        7131308
+      ],
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Zombies",
+      "IncrementalSoundTime": "5 40  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.2,
+        "JumpPowerMultiplier": 0.85,
+        "RunSpeedMultiplier": 1.25,
+        "TagCooldown": 1.75
+      },
+      "PantsColor": "0.411765, 0.262745, 0.164706 - (Color3)",
+      "PluralName": "SPRINTERS",
+      "RoleText": "SPRINTER ZOMBIE",
+      "ShirtColor": "0.411765, 0.298039, 0.117647 - (Color3)",
+      "SkinColor": "0.682353, 0.768627, 0.52549 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.537255, 1, 0.00784314 - (Color3)",
+      "TextOuterColor": "0.545098, 0.792157, 0.00784314 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Freezer": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Freeze",
+      "Color": "0, 0.819608, 1 - (Color3)",
+      "DescText": "freeze the RUNNERS!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://104262233004501"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://92593867950219"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://92593867950219"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://104262233004501"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 2,
+        "TagCooldown": 0.7142857142857143
+      },
+      "PantsColor": "0.45098, 0.698039, 0.745098 - (Color3)",
+      "PluralName": "FREEZERS",
+      "RoleText": "FREEZER",
+      "ShirtColor": "0.466667, 0.956863, 1 - (Color3)",
+      "TextColor": "0.00392157, 0.819608, 1 - (Color3)",
+      "TextOuterColor": "0.752941, 0.968627, 1 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Frozen": {
+      "BecomeShakeIntensity": 50,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Frozen",
+      "Booleans": {
+        "DisableSliding": true,
+        "DontPlayTagAnimation": true
+      },
+      "Color": "0.47451, 0.835294, 1 - (Color3)",
+      "DescText": "get fellow runners to THAW you out!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": {
+        "TagPlayerKnockback": 3
+      },
+      "NameTagMinHealthColor": "0, 1, 1 - (Color3)",
+      "PantsColor": "0.188235, 0.407843, 0.486275 - (Color3)",
+      "PluralName": "FROZEN",
+      "RoleOutfit": "ReplicatedStorage.Outfits.FrozenBlock",
+      "RoleText": "FROZEN",
+      "ShirtColor": "0.0901961, 0.517647, 0.67451 - (Color3)",
+      "TextColor": "0, 1, 1 - (Color3)",
+      "TextOuterColor": "0, 0.666667, 0.666667 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        },
+        {
+          "Name": "AudioFlanger",
+          "Properties": {
+            "Depth": 0.25,
+            "Mix": 0.8,
+            "Rate": 6
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "HighGain": -80,
+            "LowGain": 8,
+            "MidGain": -15
+          }
+        }
+      ],
+      "YouAreText": "YOU HAVE BEEN"
+    },
+    "FrozenBlue": {
+      "BecomeShakeIntensity": 50,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Frozen",
+      "Booleans": {
+        "DisableSliding": true,
+        "DontPlayTagAnimation": true
+      },
+      "Color": "0.415686, 0.462745, 1 - (Color3)",
+      "DescText": "get fellow BLUE to THAW you out!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": {
+        "TagPlayerKnockback": 3
+      },
+      "NameTagMinHealthColor": "0, 1, 1 - (Color3)",
+      "PantsColor": "0.32549, 0.337255, 0.486275 - (Color3)",
+      "PluralName": "FROZEN",
+      "RoleOutfit": "ReplicatedStorage.Outfits.FrozenBlock",
+      "RoleText": "FROZEN",
+      "ShirtColor": "0.466667, 0.466667, 0.701961 - (Color3)",
+      "TextColor": "0.619608, 0.709804, 1 - (Color3)",
+      "TextOuterColor": "0.623529, 0.666667, 0.490196 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        },
+        {
+          "Name": "AudioFlanger",
+          "Properties": {
+            "Depth": 0.25,
+            "Mix": 0.8,
+            "Rate": 6
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "HighGain": -80,
+            "LowGain": 8,
+            "MidGain": -15
+          }
+        }
+      ],
+      "YouAreText": "YOU HAVE BEEN"
+    },
+    "FrozenInfected": {
+      "BecomeShakeIntensity": 50,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.InfectPlayer",
+      "Booleans": {
+        "DisableSliding": true
+      },
+      "Color": "0, 1, 0 - (Color3)",
+      "DescText": "get fellow INFECTED to THAW you out!",
+      "FaceDecal": [
+        168332015,
+        133360891,
+        629906620,
+        629946036,
+        7131308
+      ],
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97559602859656"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://105526804895066"
+          }
+        ],
+        "Victim": {
+          "Icon": "rbxassetid://105526804895066"
+        }
+      },
+      "Multipliers": {
+        "TagPlayerKnockback": 3
+      },
+      "NameTagMinHealthColor": "0.156863, 0.729412, 0.176471 - (Color3)",
+      "PantsColor": "0.380392, 0.231373, 0.145098 - (Color3)",
+      "PluralName": "INFECTED",
+      "RoleText": "FROZEN",
+      "ShirtColor": "0.427451, 0.258824, 0.160784 - (Color3)",
+      "SkinColor": "0.631373, 0.768627, 0.54902 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0, 1, 0 - (Color3)",
+      "TextOuterColor": "0, 0.666667, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        },
+        {
+          "Name": "AudioFlanger",
+          "Properties": {
+            "Depth": 0.25,
+            "Mix": 0.8,
+            "Rate": 6
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "HighGain": -80,
+            "LowGain": 8,
+            "MidGain": -15
+          }
+        }
+      ],
+      "YouAreText": "YOU HAVE BEEN"
+    },
+    "FrozenRed": {
+      "BecomeShakeIntensity": 50,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Frozen",
+      "Booleans": {
+        "DisableSliding": true,
+        "DontPlayTagAnimation": true
+      },
+      "Color": "1, 0.462745, 0.415686 - (Color3)",
+      "DescText": "get fellow RED to THAW you out!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": {
+        "TagPlayerKnockback": 3
+      },
+      "NameTagMinHealthColor": "0, 1, 1 - (Color3)",
+      "PantsColor": "0.486275, 0.337255, 0.32549 - (Color3)",
+      "PluralName": "FROZEN",
+      "RoleOutfit": "ReplicatedStorage.Outfits.FrozenBlock",
+      "RoleText": "FROZEN",
+      "ShirtColor": "0.67451, 0.466667, 0.466667 - (Color3)",
+      "TextColor": "1, 0.709804, 0.619608 - (Color3)",
+      "TextOuterColor": "0.490196, 0.666667, 0.623529 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        },
+        {
+          "Name": "AudioFlanger",
+          "Properties": {
+            "Depth": 0.25,
+            "Mix": 0.8,
+            "Rate": 6
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "HighGain": -80,
+            "LowGain": 8,
+            "MidGain": -15
+          }
+        }
+      ],
+      "YouAreText": "YOU HAVE BEEN"
+    },
+    "FrozenShark": {
+      "BecomeShakeIntensity": 50,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Frozen",
+      "Booleans": {
+        "DisableSliding": true,
+        "DontPlayTagAnimation": true
+      },
+      "Color": "0.352941, 0.490196, 0.627451 - (Color3)",
+      "DescText": "wait to be thawed!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://102990808492527"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://105958307901930"
+          }
+        ],
+        "Victim": {
+          "Icon": "rbxassetid://102990808492527"
+        }
+      },
+      "Multipliers": {
+        "TagPlayerKnockback": 3
+      },
+      "NameTagMinHealthColor": "0, 1, 1 - (Color3)",
+      "PantsColor": "0.27451, 0.372549, 0.470588 - (Color3)",
+      "PluralName": "FROZEN",
+      "RoleOutfit": "SharkRole",
+      "RoleText": "FROZEN",
+      "ShirtColor": "0.372549, 0.470588, 0.568627 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "1, 0, 1 - (Color3)",
+          "PantsColor": "0.694118, 0, 0.694118 - (Color3)",
+          "ShirtColor": "1, 0, 1 - (Color3)",
+          "TextColor": "1, 0, 1 - (Color3)",
+          "TextOuterColor": "0.694118, 0, 0.694118 - (Color3)"
+        }
+      },
+      "TextColor": "0.509804, 0.666667, 0.823529 - (Color3)",
+      "TextOuterColor": "0.137255, 0.235294, 0.352941 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        },
+        {
+          "Name": "AudioFlanger",
+          "Properties": {
+            "Depth": 0.25,
+            "Mix": 0.8,
+            "Rate": 6
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "HighGain": -80,
+            "LowGain": 8,
+            "MidGain": -15
+          }
+        }
+      ],
+      "YouAreText": "YOU HAVE BEEN"
+    },
+    "FunnyBomb": {
+      "BecomeShakeAmount": 5,
+      "BecomeShakeIntensity": 50,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.FunnyBomb",
+      "Color": "1, 0.74902, 0 - (Color3)",
+      "DescText": "quick! give it away before it EXPLODES!",
+      "ExplodeAfterRound": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 20,
+        "JumpPowerMultiplier": 1.33,
+        "RunSpeedMultiplier": 2.25,
+        "TagCooldown": 0.05,
+        "TagPlayerKnockback": -3
+      },
+      "PantsColor": "0.737255, 0.486275, 0.235294 - (Color3)",
+      "PluralName": "DEAD PEOPLE THAT WILL DIE VERY SOON",
+      "RoleOutfit": "ReplicatedStorage.Outfits.BBomb",
+      "RoleText": "BOMB",
+      "ShirtColor": "1, 0.705882, 0.117647 - (Color3)",
+      "TextColor": "1, 0.717647, 0 - (Color3)",
+      "TextOuterColor": "0.654902, 0.380392, 0.0627451 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "150": 0.15,
+        "300": 0,
+        "80": 0.75
+      },
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioFlanger",
+          "Properties": {
+            "Depth": 1,
+            "Mix": 1,
+            "Rate": 1.4
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.996
+          }
+        },
+        {
+          "Name": "AudioFader",
+          "Properties": {
+            "Volume": 0.2
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE BASICALLY DEAD"
+    },
+    "Gold": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Royalty",
+      "Color": "1, 0.819608, 0 - (Color3)",
+      "DescText": "1st place!",
+      "Function": "(function)",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://89855481056395"
+          },
+          {
+            "Alpha": 0.3,
+            "Icon": "rbxassetid://127566724826411"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://85449574485988"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://85449574485988"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://89855481056395"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 1.75
+      },
+      "PantsColor": "0.92549, 0.627451, 0.0352941 - (Color3)",
+      "PluralName": "GOLD",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Greed",
+      "RoleOutfitColor": "1, 0.819608, 0 - (Color3)",
+      "RoleText": "GOLD CROWN",
+      "ShirtColor": "1, 0.819608, 0 - (Color3)",
+      "Skins": {
+        "CrownElimination": {
+          "RoleOutfit": "Bomb"
+        },
+        "Hallows": {
+          "DescText": "find and steal a head!",
+          "HeadTransparency": 1,
+          "PluralName": "HEADLESS",
+          "RoleText": "HEADLESS",
+          "YouAreText": "YOU ARE"
+        }
+      },
+      "TextColor": "1, 0.819608, 0 - (Color3)",
+      "TextOuterColor": "0.65098, 0.407843, 0.0784314 - (Color3)",
+      "VIPRoleOutfit": "ReplicatedStorage.Outfits.VeryGreedy",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.04
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "LowGain": -7
+          }
+        }
+      ],
+      "YouAreText": "YOU HAVE THE"
+    },
+    "GoldenEagles": {
+      "Color": "1, 0.705882, 0.294118 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.690196, 0.486275, 0.203922 - (Color3)",
+      "PluralName": "GOLDEN EAGLES",
+      "RoleText": "GOLDEN EAGLES",
+      "ShirtColor": "0.996078, 0.709804, 0.298039 - (Color3)",
+      "TextColor": "1, 0.705882, 0.294118 - (Color3)",
+      "TextOuterColor": "0.745098, 0.592157, 0.286275 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "GreenGoblins": {
+      "Color": "0.662745, 0.815686, 0.556863 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.541176, 0.694118, 0.435294 - (Color3)",
+      "PluralName": "GREEN GOBLINS",
+      "RoleText": "GREEN GOBLINS",
+      "ShirtColor": "0.666667, 0.819608, 0.560784 - (Color3)",
+      "TextColor": "0.662745, 0.815686, 0.556863 - (Color3)",
+      "TextOuterColor": "0.541176, 0.694118, 0.435294 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "GreenTeam": {
+      "Color": "0.00784314, 0.635294, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://102110221074825"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://108101272804888"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://108101272804888"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://102110221074825"
+          }
+        ]
+      },
+      "PantsColor": "0, 0.45098, 0.0745098 - (Color3)",
+      "PluralName": "GREEN TEAM",
+      "RoleText": "GREEN TEAM",
+      "ShirtColor": "0, 0.498039, 0 - (Color3)",
+      "TextColor": "0.164706, 0.619608, 0 - (Color3)",
+      "TextOuterColor": "0.0156863, 0.333333, 0 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "GreenTeamPaintball": {
+      "Color": "0.00784314, 0.635294, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://102110221074825"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://108101272804888"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://108101272804888"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://102110221074825"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 0.75,
+        "MoveSmoothing": 0.75,
+        "RunSpeedMultiplier": 0.9
+      },
+      "PantsColor": "0, 0.45098, 0.0745098 - (Color3)",
+      "PluralName": "GREEN TEAM",
+      "RoleOutfit": "paintball",
+      "RoleText": "GREEN TEAM",
+      "ShirtColor": "0, 0.498039, 0 - (Color3)",
+      "TextColor": "0.164706, 0.619608, 0 - (Color3)",
+      "TextOuterColor": "0.0156863, 0.333333, 0 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "GreyHounds": {
+      "Color": "0.419608, 0.407843, 0.407843 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.266667, 0.262745, 0.262745 - (Color3)",
+      "PluralName": "GREY HOUNDS",
+      "RoleText": "GREY HOUNDS",
+      "ShirtColor": "0.396078, 0.388235, 0.388235 - (Color3)",
+      "TextColor": "0.392157, 0.384314, 0.384314 - (Color3)",
+      "TextOuterColor": "0.266667, 0.262745, 0.262745 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Hallows2024_DeadBomb": {
+      "BecomeShakeIntensity": 50,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.BombDead",
+      "CastShadow": false,
+      "ChatColor": "0.760784, 0.760784, 0.760784 - (Color3)",
+      "Color": "1, 1, 1 - (Color3)",
+      "DeadRole": true,
+      "DescText": "you're still in! quick! give it away to another ghost before it EXPLODES!",
+      "ExplodeAfterRound": true,
+      "HideName": true,
+      "ImmuneToEnvironmentalDamage": true,
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Ghosts",
+      "IncrementalSoundTime": "5 120  - (NumberRange)",
+      "Massless": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 3.5,
+        "RunSpeedMultiplier": 1.015,
+        "TagCooldown": 0.8,
+        "TagPlayerKnockback": 2
+      },
+      "NightVision": true,
+      "NightVisionColor": "1, 1, 1 - (Color3)",
+      "NoCollide": true,
+      "PantsColor": "0.572549, 0.603922, 0.603922 - (Color3)",
+      "PluralName": "BOMB",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Hallows2024_DeadBomb",
+      "RoleText": "BOMB",
+      "ShirtColor": "0.941176, 0.992157, 1 - (Color3)",
+      "TextColor": "0.85098, 0.752941, 1 - (Color3)",
+      "TextOuterColor": "0.584314, 0.501961, 0.654902 - (Color3)",
+      "Transparency": 0.55,
+      "VoiceAttenuation": {
+        "0": 1,
+        "150": 0.15,
+        "300": 0,
+        "80": 0.75
+      },
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioReverb",
+          "Properties": {
+            "DecayRatio": 1,
+            "DecayTime": 2,
+            "Density": 1,
+            "Diffusion": 0.4,
+            "DryLevel": -2,
+            "EarlyDelayTime": 0.12,
+            "HighCutFrequency": 20000,
+            "LateDelayTime": 0.04,
+            "LowShelfFrequency": 1500,
+            "ReferenceFrequency": 2500,
+            "WetLevel": -14
+          }
+        },
+        {
+          "Name": "AudioFader",
+          "Properties": {
+            "Volume": 0.75
+          }
+        }
+      ],
+      "YouAreText": "YOU HAVE THE"
+    },
+    "Hallows2024_FFATagger": {
+      "Color": "0.219608, 0.290196, 0.905882 - (Color3)",
+      "DescText": "kill the other players to win the PURGE!",
+      "Multipliers": {
+        "AccelMultiplier": 1.75
+      },
+      "PluralName": "ALONE",
+      "RandomizedClothing": true,
+      "RoleText": "ALONE",
+      "TextColor": "0.219608, 0.290196, 0.905882 - (Color3)",
+      "TextOuterColor": "0.152941, 0.211765, 0.635294 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "Hallows2024_Frozen": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Captured",
+      "Color": "0.294118, 0.294118, 0.294118 - (Color3)",
+      "DescText": "get fellow survivors to FREE you!",
+      "ForceOutfit": "Hallows2024_Saint",
+      "HideHealth": true,
+      "HideName": true,
+      "Multipliers": {
+        "TagPlayerKnockback": 3
+      },
+      "NightVision": true,
+      "NightVisionColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+      "NoAccessories": true,
+      "NoTrails": true,
+      "PantsColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+      "PluralName": "CAPTURED",
+      "RoleText": "CAPTURED",
+      "ShirtColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+      "SkinColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+      "TextColor": "0.294118, 0.294118, 0.294118 - (Color3)",
+      "TextOuterColor": "0.176471, 0.176471, 0.176471 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "Hallows2024_Ghost": {
+      "BecomeShakeIntensity": 50,
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Dead",
+      "CastShadow": false,
+      "ChatColor": "0.760784, 0.760784, 0.760784 - (Color3)",
+      "Color": "1, 1, 1 - (Color3)",
+      "DeadRole": true,
+      "DescText": "you're still in! avoid getting the BOMB!",
+      "HideName": true,
+      "ImmuneToEnvironmentalDamage": true,
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Ghosts",
+      "IncrementalSoundTime": "5 120  - (NumberRange)",
+      "Massless": true,
+      "NightVision": true,
+      "NightVisionColor": "1, 1, 1 - (Color3)",
+      "NoCollide": true,
+      "PantsColor": "0.572549, 0.603922, 0.603922 - (Color3)",
+      "PluralName": "DEAD",
+      "RoleText": "GHOST",
+      "ShirtColor": "0.941176, 0.992157, 1 - (Color3)",
+      "TextColor": "0.796078, 0.843137, 1 - (Color3)",
+      "TextOuterColor": "0.541176, 0.592157, 0.654902 - (Color3)",
+      "Transparency": 0.55,
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioReverb",
+          "Properties": {
+            "DecayRatio": 1,
+            "DecayTime": 2,
+            "Density": 1,
+            "Diffusion": 0.4,
+            "DryLevel": -2,
+            "EarlyDelayTime": 0.12,
+            "HighCutFrequency": 20000,
+            "LateDelayTime": 0.04,
+            "LowShelfFrequency": 1500,
+            "ReferenceFrequency": 2500,
+            "WetLevel": -14
+          }
+        },
+        {
+          "Name": "AudioFader",
+          "Properties": {
+            "Volume": 0.75
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Saint": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Saint",
+      "Color": "0.490196, 0.490196, 0.490196 - (Color3)",
+      "DefaultOutfit": "Hallows2024_Saint",
+      "DescText": "you can only move when others can't see you! KILL them all!",
+      "HideHealth": true,
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://113693899257682"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://97612259867672"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97612259867672"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://113693899257682"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Saint",
+      "IncrementalSoundTime": "1 1.5  - (NumberRange)",
+      "NightVision": true,
+      "NightVisionColor": "1, 1, 1 - (Color3)",
+      "NoAccessories": true,
+      "NoTrails": true,
+      "PantsColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+      "PluralName": "SAINTS",
+      "RoleText": "SAINT",
+      "ShirtColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+      "SkinColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+      "TextColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+      "TextOuterColor": "0.294118, 0.294118, 0.294118 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Skeleton": {
+      "Color": "1, 0.878431, 0.384314 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "ForceOutfit": "Hallows2024_Skeleton",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://84998878473254"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://136122887257245"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://136122887257245"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://84998878473254"
+          }
+        ]
+      },
+      "PluralName": "SKELETONS",
+      "RoleText": "SKELETON",
+      "ShirtColor": "1, 0.807843, 0.423529 - (Color3)",
+      "TextColor": "1, 0.921569, 0.643137 - (Color3)",
+      "TextOuterColor": "0.694118, 0.643137, 0.478431 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Slasher1": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Slasher",
+      "Color": "0.188235, 0, 0 - (Color3)",
+      "DescText": "go to SLEEP. kill them all!",
+      "ForceOutfit": "Hallows2024_JeffTheKiller",
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://113693899257682"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://97612259867672"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97612259867672"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://113693899257682"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Slasher",
+      "IncrementalSoundTime": "15 45  - (NumberRange)",
+      "NightVision": true,
+      "NightVisionColor": "1, 1, 1 - (Color3)",
+      "PantsColor": "1, 1, 1 - (Color3)",
+      "PluralName": "SLASHERS",
+      "RoleText": "SLASHER",
+      "ShirtColor": "1, 1, 1 - (Color3)",
+      "Substitute": "Slasher",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Jeff",
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.392157, 0, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Slasher2": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Slasher",
+      "Color": "0.423529, 0.780392, 0.368627 - (Color3)",
+      "DescText": "INVADING from SPACE. kill them all!",
+      "ForceOutfit": "Roswell",
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://113693899257682"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://97612259867672"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97612259867672"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://113693899257682"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Slasher",
+      "IncrementalSoundTime": "15 45  - (NumberRange)",
+      "NightVision": true,
+      "NightVisionColor": "0, 1, 0 - (Color3)",
+      "PantsColor": "0.25, 0.25, 0.25 - (Color3)",
+      "PluralName": "SLASHERS",
+      "RoleText": "SLASHER",
+      "ShirtColor": "0.35, 0.35, 0.35 - (Color3)",
+      "Substitute": "Slasher",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.392157, 0, 0 - (Color3)",
+      "VignetteColor": "0.188235, 0, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Slasher3": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Slasher",
+      "Color": "0.00392157, 0.137255, 1 - (Color3)",
+      "DescText": "EAT HUMANS. kill them all!",
+      "ForceOutfit": "Hallows2024_EyelessJack",
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://113693899257682"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://97612259867672"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97612259867672"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://113693899257682"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Slasher",
+      "IncrementalSoundTime": "15 45  - (NumberRange)",
+      "NightVision": true,
+      "NightVisionColor": "0, 0, 1 - (Color3)",
+      "PantsColor": "0.25, 0.25, 0.25 - (Color3)",
+      "PluralName": "SLASHERS",
+      "RoleText": "SLASHER",
+      "ShirtColor": "0.35, 0.35, 0.35 - (Color3)",
+      "Substitute": "Slasher",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Jack",
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.392157, 0, 0 - (Color3)",
+      "VignetteColor": "0.188235, 0, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Slasher4": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Wow",
+      "Color": "1, 0, 0.0156863 - (Color3)",
+      "DescText": "SMILE. kill them all!",
+      "ForceOutfit": "Hallows2024_SmileDog",
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://113693899257682"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://97612259867672"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97612259867672"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://113693899257682"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Slasher",
+      "IncrementalSoundTime": "15 45  - (NumberRange)",
+      "NightVision": true,
+      "NightVisionColor": "1, 0, 0 - (Color3)",
+      "PantsColor": "0.25, 0.25, 0.25 - (Color3)",
+      "PluralName": "SLASHERS",
+      "RoleText": "SLASHER",
+      "ShirtColor": "0.35, 0.35, 0.35 - (Color3)",
+      "Substitute": "Slasher",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.392157, 0, 0 - (Color3)",
+      "VignetteColor": "0.188235, 0, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Slasher5": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Slasher",
+      "Color": "1, 0.584314, 0 - (Color3)",
+      "DescText": "REVENGE. kill them all!",
+      "ForceOutfit": "Hallows2024_Jason",
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://113693899257682"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://97612259867672"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97612259867672"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://113693899257682"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Slasher",
+      "IncrementalSoundTime": "15 45  - (NumberRange)",
+      "NightVision": true,
+      "NightVisionColor": "1, 0.74902, 0 - (Color3)",
+      "PantsColor": "0.25, 0.25, 0.25 - (Color3)",
+      "PluralName": "SLASHERS",
+      "RoleText": "SLASHER",
+      "ShirtColor": "0.35, 0.35, 0.35 - (Color3)",
+      "Substitute": "Slasher",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Jason",
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.392157, 0, 0 - (Color3)",
+      "VignetteColor": "0.188235, 0, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Slasher6": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Slasher",
+      "Color": "0.717647, 0, 1 - (Color3)",
+      "DescText": "FIND my PAGES. kill them all!",
+      "ForceOutfit": "Hallows2024_Slenderman",
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://113693899257682"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://97612259867672"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97612259867672"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://113693899257682"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Slasher",
+      "IncrementalSoundTime": "15 45  - (NumberRange)",
+      "NightVision": true,
+      "NightVisionColor": "0.7, 0, 1 - (Color3)",
+      "PantsColor": "0.25, 0.25, 0.25 - (Color3)",
+      "PluralName": "SLASHERS",
+      "RoleText": "SLASHER",
+      "ShirtColor": "0.35, 0.35, 0.35 - (Color3)",
+      "Substitute": "Slasher",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Slender",
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.392157, 0, 0 - (Color3)",
+      "VignetteColor": "0.188235, 0, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Witch": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Witch",
+      "Color": "0.313726, 0, 0.352941 - (Color3)",
+      "DescText": "run and survive! you can use POTIONS!",
+      "HighlightColor": "0.85098, 0, 1 - (Color3)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.85,
+        "HeadSizeMultiplier": 1,
+        "JumpPowerMultiplier": 1.22,
+        "RunSpeedMultiplier": 1.026,
+        "SizeMultiplier": 1.2,
+        "TagCooldown": 1.1764705882352942,
+        "TagKnockback": 1.6,
+        "WindowSmashMultiplier": -2
+      },
+      "PantsColor": "0.0352941, 0.00784314, 0.0470588 - (Color3)",
+      "PluralName": "WITCHES",
+      "RoleOutfit": "Hallows2024_WitchHat",
+      "RoleText": "WITCH",
+      "ShirtColor": "0.305882, 0, 0.384314 - (Color3)",
+      "TextColor": "0.564706, 0, 0.666667 - (Color3)",
+      "TextOuterColor": "0.133333, 0, 0.188235 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.92
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.2
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "Hallows2024_Zombie": {
+      "Color": "0, 1, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "FaceDecal": [
+        168332015,
+        133360891,
+        629906620,
+        629946036,
+        7131308
+      ],
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://102110221074825"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://108101272804888"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://108101272804888"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://102110221074825"
+          }
+        ]
+      },
+      "PantsColor": "0.380392, 0.231373, 0.145098 - (Color3)",
+      "PluralName": "ZOMBIES",
+      "RoleText": "ZOMBIE",
+      "ShirtColor": "0.427451, 0.258824, 0.160784 - (Color3)",
+      "SkinColor": "0.631373, 0.768627, 0.54902 - (Color3)",
+      "TextColor": "0, 1, 0 - (Color3)",
+      "TextOuterColor": "0, 0.666667, 0 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Haunter": {
+      "Color": "0.470588, 0.345098, 0.345098 - (Color3)",
+      "DescText": "Swarm the SURVIVORS. The SLASHER is your ally.",
+      "FadeInDistance": 25,
+      "FadeInThreshold": 25,
+      "HideName": true,
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Ghosts",
+      "IncrementalSoundTime": "15 60  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.9,
+        "TagCooldown": 1.25,
+        "TagKnockback": 0.35
+      },
+      "NightVision": true,
+      "NightVisionColor": "0.494118, 0.117647, 0.196078 - (Color3)",
+      "PantsColor": "0.235294, 0.168627, 0.168627 - (Color3)",
+      "PluralName": "HAUNTERS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.SlasherClaws",
+      "RoleText": "HAUNTER",
+      "ShirtColor": "0.431373, 0.329412, 0.333333 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.427451, 0.427451, 0.427451 - (Color3)",
+      "TextOuterColor": "0.203922, 0.203922, 0.203922 - (Color3)",
+      "Transparency": 0.65,
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.95
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.2,
+            "Rate": 12
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "HiddenBeing": {
+      "Color": "0.196078, 0, 0 - (Color3)",
+      "DescText": "stalk the RUNNERS!",
+      "HideName": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 2.5
+      },
+      "PantsColor": "0, 0, 0 - (Color3)",
+      "PluralName": "HIDDEN BEINGS",
+      "RoleText": "HIDDEN BEING",
+      "ShirtColor": "0, 0, 0 - (Color3)",
+      "SkinColor": "0, 0, 0 - (Color3)",
+      "TextColor": "0, 0, 0 - (Color3)",
+      "TextOuterColor": "0.666667, 0, 0 - (Color3)",
+      "Transparency": 0.98,
+      "YouAreText": "YOU ARE A"
+    },
+    "HiddenSlasher": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.HiddenSlasher",
+      "CastShadow": false,
+      "Color": "0.188235, 0.027451, 0.0784314 - (Color3)",
+      "DescText": "use the darkness, hunt your PREY.",
+      "FadeInDistance": 35,
+      "FadeInThreshold": 35,
+      "HideName": true,
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Slasher",
+      "IncrementalSoundTime": "20 50  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.85,
+        "JumpPowerMultiplier": 1.35,
+        "RollBoostMultiplier": 0.75,
+        "RollSpeedMultiplier": 0.75,
+        "TagCooldown": 2
+      },
+      "NightVision": true,
+      "NightVisionColor": "0.807843, 0, 0.235294 - (Color3)",
+      "PantsColor": "0.0705882, 0.0156863, 0.0156863 - (Color3)",
+      "PluralName": "HIDDEN SLASHERS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.SlasherClaws",
+      "RoleText": "SLASHER",
+      "ShirtColor": "0.415686, 0.0235294, 0.0980392 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.262745, 0, 0.117647 - (Color3)",
+      "Transparency": 0.35,
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "Hider": {
+      "Color": "0.866667, 0.921569, 1 - (Color3)",
+      "DescText": "go hide from this guy",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.9,
+        "TagPartKnockback": 1.25,
+        "TagPlayerKnockback": 0.75
+      },
+      "PantsColor": "0.196078, 0.352941, 0.509804 - (Color3)",
+      "PluralName": "HIDERS",
+      "RandomizedClothing": true,
+      "RoleText": "HIDER",
+      "ShirtColor": "0.0392157, 0.431373, 0.67451 - (Color3)",
+      "TextColor": "0.866667, 0.988235, 1 - (Color3)",
+      "TextOuterColor": "0.537255, 0.67451, 0.67451 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "10": 0.9,
+        "40": 0
+      },
+      "YouAreText": "YOU ARE A"
+    },
+    "HotBomb": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Bomb",
+      "Color": "0.905882, 0.423529, 0 - (Color3)",
+      "DescText": "this thing could explode any second!",
+      "ExplodeAfterRound": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130473008122076"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://91023773303978"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130473008122076"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://91023773303978"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.BombTick",
+      "IncrementalSoundTime": 1,
+      "Multipliers": {
+        "AccelerationMultiplier": 2,
+        "RunSpeedMultiplier": 1.1,
+        "TagCooldown": 0.9,
+        "TagPlayerKnockback": 1.15
+      },
+      "PantsColor": "0.317647, 0.298039, 0.188235 - (Color3)",
+      "PluralName": "POTATOES",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Potato",
+      "RoleText": "HOT POTATO",
+      "ShirtColor": "0.388235, 0.364706, 0.231373 - (Color3)",
+      "TextColor": "1, 0.509804, 0.109804 - (Color3)",
+      "TextOuterColor": "0.505882, 0.235294, 0 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "150": 0.15,
+        "300": 0,
+        "80": 0.75
+      },
+      "YouAreText": "YOU HAVE THE"
+    },
+    "Hunter": {
+      "Color": "0.239216, 0.392157, 0.176471 - (Color3)",
+      "DescText": "kill the JUGGERNAUT!",
+      "Icons": {
+        "Tagger": {
+          "Icon": "rbxassetid://73048240293988"
+        },
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://73048240293988"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://101110693985422"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 3,
+        "TagCooldown": 0.8695652173913044,
+        "TagKnockback": 0.75
+      },
+      "PantsColor": "0.141176, 0.203922, 0.0941176 - (Color3)",
+      "PluralName": "HUNTERS",
+      "RoleText": "HUNTER",
+      "ShirtColor": "0.239216, 0.392157, 0.176471 - (Color3)",
+      "TextColor": "0.239216, 0.392157, 0.176471 - (Color3)",
+      "TextOuterColor": "0.192157, 0.313726, 0.141176 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Impostor": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.RoleReveal",
+      "BecomeTime": 5,
+      "Booleans": {
+        "DontPlayTagAnimation": true,
+        "MuteDefaultSwingSound": true
+      },
+      "Color": "1, 0, 0 - (Color3)",
+      "DescText": "murder.",
+      "Footsteps": "ReplicatedStorage.Sounds.Footsteps.AmongUs",
+      "ForceOutfit": "amongus",
+      "HideName": true,
+      "HideTagFeed": true,
+      "LeaderboardColor": "0.541176, 0.988235, 0.988235 - (Color3)",
+      "Multipliers": {
+        "GravityMultiplier": 1.1,
+        "RunSpeedMultiplier": 0.65,
+        "TagCooldown": 2.5,
+        "TagPlayerKnockback": 0
+      },
+      "MuteDefaultBecomeSound": true,
+      "PantsColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+      "PluralName": "IMPOSTORS",
+      "RandomizedClothing": true,
+      "RoleText": "IMPOSTOR",
+      "ShirtColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+      "Substitute": "Crewmate",
+      "TextColor": "1, 0, 0 - (Color3)",
+      "TextOuterColor": "0.384314, 0, 0 - (Color3)",
+      "UsesAppearanceOf": "Crewmate",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.1
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE AN"
+    },
+    "Infected": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.InfectPlayer",
+      "Color": "0, 1, 0 - (Color3)",
+      "DescText": "infect the RUNNERS!",
+      "FaceDecal": [
+        168332015,
+        133360891,
+        629906620,
+        629946036,
+        7131308
+      ],
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97559602859656"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://105526804895066"
+          }
+        ],
+        "Victim": {
+          "Icon": "rbxassetid://105526804895066"
+        }
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Zombies",
+      "IncrementalSoundTime": "10 30  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.4,
+        "JumpPowerMultiplier": 0.95,
+        "TagCooldown": 2.3,
+        "TagPlayerKnockback": 0.9
+      },
+      "PantsColor": "0.380392, 0.231373, 0.145098 - (Color3)",
+      "PluralName": "INFECTED",
+      "RoleText": "INFECTED",
+      "ShirtColor": "0.427451, 0.258824, 0.160784 - (Color3)",
+      "SkinColor": "0.631373, 0.768627, 0.54902 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0, 1, 0 - (Color3)",
+      "TextOuterColor": "0, 0.666667, 0 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "InfectedRunner": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.SickPlayer",
+      "BecomeTime": 3,
+      "Color": "0.478431, 0.8, 0.607843 - (Color3)",
+      "DescText": "find a MEDIC fast to be saved!",
+      "FaceDecal": 7131308,
+      "Multipliers": {
+        "AccelerationMultiplier": 0.75,
+        "TagCooldown": 1.35
+      },
+      "PantsColor": "0.223529, 0.470588, 0.509804 - (Color3)",
+      "PluralName": "DISEASED",
+      "RoleText": "SICK",
+      "ShirtColor": "0.0313726, 0.67451, 0.576471 - (Color3)",
+      "SkinColor": "0.733333, 0.768627, 0.584314 - (Color3)",
+      "TextColor": "0.564706, 1, 0.431373 - (Color3)",
+      "TextOuterColor": "0.513726, 0.666667, 0.662745 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "Juggernaut": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Juggernaut",
+      "Color": "0.0392157, 0, 0.352941 - (Color3)",
+      "DescText": "run and survive! you can pick off lonely HUNTERS.",
+      "HighlightColor": "0.580392, 0.160784, 1 - (Color3)",
+      "Icons": {
+        "Tagger": {
+          "Icon": "rbxassetid://76234174708477"
+        },
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://76234174708477"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://103292843396583"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 0.85,
+        "HeadSizeMultiplier": 1,
+        "JumpPowerMultiplier": 1.22,
+        "RunSpeedMultiplier": 1.026,
+        "SizeMultiplier": 1.2,
+        "TagCooldown": 1.1764705882352942,
+        "TagKnockback": 1.6,
+        "WindowSmashMultiplier": -2
+      },
+      "PantsColor": "0.00784314, 0.0117647, 0.0470588 - (Color3)",
+      "PluralName": "JUGGERNAUTS",
+      "RoleText": "JUGGERNAUT",
+      "ShirtColor": "0.0627451, 0, 0.384314 - (Color3)",
+      "TextColor": "0.164706, 0, 0.666667 - (Color3)",
+      "TextOuterColor": "0.0117647, 0, 0.188235 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.92
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.2
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "JumpingInfected": {
+      "Animations": [],
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.InfectPlayer",
+      "Color": "0.215686, 0.945098, 0.262745 - (Color3)",
+      "DescText": "you are slightly slower, but can jump high!",
+      "FaceDecal": [
+        168332015,
+        133360891,
+        629906620,
+        629946036,
+        7131308
+      ],
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Zombies",
+      "IncrementalSoundTime": "15 40  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.75,
+        "JumpPowerMultiplier": 1.5,
+        "MomentumDecayMultiplier": 0.85,
+        "MomentumMultiplier": 1.3,
+        "RollBoostMultiplier": 0.75,
+        "RollSpeedMultiplier": 1,
+        "RunSpeedMultiplier": 0.925,
+        "TagCooldown": 0.95,
+        "TagPlayerKnockback": 1.25
+      },
+      "PantsColor": "0.411765, 0.321569, 0.219608 - (Color3)",
+      "PluralName": "LEAPERS",
+      "RoleText": "LEAPER ZOMBIE",
+      "ShirtColor": "0.411765, 0.266667, 0.207843 - (Color3)",
+      "SkinColor": "0.580392, 0.768627, 0.705882 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.168627, 1, 0.294118 - (Color3)",
+      "TextOuterColor": "0.184314, 0.666667, 0.360784 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "KingCombatInitiation": {
+      "Animations": {
+        "Fall": "Roles.King.Fall",
+        "Jump1": [
+          "Roles.King.Jump",
+          {
+            "Jump": "(function)"
+          }
+        ],
+        "Jump2": [
+          "Roles.King.Jump",
+          {
+            "Jump": "(function)"
+          }
+        ],
+        "Land": [
+          "Roles.King.Land",
+          {
+            "Land": "(function)"
+          }
+        ],
+        "Run": [
+          "Roles.King.Run",
+          {
+            "Step": "(function)"
+          }
+        ]
+      },
+      "BecomeSound": "ReplicatedStorage.Sounds.King.Intro",
+      "Booleans": {
+        "DisableCrouching": true,
+        "DisableRolling": true,
+        "DisableSliding": true,
+        "DisableTagging": true,
+        "DisableVaulting": true,
+        "DontPlayTagAnimation": true,
+        "MuteDefaultSwingSound": true
+      },
+      "Color": "1, 0, 0 - (Color3)",
+      "DescText": "KILL all the RUNNERS!",
+      "ForceOutfit": "King",
+      "Multipliers": {
+        "JumpCooldown": 4,
+        "JumpPowerMultiplier": 3,
+        "MoveSmoothing": 0.95,
+        "RangeMultiplier": 4,
+        "RunSpeedMultiplier": 1,
+        "ScaleMultiplier": 4,
+        "TagKnockback": 3,
+        "TagRayNumber": 18,
+        "TagRayRows": 2,
+        "TagRaySpread": 8,
+        "TurnSmoothing": 0.95,
+        "WalkSpeedMultiplier": 1
+      },
+      "NoCosmetics": true,
+      "NoParticles": true,
+      "NoTrails": true,
+      "PantsColor": "0.878431, 0, 0 - (Color3)",
+      "PluralName": "KING",
+      "RoleText": "KING",
+      "ShirtColor": "1, 0, 0 - (Color3)",
+      "TextColor": "1, 0, 0 - (Color3)",
+      "TextOuterColor": "0.878431, 0, 0 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "100": 0.75,
+        "200": 0.15,
+        "360": 0
+      },
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.96
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.12,
+            "Mix": 1,
+            "Rate": 14
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE"
+    },
+    "KingWin": {
+      "ArmsColor": "0, 0, 0 - (Color3)",
+      "BecomeSound": "ReplicatedStorage.Sounds.King.Grunt",
+      "Color": "1, 0, 0 - (Color3)",
+      "DescText": "BOAST your VICTORY!",
+      "ForceOutfit": "KingWin",
+      "NoCosmetics": true,
+      "NoParticles": true,
+      "NoTrails": true,
+      "PantsColor": "0, 0, 0 - (Color3)",
+      "PluralName": "KING",
+      "RoleText": "YOU WIN!",
+      "ShirtColor": "1, 0, 0 - (Color3)",
+      "TextColor": "1, 0, 0 - (Color3)",
+      "TextOuterColor": "0.878431, 0, 0 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "100": 0.75,
+        "200": 0.15,
+        "360": 0
+      },
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.96
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.12,
+            "Mix": 1,
+            "Rate": 14
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE KING"
+    },
+    "Knight": {
+      "BecomeSound": "ReplicatedStorage.Sounds.Tools.Sword",
+      "Booleans": {
+        "EnableParrying": true
+      },
+      "Color": "0.615686, 0.701961, 0.756863 - (Color3)",
+      "DescText": "protect the CROWN and fend off the PEASANTS!",
+      "Multipliers": {
+        "AccelerationMultiplier": 1.5,
+        "TagCooldown": 1,
+        "TagPlayerKnockback": 1.75
+      },
+      "PantsColor": "0.34902, 0.368627, 0.486275 - (Color3)",
+      "PluralName": "KNIGHTS",
+      "RoleText": "KNIGHT",
+      "ShirtColor": "0.517647, 0.572549, 0.658824 - (Color3)",
+      "TextColor": "0.752941, 0.796078, 0.831373 - (Color3)",
+      "TextOuterColor": "0.847059, 0.898039, 0.960784 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "LavenderLlamas": {
+      "Color": "0.647059, 0.709804, 1 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.454902, 0.466667, 0.67451 - (Color3)",
+      "PluralName": "LAVENDER LLAMAS",
+      "RoleText": "LAVENDER LLAMAS",
+      "ShirtColor": "0.643137, 0.713726, 0.996078 - (Color3)",
+      "TextColor": "0.647059, 0.709804, 1 - (Color3)",
+      "TextOuterColor": "0.509804, 0.513726, 0.745098 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Legendary": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.AnimePowerup",
+      "Color": "0.184314, 1, 0 - (Color3)",
+      "DescText": "CRUSH YOUR ENEMIES",
+      "HighlightColor": "0, 1, 0.164706 - (Color3)",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.1,
+        "HeadSizeMultiplier": 1,
+        "JumpPowerMultiplier": 1.6,
+        "RunSpeedMultiplier": 2,
+        "ScaleMultiplier": 1.2,
+        "SizeMultiplier": 1,
+        "TagCooldown": 1.1764705882352942,
+        "TagKnockback": 2.5,
+        "WindowSmashMultiplier": -2
+      },
+      "PantsColor": "0.203922, 0.509804, 0.196078 - (Color3)",
+      "PluralName": "LEGENDARY JUGGERNAUTS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.OVERPOWERED",
+      "RoleText": "LEGENDARY JUGGERNAUT",
+      "ShirtColor": "0.0509804, 0.67451, 0.0745098 - (Color3)",
+      "TextColor": "0.215686, 1, 0 - (Color3)",
+      "TextOuterColor": "0, 1, 0.0313726 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.92
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.2
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE"
+    },
+    "Loading": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.RoleReveal",
+      "BecomeTime": 5,
+      "Booleans": {
+        "DontPlayTagAnimation": true,
+        "EnableFlying": true,
+        "MuteDefaultSwingSound": true
+      },
+      "CastShadow": false,
+      "Color": "1, 1, 1 - (Color3)",
+      "DeadRole": true,
+      "DescText": "wait",
+      "DontShowChangeScreen": true,
+      "HideName": true,
+      "HideOnLeaderboard": true,
+      "Massless": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 2,
+        "TagPlayerKnockback": 0
+      },
+      "MuteDefaultBecomeSound": true,
+      "NightVision": true,
+      "NoCollide": true,
+      "NoOutfits": true,
+      "NoTrails": true,
+      "PantsColor": "1, 1, 1 - (Color3)",
+      "PluralName": "LOADING",
+      "RoleText": "LOADING",
+      "ShirtColor": "1, 1, 1 - (Color3)",
+      "SpawnOnChange": true,
+      "TextColor": "1, 1, 1 - (Color3)",
+      "TextOuterColor": "0.560784, 0.560784, 0.560784 - (Color3)",
+      "Transparency": 1,
+      "YouAreText": "YOU ARE"
+    },
+    "Medic": {
+      "Color": "0.741176, 1, 0.960784 - (Color3)",
+      "DescText": "heal the INFECTED!",
+      "Multipliers": {
+        "AccelerationMultiplier": 2.5
+      },
+      "PantsColor": "0.666667, 0.784314, 0.780392 - (Color3)",
+      "PluralName": "MEDICS",
+      "RoleText": "MEDIC",
+      "ShirtColor": "0.419608, 0.729412, 1 - (Color3)",
+      "TextColor": "0.858824, 0.94902, 1 - (Color3)",
+      "TextOuterColor": "0.32549, 0.501961, 0.666667 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "MidnightOwls": {
+      "Color": "0.0705882, 0.0156863, 0.184314 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.0862745, 0.0509804, 0.207843 - (Color3)",
+      "PluralName": "MIDNIGHT OWLS",
+      "RoleText": "MIDNIGHT OWLS",
+      "ShirtColor": "0.0745098, 0.0196078, 0.188235 - (Color3)",
+      "TextColor": "0.0705882, 0.0156863, 0.184314 - (Color3)",
+      "TextOuterColor": "0.0313726, 0.00784314, 0.0823529 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Minnow": {
+      "Color": "0, 0.34902, 1 - (Color3)",
+      "DescText": "run from the TAGGERS!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": [],
+      "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+      "PluralName": "MINNOWS",
+      "RoleText": "MINNOW",
+      "ShirtColor": "0.0392157, 0.45098, 0.686275 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "0, 1, 0 - (Color3)",
+          "PantsColor": "0, 0.694118, 0 - (Color3)",
+          "ShirtColor": "0, 1, 0 - (Color3)",
+          "TextColor": "0, 1, 0 - (Color3)",
+          "TextOuterColor": "0, 0.694118, 0 - (Color3)"
+        }
+      },
+      "TextColor": "0, 0.784314, 1 - (Color3)",
+      "TextOuterColor": "0, 0.45098, 1 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "MintGeese": {
+      "Color": "0.690196, 1, 0.690196 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.462745, 0.713726, 0.447059 - (Color3)",
+      "PluralName": "MINT GEESE",
+      "RoleText": "MINT GEESE",
+      "ShirtColor": "0.694118, 0.996078, 0.694118 - (Color3)",
+      "TextColor": "0.690196, 1, 0.690196 - (Color3)",
+      "TextOuterColor": "0.466667, 0.67451, 0.466667 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Monarch": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Royalty",
+      "Color": "0.541176, 0.00784314, 0.65098 - (Color3)",
+      "DescText": "solidify your rule!",
+      "Multipliers": {
+        "AccelerationMultiplier": 3,
+        "TagCooldown": 0.6,
+        "TagPlayerKnockback": 1.75
+      },
+      "PantsColor": "0.392157, 0.0705882, 0.713726 - (Color3)",
+      "PluralName": "MONARCHS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.ColorCrown",
+      "RoleText": "MONARCH",
+      "ShirtColor": "0.564706, 0, 0.890196 - (Color3)",
+      "TextColor": "0.541176, 0.00784314, 0.65098 - (Color3)",
+      "TextOuterColor": "0.345098, 0.00392157, 0.423529 - (Color3)",
+      "VIPRoleOutfit": "ReplicatedStorage.Outfits.VIPColorCrown",
+      "YouAreText": "YOU ARE"
+    },
+    "NavyWhales": {
+      "Color": "0.192157, 0.203922, 0.462745 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.145098, 0.152941, 0.345098 - (Color3)",
+      "PluralName": "NAVY WHALES",
+      "RoleText": "NAVY WHALES",
+      "ShirtColor": "0.188235, 0.207843, 0.466667 - (Color3)",
+      "TextColor": "0.192157, 0.203922, 0.462745 - (Color3)",
+      "TextOuterColor": "0.152941, 0.160784, 0.364706 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Neutral": {
+      "Color": "0.721569, 0.721569, 0.721569 - (Color3)",
+      "DescText": "get someone to bring you onto their team!",
+      "HighlightColor": "1, 1, 1 - (Color3)",
+      "ImmuneToEnvironmentalDamage": true,
+      "NoCosmetics": true,
+      "PantsColor": "0.329412, 0.34902, 0.34902 - (Color3)",
+      "PluralName": "NEUTRAL",
+      "RoleText": "NEUTRAL",
+      "SeeDeadPlayers": true,
+      "ShirtColor": "0.666667, 0.666667, 0.666667 - (Color3)",
+      "TextColor": "0.509804, 0.509804, 0.509804 - (Color3)",
+      "TextOuterColor": "0.666667, 0.666667, 0.666667 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "Noob": {
+      "Color": "0.960784, 0.803922, 0.188235 - (Color3)",
+      "DescText": "oof",
+      "HideName": true,
+      "NoAccessories": true,
+      "NoOutfits": true,
+      "NoPants": true,
+      "NoShirt": true,
+      "NoShirtGraphic": true,
+      "PantsColor": "0.643137, 0.741176, 0.278431 - (Color3)",
+      "PluralName": "NOOBS",
+      "RoleText": "NOOB",
+      "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+      "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+      "TextColor": "0.643137, 0.741176, 0.278431 - (Color3)",
+      "TextOuterColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Nuke": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Bomb",
+      "Color": "0, 1, 0.0666667 - (Color3)",
+      "DescText": "quick! give it away before it EXPLODES!",
+      "ExplodeAfterRound": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 1,
+        "RunSpeedMultiplier": 0.95,
+        "TagCooldown": 0.8,
+        "TagPlayerKnockback": 2
+      },
+      "PantsColor": "0.215686, 0.490196, 0.117647 - (Color3)",
+      "PluralName": "NUKES",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Nuke",
+      "RoleText": "NUKE",
+      "ShirtColor": "0.25098, 0.776471, 0.129412 - (Color3)",
+      "TextColor": "0.25098, 0.776471, 0.129412 - (Color3)",
+      "TextOuterColor": "0.215686, 0.490196, 0.117647 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "150": 0.15,
+        "300": 0,
+        "80": 0.75
+      },
+      "YouAreText": "YOU HAVE THE"
+    },
+    "OrangeOrangutans": {
+      "Color": "0.929412, 0.490196, 0.192157 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.807843, 0.368627, 0.0705882 - (Color3)",
+      "PluralName": "ORANGE ORANGUTANS",
+      "RoleText": "ORANGE ORANGUTANS",
+      "ShirtColor": "0.933333, 0.494118, 0.196078 - (Color3)",
+      "TextColor": "0.929412, 0.490196, 0.192157 - (Color3)",
+      "TextOuterColor": "0.807843, 0.368627, 0.0705882 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "OrangeTeam": {
+      "Color": "1, 0.501961, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://107702745264284"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://98616831865881"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://98616831865881"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://107702745264284"
+          }
+        ]
+      },
+      "PantsColor": "0.658824, 0.313726, 0.0666667 - (Color3)",
+      "PluralName": "ORANGE TEAM",
+      "RoleText": "ORANGE TEAM",
+      "ShirtColor": "0.890196, 0.32549, 0 - (Color3)",
+      "TextColor": "1, 0.466667, 0 - (Color3)",
+      "TextOuterColor": "0.784314, 0.34902, 0.0627451 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Overseer": {
+      "Booleans": [],
+      "Color": "0.219608, 0.360784, 1 - (Color3)",
+      "DescText": "idk",
+      "HideName": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 3,
+        "RangeMultiplier": 2,
+        "RunSpeedMultiplier": 1.15,
+        "TagCooldown": 0.5,
+        "TagKnockback": 1.6
+      },
+      "NightVision": true,
+      "NightVisionColor": "1, 1, 1 - (Color3)",
+      "PantsColor": "0.0196078, 0.352941, 0.419608 - (Color3)",
+      "PluralName": "OVERSEERS",
+      "RoleText": "OVERSEER",
+      "ShirtColor": "0.345098, 0.556863, 0.67451 - (Color3)",
+      "TextColor": "0.34902, 0.501961, 1 - (Color3)",
+      "TextOuterColor": "0.501961, 0.623529, 0.67451 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Paper": {
+      "Color": "1, 1, 1 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "PantsColor": "0.654902, 0.654902, 0.654902 - (Color3)",
+      "PluralName": "PAPERS",
+      "RoleText": "PAPER",
+      "ShirtColor": "1, 1, 1 - (Color3)",
+      "TextColor": "1, 1, 1 - (Color3)",
+      "TextOuterColor": "0.654902, 0.654902, 0.654902 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "PatientZero": {
+      "Animations": [],
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.PatientZero",
+      "Color": "0.666667, 0, 1 - (Color3)",
+      "DescText": "infect the RUNNERS and build an ARMY!",
+      "FaceDecal": [
+        168332015,
+        133360891,
+        629906620,
+        629946036,
+        7131308
+      ],
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97559602859656"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://105526804895066"
+          }
+        ],
+        "Victim": {
+          "Icon": "rbxassetid://105526804895066"
+        }
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.PZ",
+      "IncrementalSoundTime": "15 45  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 3,
+        "HeadSizeMultiplier": 1,
+        "JumpPowerMultiplier": 1.25,
+        "RunSpeedMultiplier": 1.01,
+        "SizeMultiplier": 1.15,
+        "TagCooldown": 0.666,
+        "TagPlayerKnockback": 0.75
+      },
+      "PantsColor": "0.407843, 0.298039, 0.227451 - (Color3)",
+      "PluralName": "PATIENT ZERO",
+      "RoleText": "PATIENT ZERO",
+      "ShirtColor": "0.454902, 0.337255, 0.254902 - (Color3)",
+      "SkinColor": "0.364706, 0.52549, 0.45098 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.666667, 0, 1 - (Color3)",
+      "TextOuterColor": "0.392157, 0, 0.588235 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "Peasant": {
+      "Color": "0.309804, 0.156863, 0 - (Color3)",
+      "DescText": "steal the CROWN and keep it until the end!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://89855481056395"
+          },
+          {
+            "Alpha": 0.3,
+            "Icon": "rbxassetid://127566724826411"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://85449574485988"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://85449574485988"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://89855481056395"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 1.75
+      },
+      "PantsColor": "0.137255, 0.105882, 0.0745098 - (Color3)",
+      "PluralName": "PEASANTS",
+      "RoleText": "PEASANT",
+      "ShirtColor": "0.407843, 0.309804, 0.172549 - (Color3)",
+      "Skins": {
+        "CrownElimination": {
+          "RoleOutfit": "Bomb"
+        },
+        "Hallows": {
+          "DescText": "find and steal a head!",
+          "HeadTransparency": 1,
+          "PluralName": "HEADLESS",
+          "RoleText": "HEADLESS",
+          "YouAreText": "YOU ARE"
+        }
+      },
+      "TextColor": "0.631373, 0.521569, 0.392157 - (Color3)",
+      "TextOuterColor": "1, 0.745098, 0.486275 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.04
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "LowGain": -7
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "PinkFlamingos": {
+      "Color": "1, 0, 1 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.878431, 0, 0.878431 - (Color3)",
+      "PluralName": "PINK FLAMINGOS",
+      "RoleText": "PINK FLAMINGOS",
+      "ShirtColor": "0.996078, 0.00392157, 0.996078 - (Color3)",
+      "TextColor": "1, 0, 1 - (Color3)",
+      "TextOuterColor": "0.878431, 0, 0.878431 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Poor": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Stinky",
+      "Color": "0.309804, 0.156863, 0 - (Color3)",
+      "DescText": "get rich!",
+      "Function": "(function)",
+      "PantsColor": "0.137255, 0.105882, 0.0745098 - (Color3)",
+      "PluralName": "PEASANTS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Poor",
+      "RoleText": "POOR",
+      "ShirtColor": "0.407843, 0.309804, 0.172549 - (Color3)",
+      "TextColor": "0.631373, 0.521569, 0.392157 - (Color3)",
+      "TextOuterColor": "1, 0.745098, 0.486275 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.04
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "LowGain": -7
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE"
+    },
+    "PurplePythons": {
+      "Color": "0.6, 0.4, 1 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.478431, 0.278431, 0.878431 - (Color3)",
+      "PluralName": "PURPLE PYTHONS",
+      "RoleText": "PURPLE PYTHONS",
+      "ShirtColor": "0.596078, 0.396078, 0.996078 - (Color3)",
+      "TextColor": "0.6, 0.4, 1 - (Color3)",
+      "TextOuterColor": "0.478431, 0.278431, 0.878431 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "PurpleTeam": {
+      "Color": "0.666667, 0, 1 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://71954317254904"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://93584797484174"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://93584797484174"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://71954317254904"
+          }
+        ]
+      },
+      "PantsColor": "0.392157, 0.0705882, 0.713726 - (Color3)",
+      "PluralName": "PURPLE TEAM",
+      "RoleText": "PURPLE TEAM",
+      "ShirtColor": "0.564706, 0, 0.890196 - (Color3)",
+      "TextColor": "0.717647, 0, 1 - (Color3)",
+      "TextOuterColor": "0.603922, 0.101961, 0.819608 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "REALLYFAST": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Fast",
+      "Color": "0, 0.34902, 1 - (Color3)",
+      "DescText": "go mach 10",
+      "Multipliers": {
+        "RunSpeedMultiplier": 20
+      },
+      "PantsColor": "0.196078, 0.352941, 0.509804 - (Color3)",
+      "PluralName": "REALLY REALLY FAST",
+      "RoleText": "REALLY REALLY FAST",
+      "ShirtColor": "0.0392157, 0.431373, 0.67451 - (Color3)",
+      "TextColor": "0, 0.784314, 1 - (Color3)",
+      "TextOuterColor": "0, 0.45098, 1 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "Random": {
+      "Color": "0.717647, 0, 1 - (Color3)",
+      "DescText": "do.. something.. ig....",
+      "Multipliers": [],
+      "PantsColor": "0.196078, 0.352941, 0.509804 - (Color3)",
+      "PluralName": "RANDOM",
+      "RandomizedClothing": true,
+      "RoleText": "RANDOM",
+      "ShirtColor": "0.0392157, 0.431373, 0.67451 - (Color3)",
+      "TextColor": "0.784314, 0, 1 - (Color3)",
+      "TextOuterColor": "0.631373, 0, 0.67451 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "ReallyBig": {
+      "Color": "0.219608, 0.360784, 1 - (Color3)",
+      "DescText": "idk",
+      "Multipliers": {
+        "ScaleMultiplier": 3
+      },
+      "PantsColor": "0.0196078, 0.352941, 0.419608 - (Color3)",
+      "PluralName": "really big",
+      "RoleText": "REALLY BIG",
+      "ShirtColor": "0.345098, 0.556863, 0.67451 - (Color3)",
+      "TextColor": "0.34902, 0.501961, 1 - (Color3)",
+      "TextOuterColor": "0.501961, 0.623529, 0.67451 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "RedCaptain": {
+      "Color": "1, 0.164706, 0 - (Color3)",
+      "DescText": "expand your team!",
+      "Multipliers": {
+        "AccelerationMultiplier": 3,
+        "JumpPowerMultiplier": 1.025,
+        "RunSpeedMultiplier": 1.05,
+        "TagCooldown": 0.75
+      },
+      "PantsColor": "0.517647, 0, 0 - (Color3)",
+      "PluralName": "RED CAPTAINS",
+      "RoleText": "RED CAPTAIN",
+      "ShirtColor": "1, 0, 0 - (Color3)",
+      "TextColor": "0.898039, 0.231373, 0.027451 - (Color3)",
+      "TextOuterColor": "0.666667, 0.101961, 0 - (Color3)",
+      "YouAreText": "YOU ARE THE"
+    },
+    "RedJuggernaut": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Juggernaut",
+      "Color": "1, 0.164706, 0 - (Color3)",
+      "DescText": "use your army to crush the enemy!",
+      "Multipliers": {
+        "AccelerationMultiplier": 0.85,
+        "HeadSizeMultiplier": 1,
+        "JumpPowerMultiplier": 1.22,
+        "RunSpeedMultiplier": 1.026,
+        "SizeMultiplier": 1.2,
+        "TagCooldown": 1.1764705882352942,
+        "TagKnockback": 1.6,
+        "WindowSmashMultiplier": -2
+      },
+      "PantsColor": "0.517647, 0, 0 - (Color3)",
+      "PluralName": "RED JUGGERNAUTS",
+      "RoleText": "RED JUGGERNAUT",
+      "ShirtColor": "1, 0, 0 - (Color3)",
+      "TextColor": "0.898039, 0.231373, 0.027451 - (Color3)",
+      "TextOuterColor": "0.666667, 0.101961, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.92
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.2
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE THE"
+    },
+    "RedMinion": {
+      "Color": "0.5, 0.0411765, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "PantsColor": "0.301961, 0, 0 - (Color3)",
+      "PluralName": "RED MINIONS",
+      "RoleText": "RED MINION",
+      "ShirtColor": "0.458824, 0.0764706, 0.00784314 - (Color3)",
+      "TextColor": "0.44902, 0, 0 - (Color3)",
+      "TextOuterColor": "0.333333, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "RedPandas": {
+      "Color": "1, 0, 0 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.878431, 0, 0 - (Color3)",
+      "PluralName": "RED PANDAS",
+      "RoleText": "RED PANDAS",
+      "ShirtColor": "0.996078, 0.00392157, 0.00392157 - (Color3)",
+      "TextColor": "1, 0, 0 - (Color3)",
+      "TextOuterColor": "0.878431, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "RedTeam": {
+      "Color": "1, 0.0823529, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://114895017585741"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://79226918482975"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://79226918482975"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://114895017585741"
+          }
+        ]
+      },
+      "PantsColor": "0.603922, 0, 0 - (Color3)",
+      "PluralName": "RED TEAM",
+      "RoleText": "RED TEAM",
+      "ShirtColor": "0.917647, 0.152941, 0.0156863 - (Color3)",
+      "TextColor": "0.898039, 0, 0 - (Color3)",
+      "TextOuterColor": "0.666667, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "RedTeamFlag": {
+      "Color": "1, 0.0823529, 0 - (Color3)",
+      "DescText": "bring it to the closest spawn!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://114895017585741"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://79226918482975"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://79226918482975"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://114895017585741"
+          }
+        ]
+      },
+      "PantsColor": "0.603922, 0, 0 - (Color3)",
+      "PluralName": "RED TEAM",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Flag",
+      "RoleText": "FLAG",
+      "ShirtColor": "0.917647, 0.152941, 0.0156863 - (Color3)",
+      "Substitute": "RedTeam",
+      "TextColor": "0.898039, 0, 0 - (Color3)",
+      "TextOuterColor": "0.666667, 0, 0 - (Color3)",
+      "YouAreText": "YOU HAVE THE"
+    },
+    "RedTeamPaintball": {
+      "Color": "1, 0.0823529, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://114895017585741"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://79226918482975"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://79226918482975"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://114895017585741"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 0.75,
+        "MoveSmoothing": 0.75,
+        "RunSpeedMultiplier": 0.9
+      },
+      "PantsColor": "0.603922, 0, 0 - (Color3)",
+      "PluralName": "RED TEAM",
+      "RoleOutfit": "paintball",
+      "RoleText": "RED TEAM",
+      "ShirtColor": "0.917647, 0.152941, 0.0156863 - (Color3)",
+      "TextColor": "0.898039, 0, 0 - (Color3)",
+      "TextOuterColor": "0.666667, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Rock": {
+      "Color": "0.368627, 0.368627, 0.368627 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "PantsColor": "0.176471, 0.176471, 0.176471 - (Color3)",
+      "PluralName": "ROCKS",
+      "RoleText": "ROCK",
+      "ShirtColor": "0.403922, 0.403922, 0.403922 - (Color3)",
+      "TextColor": "0.403922, 0.403922, 0.403922 - (Color3)",
+      "TextOuterColor": "0.176471, 0.176471, 0.176471 - (Color3)",
+      "YouAreText": "YOU ARE THE"
+    },
+    "RosyPosies": {
+      "Color": "0.85098, 0.415686, 0.545098 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.678431, 0.329412, 0.45098 - (Color3)",
+      "PluralName": "ROSY POSIES",
+      "RoleText": "ROSY POSIES",
+      "ShirtColor": "0.854902, 0.419608, 0.54902 - (Color3)",
+      "TextColor": "0.85098, 0.415686, 0.545098 - (Color3)",
+      "TextOuterColor": "0.658824, 0.321569, 0.423529 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Runner": {
+      "Color": "0, 0.34902, 1 - (Color3)",
+      "DescText": "run from the TAGGERS!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": [],
+      "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+      "PluralName": "RUNNERS",
+      "RoleText": "RUNNER",
+      "ShirtColor": "0.0392157, 0.45098, 0.686275 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "0, 1, 0 - (Color3)",
+          "PantsColor": "0, 0.694118, 0 - (Color3)",
+          "ShirtColor": "0, 1, 0 - (Color3)",
+          "TextColor": "0, 1, 0 - (Color3)",
+          "TextOuterColor": "0, 0.694118, 0 - (Color3)"
+        }
+      },
+      "TextColor": "0, 0.784314, 1 - (Color3)",
+      "TextOuterColor": "0, 0.45098, 1 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "RunnerTagger": {
+      "Color": "0.262745, 0.239216, 1 - (Color3)",
+      "DescText": "blend in and tag the RUNNERS!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "LeaderboardColor": "0, 0.34902, 1 - (Color3)",
+      "Multipliers": {
+        "AccelerationMultiplier": 1.5,
+        "TagCooldown": 0.75
+      },
+      "PantsColor": "0.196078, 0.352941, 0.509804 - (Color3)",
+      "PluralName": "TAGGERS",
+      "RoleText": "TAGGER",
+      "ShirtColor": "0.0392157, 0.431373, 0.67451 - (Color3)",
+      "Substitute": "Runner",
+      "TextColor": "0.27451, 0, 0.690196 - (Color3)",
+      "TextOuterColor": "0, 1, 1 - (Color3)",
+      "UsesAppearanceOf": "Runner",
+      "YouAreText": "YOU ARE A"
+    },
+    "Safe": {
+      "Color": "0.176471, 0.588235, 1 - (Color3)",
+      "DescText": "run from the TAGGERS!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": [],
+      "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+      "PluralName": "RUNNERS",
+      "RoleText": "SAFE!",
+      "ShirtColor": "0.0392157, 0.45098, 0.686275 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "0, 1, 0 - (Color3)",
+          "PantsColor": "0, 0.694118, 0 - (Color3)",
+          "ShirtColor": "0, 1, 0 - (Color3)",
+          "TextColor": "0, 1, 0 - (Color3)",
+          "TextOuterColor": "0, 0.694118, 0 - (Color3)"
+        }
+      },
+      "TextColor": "0.588235, 0.843137, 1 - (Color3)",
+      "TextOuterColor": "0.0392157, 0.313726, 0.568627 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "ScarletScorpions": {
+      "Color": "1, 0.34902, 0.184314 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.737255, 0.156863, 0.137255 - (Color3)",
+      "PluralName": "SCARLET SCORPIONS",
+      "RoleText": "SCARLET SCORPIONS",
+      "ShirtColor": "0.996078, 0.345098, 0.188235 - (Color3)",
+      "TextColor": "1, 0.34902, 0.184314 - (Color3)",
+      "TextOuterColor": "0.737255, 0.254902, 0.137255 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Scissor": {
+      "Color": "1, 0, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "PantsColor": "0.603922, 0.054902, 0.054902 - (Color3)",
+      "PluralName": "SCISSORS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Scissors",
+      "RoleText": "SCISSORS",
+      "ShirtColor": "1, 0, 0 - (Color3)",
+      "TextColor": "1, 0, 0 - (Color3)",
+      "TextOuterColor": "0.603922, 0.054902, 0.054902 - (Color3)",
+      "YouAreText": "YOU ARE"
+    },
+    "Seamine": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Bomb",
+      "Color": "0.215686, 0.788235, 0.505882 - (Color3)",
+      "DescText": "quick! give it away before it EXPLODES!",
+      "ExplodeAfterRound": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://95210802029260"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://109666591876121"
+          }
+        ],
+        "Victim": {
+          "Icon": "rbxassetid://95210802029260"
+        }
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 1,
+        "RunSpeedMultiplier": 0.95,
+        "TagCooldown": 0.8,
+        "TagPlayerKnockback": 2
+      },
+      "PantsColor": "0.192157, 0.54902, 0.368627 - (Color3)",
+      "PluralName": "MINES",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Seamine",
+      "RoleText": "SEAMINE",
+      "ShirtColor": "0.215686, 0.788235, 0.505882 - (Color3)",
+      "TextColor": "0.215686, 0.788235, 0.505882 - (Color3)",
+      "TextOuterColor": "0.192157, 0.54902, 0.368627 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "150": 0.15,
+        "300": 0,
+        "80": 0.75
+      },
+      "YouAreText": "YOU HAVE THE"
+    },
+    "Seeker": {
+      "Color": "1, 0, 0.0156863 - (Color3)",
+      "DescText": "play untitled tag game, also subscribe",
+      "Flashlight": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 3,
+        "RangeMultiplier": 2,
+        "RunSpeedMultiplier": 1.15,
+        "TagCooldown": 0.5,
+        "TagPartKnockback": 1.5
+      },
+      "PantsColor": "0.00392157, 0, 0.101961 - (Color3)",
+      "PluralName": "SEEKERS",
+      "RoleText": "SEEKER",
+      "ShirtColor": "0.67451, 0.564706, 0.564706 - (Color3)",
+      "TextColor": "1, 0.752941, 0.756863 - (Color3)",
+      "TextOuterColor": "0.67451, 0.160784, 0.168627 - (Color3)",
+      "YouAreText": "YOU ARE THE"
+    },
+    "Shark": {
+      "Color": "0.352941, 0.490196, 0.627451 - (Color3)",
+      "DescText": "tag the RUNNERS!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://102990808492527"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://105958307901930"
+          }
+        ],
+        "Victim": {
+          "Icon": "rbxassetid://102990808492527"
+        }
+      },
+      "PantsColor": "0.27451, 0.372549, 0.470588 - (Color3)",
+      "PluralName": "SHARKS",
+      "RoleOutfit": "SharkRole",
+      "RoleText": "SHARK",
+      "ShirtColor": "0.372549, 0.470588, 0.568627 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "1, 0, 1 - (Color3)",
+          "PantsColor": "0.694118, 0, 0.694118 - (Color3)",
+          "ShirtColor": "1, 0, 1 - (Color3)",
+          "TextColor": "1, 0, 1 - (Color3)",
+          "TextOuterColor": "0.694118, 0, 0.694118 - (Color3)"
+        }
+      },
+      "TextColor": "0.509804, 0.666667, 0.823529 - (Color3)",
+      "TextOuterColor": "0.137255, 0.235294, 0.352941 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Silver": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Royalty",
+      "Color": "0.784314, 0.823529, 0.882353 - (Color3)",
+      "DescText": "2nd place!",
+      "Function": "(function)",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://89855481056395"
+          },
+          {
+            "Alpha": 0.3,
+            "Icon": "rbxassetid://127566724826411"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://85449574485988"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://85449574485988"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://89855481056395"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 1.75
+      },
+      "PantsColor": "0.529412, 0.588235, 0.666667 - (Color3)",
+      "PluralName": "SILVER",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Greed",
+      "RoleOutfitColor": "0.784314, 0.823529, 0.882353 - (Color3)",
+      "RoleText": "SILVER CROWN",
+      "ShirtColor": "0.784314, 0.823529, 0.882353 - (Color3)",
+      "Skins": {
+        "CrownElimination": {
+          "RoleOutfit": "Bomb"
+        },
+        "Hallows": {
+          "DescText": "find and steal a head!",
+          "HeadTransparency": 1,
+          "PluralName": "HEADLESS",
+          "RoleText": "HEADLESS",
+          "YouAreText": "YOU ARE"
+        }
+      },
+      "TextColor": "0.862745, 0.901961, 0.941176 - (Color3)",
+      "TextOuterColor": "0.352941, 0.411765, 0.490196 - (Color3)",
+      "VIPRoleOutfit": "ReplicatedStorage.Outfits.VeryGreedy",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 1.04
+          }
+        },
+        {
+          "Name": "AudioEqualizer",
+          "Properties": {
+            "LowGain": -7
+          }
+        }
+      ],
+      "YouAreText": "YOU HAVE THE"
+    },
+    "SlapFFATagger": {
+      "Animations": {
+        "Tag2": "Base.Tag1",
+        "Tag2Acted": "Base.Tag1Acted"
+      },
+      "Color": "1, 1, 1 - (Color3)",
+      "DescText": "slap other players to be the LAST ONE STANDING!",
+      "Multipliers": {
+        "AccelMultiplier": 1.75
+      },
+      "PantsColor": "0.384314, 0, 0 - (Color3)",
+      "PluralName": "SLAPPERS",
+      "RandomizedClothing": true,
+      "RoleOutfit": "ReplicatedStorage.Outfits.SlapBattlesOutfit",
+      "RoleText": "SLAPPER",
+      "ShirtColor": "0.545098, 0.14902, 0.0784314 - (Color3)",
+      "TextColor": "0.666667, 0.666667, 0.666667 - (Color3)",
+      "TextGradient": "ReplicatedStorage.UIAssets.RainbowStraight",
+      "TextOuterColor": "1, 1, 1 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Slasher": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Slasher",
+      "Color": "0.188235, 0, 0 - (Color3)",
+      "DescText": "hunt your PREY.",
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://113693899257682"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://97612259867672"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://97612259867672"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://113693899257682"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.RoleSounds.Slasher",
+      "IncrementalSoundTime": "15 45  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 1.5,
+        "JumpPowerMultiplier": 1.5,
+        "RollBoostMultiplier": 0.85,
+        "RollSpeedMultiplier": 0.85,
+        "TagCooldown": 1.25
+      },
+      "NightVision": true,
+      "NightVisionColor": "1, 0, 0 - (Color3)",
+      "PantsColor": "0.0470588, 0, 0 - (Color3)",
+      "PluralName": "SLASHERS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.SlasherClaws",
+      "RoleText": "SLASHER",
+      "ShirtColor": "0.494118, 0, 0 - (Color3)",
+      "SwingSound": "ReplicatedStorage.Sounds.SwingSounds.Infected",
+      "TextColor": "0.666667, 0, 0 - (Color3)",
+      "TextOuterColor": "0.392157, 0, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE A"
+    },
+    "SmokeySeals": {
+      "Color": "0.74902, 0.74902, 0.74902 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.686275, 0.686275, 0.686275 - (Color3)",
+      "PluralName": "SMOKEY SEALS",
+      "RoleText": "SMOKEY SEALS",
+      "ShirtColor": "0.780392, 0.780392, 0.780392 - (Color3)",
+      "TextColor": "0.847059, 0.847059, 0.847059 - (Color3)",
+      "TextOuterColor": "0.635294, 0.635294, 0.635294 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Snowman": {
+      "Animations": {
+        "Climbing": [
+          "Roles.Snowman.Climbing",
+          {
+            "Climb": "(function)"
+          }
+        ],
+        "Fall": "Roles.Snowman.Fall",
+        "Idle": "Roles.Snowman.Idle",
+        "Jump1": [
+          "Roles.Snowman.Jump1",
+          {
+            "Jump": "(function)"
+          }
+        ],
+        "Jump2": [
+          "Roles.Snowman.Jump2",
+          {
+            "Jump": "(function)"
+          }
+        ],
+        "Land": "Roles.Snowman.Land",
+        "Run": [
+          "Roles.Snowman.Run",
+          {
+            "Step": "(function)"
+          }
+        ]
+      },
+      "BecomeSound": "ReplicatedStorage.Sounds.Wellington.Intro",
+      "Booleans": {
+        "DisableCrouching": true,
+        "DisableRolling": true,
+        "DisableSliding": true,
+        "DisableTagging": true,
+        "DisableVaulting": true,
+        "DontPlayTagAnimation": true,
+        "MuteDefaultSwingSound": true
+      },
+      "Color": "1, 1, 1 - (Color3)",
+      "DescText": "KILL all the RUNNERS!",
+      "ForceOutfit": "Wellington",
+      "Multipliers": {
+        "JumpCooldown": 2,
+        "JumpPowerMultiplier": 2.5,
+        "MoveSmoothing": 0.95,
+        "RangeMultiplier": 4,
+        "RunSpeedMultiplier": 0.9,
+        "ScaleMultiplier": 3,
+        "TagKnockback": 6,
+        "TagRayNumber": 18,
+        "TagRayRows": 2,
+        "TagRaySpread": 8,
+        "TurnSmoothing": 0.95,
+        "WalkSpeedMultiplier": 1
+      },
+      "NoCosmetics": true,
+      "NoParticles": true,
+      "NoTrails": true,
+      "PantsColor": "0, 0.690196, 0.631373 - (Color3)",
+      "PluralName": "SNOWMAN",
+      "RoleText": "SNOWMAN",
+      "ShirtColor": "0, 1, 0.917647 - (Color3)",
+      "TextColor": "0.54902, 0.941176, 1 - (Color3)",
+      "TextOuterColor": "0, 0.701961, 1 - (Color3)",
+      "UseIK": true,
+      "YouAreText": "YOU ARE"
+    },
+    "Spectator": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.RoleReveal",
+      "BecomeTime": 5,
+      "Booleans": {
+        "DontPlayTagAnimation": true,
+        "EnableFlying": true,
+        "MuteDefaultSwingSound": true
+      },
+      "CastShadow": false,
+      "Color": "1, 1, 1 - (Color3)",
+      "DeadRole": true,
+      "DescText": "wait",
+      "DontShowChangeScreen": true,
+      "HideName": true,
+      "Massless": true,
+      "Multipliers": {
+        "AccelerationMultiplier": 2,
+        "TagPlayerKnockback": 0
+      },
+      "MuteDefaultBecomeSound": true,
+      "NightVision": true,
+      "NoCollide": true,
+      "PantsColor": "1, 1, 1 - (Color3)",
+      "PluralName": "SPECTATORS",
+      "RoleText": "SPECTATOR",
+      "ShirtColor": "1, 1, 1 - (Color3)",
+      "SpawnOnChange": true,
+      "TextColor": "1, 1, 1 - (Color3)",
+      "TextOuterColor": "0.560784, 0.560784, 0.560784 - (Color3)",
+      "Transparency": 0.55,
+      "YouAreText": "YOU ARE A"
+    },
+    "StackedCrown": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Royalty",
+      "Color": "1, 0.819608, 0 - (Color3)",
+      "DescText": "steal and stack CROWNS!",
+      "Function": "(function)",
+      "Icons": {
+        "Tagger": {
+          "Icon": "rbxassetid://110398603120781"
+        },
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://110398603120781"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://89224854927823"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 3,
+        "TagCooldown": 0.6,
+        "TagPlayerKnockback": 1.75
+      },
+      "NoFullTilt": true,
+      "PantsColor": "0.92549, 0.627451, 0.0352941 - (Color3)",
+      "PluralName": "CROWN",
+      "RoleOutfit": "ReplicatedStorage.Outfits.ColorCrown",
+      "RoleText": "CROWN",
+      "ShirtColor": "1, 0.819608, 0 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "1, 0.615686, 0 - (Color3)",
+          "DescText": "keep your head on your shoulders!",
+          "HeadTransparency": 1,
+          "PluralName": "HEADED",
+          "RoleOutfit": "Hallows2024_Crown",
+          "RoleText": "HEAD",
+          "TextColor": "1, 0.85098, 0 - (Color3)",
+          "TextOuterColor": "1, 0.466667, 0 - (Color3)",
+          "VIPRoleOutfit": "Hallows2024_Crown",
+          "YouAreText": "YOU HAVE A"
+        }
+      },
+      "TextColor": "1, 0.819608, 0 - (Color3)",
+      "TextOuterColor": "0.909804, 0.498039, 0.137255 - (Color3)",
+      "VIPRoleOutfit": "ReplicatedStorage.Outfits.CrownVIP",
+      "YouAreText": "YOU HAVE THE"
+    },
+    "SubspaceBomb": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Subspace",
+      "Color": "0.917647, 0, 1 - (Color3)",
+      "DescText": "get rid of the BOMB! you are cloaked!",
+      "ExplodeAfterRound": true,
+      "FadeInDistance": 25,
+      "FadeInThreshold": 25,
+      "HideName": true,
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://138528761013891"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://124157127175998"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://138528761013891"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://124157127175998"
+          }
+        ]
+      },
+      "IncrementalSound": "ReplicatedStorage.Sounds.BecomeRole.Subspace",
+      "IncrementalSoundTime": "15 30  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 3.5,
+        "RunSpeedMultiplier": 1.015,
+        "TagCooldown": 0.8,
+        "TagPlayerKnockback": 2
+      },
+      "NoCosmetics": true,
+      "PantsColor": "0.427451, 0, 0.47451 - (Color3)",
+      "PluralName": "BOMBS",
+      "RoleOutfit": "ReplicatedStorage.Outfits.SBomb",
+      "RoleText": "BOMB",
+      "ShirtColor": "0.917647, 0, 1 - (Color3)",
+      "TextColor": "0.917647, 0, 1 - (Color3)",
+      "TextOuterColor": "0.243137, 0.054902, 0.243137 - (Color3)",
+      "Transparency": 0.1,
+      "VoiceAttenuation": {
+        "0": 1,
+        "10": 0.9,
+        "40": 0
+      },
+      "YouAreText": "YOU HAVE THE"
+    },
+    "Survivor": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Survivor",
+      "Color": "1, 1, 0 - (Color3)",
+      "DescText": "you are being hunted. RUN.",
+      "Flashlight": true,
+      "Icons": {
+        "Tagger": {
+          "Icon": "rbxassetid://87251047196070"
+        },
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://87251047196070"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://138001073607761"
+          }
+        ]
+      },
+      "PantsColor": "0.596078, 0.34902, 0 - (Color3)",
+      "PluralName": "SURVIVORS",
+      "RoleText": "SURVIVOR",
+      "ShirtColor": "0.780392, 0.780392, 0 - (Color3)",
+      "TextColor": "1, 1, 0 - (Color3)",
+      "TextOuterColor": "0.666667, 0.666667, 0 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Tagamari": {
+      "Color": "0, 0.807843, 0.968627 - (Color3)",
+      "DescText": "testing ball",
+      "Function": "(function)",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": [],
+      "PantsColor": "0, 0.54902, 0.745098 - (Color3)",
+      "PluralName": "RUNNERS",
+      "RoleText": "TAGAMARI",
+      "ShirtColor": "0.745098, 0.921569, 1 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "0, 1, 0 - (Color3)",
+          "PantsColor": "0, 0.694118, 0 - (Color3)",
+          "ShirtColor": "0, 1, 0 - (Color3)",
+          "TextColor": "0, 1, 0 - (Color3)",
+          "TextOuterColor": "0, 0.694118, 0 - (Color3)"
+        }
+      },
+      "TextColor": "0.588235, 0.921569, 1 - (Color3)",
+      "TextOuterColor": "0, 0.470588, 0.666667 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "Tagger": {
+      "Color": "1, 0, 0 - (Color3)",
+      "DescText": "tag the RUNNERS!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://140017715015472"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://89819081032490"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://89819081032490"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://140017715015472"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 2.5
+      },
+      "PantsColor": "0.65098, 0.113725, 0.0941176 - (Color3)",
+      "PluralName": "TAGGERS",
+      "RoleText": "TAGGER",
+      "ShirtColor": "1, 0, 0 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "1, 0, 1 - (Color3)",
+          "PantsColor": "0.694118, 0, 0.694118 - (Color3)",
+          "ShirtColor": "1, 0, 1 - (Color3)",
+          "TextColor": "1, 0, 1 - (Color3)",
+          "TextOuterColor": "0.694118, 0, 0.694118 - (Color3)"
+        }
+      },
+      "TextColor": "1, 0, 0 - (Color3)",
+      "TextOuterColor": "0.666667, 0, 0 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "TanPeople": {
+      "Color": "1, 0.85098, 0.4 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.878431, 0.729412, 0.278431 - (Color3)",
+      "PluralName": "TAN PEOPLES",
+      "RoleText": "TAN PEOPLE",
+      "ShirtColor": "0.996078, 0.854902, 0.403922 - (Color3)",
+      "TextColor": "1, 0.85098, 0.4 - (Color3)",
+      "TextOuterColor": "0.878431, 0.729412, 0.278431 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "Target": {
+      "Color": "0.129412, 0.141176, 0.756863 - (Color3)",
+      "DescText": "keep close to your guards, avoid assassins!",
+      "Multipliers": {
+        "AccelerationMultiplier": 2.1,
+        "TagKnockback": 2
+      },
+      "PantsColor": "0.0784314, 0.0862745, 0.152941 - (Color3)",
+      "PluralName": "TARGETS",
+      "RoleText": "TARGET",
+      "ShirtColor": "0.0313726, 0.101961, 0.239216 - (Color3)",
+      "TextColor": "0.368627, 0.470588, 0.756863 - (Color3)",
+      "TextOuterColor": "0, 0.0745098, 0.168627 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "TheStalker": {
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Stalker",
+      "Color": "1, 0, 0 - (Color3)",
+      "DescText": "hunt your PREY.",
+      "ForceOutfit": "TheStalker",
+      "HideName": true,
+      "Multipliers": {
+        "JumpPowerMultiplier": 1.65,
+        "TagCooldown": 0.75
+      },
+      "NightVision": true,
+      "NightVisionColor": "1, 0, 0 - (Color3)",
+      "PantsColor": "0.317647, 0, 0 - (Color3)",
+      "PluralName": "THE STALKER",
+      "RoleText": "THE STALKER",
+      "ShirtColor": "0.227451, 0, 0.00392157 - (Color3)",
+      "TextColor": "0, 0, 0 - (Color3)",
+      "TextOuterColor": "0.392157, 0, 0 - (Color3)",
+      "VoiceEffectChain": [
+        {
+          "Name": "AudioPitchShifter",
+          "Properties": {
+            "Pitch": 0.9
+          }
+        },
+        {
+          "Name": "AudioChorus",
+          "Properties": {
+            "Depth": 0.15,
+            "Mix": 0.4,
+            "Rate": 12
+          }
+        },
+        {
+          "Name": "AudioDistortion",
+          "Properties": {
+            "Level": 0.3
+          }
+        }
+      ],
+      "YouAreText": "YOU ARE"
+    },
+    "Toxic": {
+      "BecomeParticles": "ReplicatedStorage.Effects.Roles.ToxicParticles",
+      "BecomeSound": "ReplicatedStorage.Sounds.BecomeRole.Toxic",
+      "Color": "0.494118, 1, 0.0196078 - (Color3)",
+      "DescText": "quick! give it away before you die!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://76978125699430"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://112636386592949"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://76978125699430"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://112636386592949"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 3.5,
+        "RunSpeedMultiplier": 1.015,
+        "TagCooldown": 0.8,
+        "TagPlayerKnockback": 2
+      },
+      "PantsColor": "0.341176, 0.615686, 0.117647 - (Color3)",
+      "PluralName": "TOXIC",
+      "RoleOutfit": "ReplicatedStorage.Outfits.Toxic",
+      "RoleText": "TOXIC",
+      "ShirtColor": "0.494118, 1, 0.0196078 - (Color3)",
+      "TextColor": "0.494118, 1, 0.0196078 - (Color3)",
+      "TextOuterColor": "0.345098, 0.513726, 0.0784314 - (Color3)",
+      "VoiceAttenuation": {
+        "0": 1,
+        "150": 0.15,
+        "300": 0,
+        "80": 0.75
+      },
+      "YouAreText": "YOU ARE"
+    },
+    "TurquoiseDolphins": {
+      "Color": "0, 0.898039, 1 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0, 0.898039, 1 - (Color3)",
+      "PluralName": "TURQUOISE DOLPHINS",
+      "RoleText": "TURQUOISE DOLPHINS",
+      "ShirtColor": "0.00392157, 0.996078, 0.996078 - (Color3)",
+      "TextColor": "0, 0.898039, 1 - (Color3)",
+      "TextOuterColor": "0.121569, 0.619608, 0.756863 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "WhiteTigers": {
+      "Color": "1, 1, 1 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.603922, 0.603922, 0.603922 - (Color3)",
+      "PluralName": "WHITE TIGERS",
+      "RoleText": "WHITE TIGERS",
+      "ShirtColor": "0.996078, 0.996078, 0.996078 - (Color3)",
+      "TextColor": "1, 1, 1 - (Color3)",
+      "TextOuterColor": "0.611765, 0.611765, 0.611765 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "YellowSlugs": {
+      "Color": "1, 1, 0 - (Color3)",
+      "DescText": "glhf",
+      "PantsColor": "0.878431, 0.878431, 0 - (Color3)",
+      "PluralName": "YELLOW SLUGS",
+      "RoleText": "YELLOW SLUGS",
+      "ShirtColor": "1, 1, 0 - (Color3)",
+      "TextColor": "1, 1, 0 - (Color3)",
+      "TextOuterColor": "0.878431, 0.878431, 0 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "YellowTeam": {
+      "Color": "1, 0.886275, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://84998878473254"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://136122887257245"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://136122887257245"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://84998878473254"
+          }
+        ]
+      },
+      "PantsColor": "1, 0.784314, 0 - (Color3)",
+      "PluralName": "YELLOW TEAM",
+      "RoleText": "YELLOW TEAM",
+      "ShirtColor": "0.890196, 0.756863, 0 - (Color3)",
+      "TextColor": "1, 0.933333, 0 - (Color3)",
+      "TextOuterColor": "1, 0.764706, 0.054902 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "YellowTeamPaintball": {
+      "Color": "1, 0.886275, 0 - (Color3)",
+      "DescText": "tag players on the other teams!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://84998878473254"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://136122887257245"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://136122887257245"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://84998878473254"
+          }
+        ]
+      },
+      "Multipliers": {
+        "AccelerationMultiplier": 0.75,
+        "MoveSmoothing": 0.75,
+        "RunSpeedMultiplier": 0.9
+      },
+      "PantsColor": "1, 0.784314, 0 - (Color3)",
+      "PluralName": "YELLOW TEAM",
+      "RoleOutfit": "paintball",
+      "RoleText": "YELLOW TEAM",
+      "ShirtColor": "0.890196, 0.756863, 0 - (Color3)",
+      "TextColor": "1, 0.933333, 0 - (Color3)",
+      "TextOuterColor": "1, 0.764706, 0.054902 - (Color3)",
+      "YouAreText": "YOU ARE ON THE"
+    },
+    "baller": {
+      "Color": "0, 0.34902, 1 - (Color3)",
+      "DescText": "run from the TAGGERS!",
+      "Icons": {
+        "Tagger": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://72515614369962"
+          },
+          {
+            "Alpha": 0.45,
+            "Icon": "rbxassetid://130332397526345"
+          }
+        ],
+        "Victim": [
+          {
+            "Alpha": 0,
+            "Icon": "rbxassetid://130332397526345"
+          },
+          {
+            "Alpha": 0.6,
+            "Icon": "rbxassetid://72515614369962"
+          }
+        ]
+      },
+      "Multipliers": {
+        "TagCooldown": 0.01
+      },
+      "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+      "PluralName": "RUNNERS",
+      "RoleText": "baller",
+      "ShirtColor": "0.0392157, 0.45098, 0.686275 - (Color3)",
+      "Skins": {
+        "Hallows": {
+          "Color": "0, 1, 0 - (Color3)",
+          "PantsColor": "0, 0.694118, 0 - (Color3)",
+          "ShirtColor": "0, 1, 0 - (Color3)",
+          "TextColor": "0, 1, 0 - (Color3)",
+          "TextOuterColor": "0, 0.694118, 0 - (Color3)"
+        }
+      },
+      "TextColor": "0, 0.784314, 1 - (Color3)",
+      "TextOuterColor": "0, 0.45098, 1 - (Color3)",
+      "YouAreText": "YOU ARE A"
+    },
+    "pingus": {
+      "BecomeSound": "ReplicatedStorage.Sounds.PinguSin.Pingus",
+      "Color": "1, 0, 0.0156863 - (Color3)",
+      "DescText": "use your PINGUS powers to infect!",
+      "IncrementalSound": "ReplicatedStorage.Sounds.PinguSin.Pingus",
+      "IncrementalSoundTime": "0 10  - (NumberRange)",
+      "Multipliers": {
+        "AccelerationMultiplier": 3.5,
+        "RunSpeedMultiplier": 1.002,
+        "TagCooldown": 0.65,
+        "TagPlayerKnockback": 1.1
+      },
+      "PantsColor": "0.117647, 0.0705882, 0.0705882 - (Color3)",
+      "PluralName": "PINGI",
+      "RandomizedClothing": true,
+      "RoleOutfit": "ReplicatedStorage.Outfits.PINGUS",
+      "RoleText": "PINGUS MONSTER",
+      "ShirtColor": "1, 0.294118, 0.0588235 - (Color3)",
+      "TextColor": "0.74902, 0.176471, 0 - (Color3)",
+      "TextOuterColor": "1, 0.635294, 0 - (Color3)",
+      "YouAreText": "YOU HAVE BECOME A"
+    }
+  },
+  "PlaceVersion": 22785,
+  "Timestamp": "2026-12-26T13:41:27Z"
+}
